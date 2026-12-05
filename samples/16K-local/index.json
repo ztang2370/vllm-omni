@@ -1,0 +1,74 @@
+[
+  {
+    "success": true,
+    "error": "",
+    "generated_text": "The first entry in the document is for **Document 100** with the **catalogue identifier 156411172**",
+    "output_tokens": 32,
+    "ttft": 0.14210904203355312,
+    "latency": 0.6956362761557102,
+    "audio_ttfp": 0.427285335958004,
+    "audio_duration": 3.816875,
+    "audio_frames": 91605,
+    "audio_rtf": 0.18213469042839697,
+    "stage_metrics": {},
+    "stage_durations": null,
+    "server_ttft": null,
+    "server_queue_time": null,
+    "sample_rate": 24000,
+    "channels": 1,
+    "sample_width": 2,
+    "received_audio_chunks": 7,
+    "done": true,
+    "finish_reasons": [
+      "length"
+    ],
+    "continuity": {
+      "max_underrun_s": 0.0,
+      "underrun_event_count": 0,
+      "is_continuous": true
+    },
+    "output_sha256": "c78acbdfb3fef6065335078ae957a7fa8662b251bf594a3bf7614ac10b85c661",
+    "scope": "Untimed recorded output; excluded from benchmark timing populations. Model generated, with the same capped output budget as the timed trace.",
+    "label": "hot",
+    "validated_lookup_hit_tokens": {
+      "local": 16400.0,
+      "external": 0.0
+    }
+  },
+  {
+    "success": true,
+    "error": "",
+    "generated_text": "The first entry in the document is for a catalogue identifier 834680339. It describes Mercury, which has a catalogue value of",
+    "output_tokens": 32,
+    "ttft": 0.5306429546326399,
+    "latency": 1.140467731282115,
+    "audio_ttfp": 0.8742972947657108,
+    "audio_duration": 3.816875,
+    "audio_frames": 91605,
+    "audio_rtf": 0.29868327724146965,
+    "stage_metrics": {},
+    "stage_durations": null,
+    "server_ttft": null,
+    "server_queue_time": null,
+    "sample_rate": 24000,
+    "channels": 1,
+    "sample_width": 2,
+    "received_audio_chunks": 7,
+    "done": true,
+    "finish_reasons": [
+      "length"
+    ],
+    "continuity": {
+      "max_underrun_s": 0.0,
+      "underrun_event_count": 0,
+      "is_continuous": true
+    },
+    "output_sha256": "667a8bd78d3487614c774c4513955edd50c7e3ce6f96a623805a967eac92140e",
+    "scope": "Untimed recorded output; excluded from benchmark timing populations. Model generated, with the same capped output budget as the timed trace.",
+    "label": "overflow",
+    "validated_lookup_hit_tokens": {
+      "local": 0.0,
+      "external": 0.0
+    }
+  }
+]

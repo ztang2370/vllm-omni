@@ -1,0 +1,21 @@
+{
+  "head": "fbe864bfb1406fa2a1dfb614c981b5460f2bded9",
+  "cpu": {
+    "passed": 440,
+    "skipped": 3,
+    "skip_reasons": [
+      "CUDA leftover-copy unit while CPU devices hidden",
+      "Ray TP variants unavailable and outside the supported TP1 Mooncake scope"
+    ]
+  },
+  "native_store": {
+    "passed": 8
+  },
+  "gpu": {
+    "two_level": true,
+    "external": true,
+    "comparison": "Exact embeddings, selected hidden states, packed Talker inputs, token IDs, and generated audio against independent cache-off repeats; maximum audio difference zero."
+  },
+  "pre_commit": "All applicable hooks passed including mypy-3.10 and markdownlint; tool command exited0",
+  "phase": "correctness complete; committed production performance matrix running"
+}

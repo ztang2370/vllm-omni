@@ -1,0 +1,475 @@
+{
+  "length": 16384,
+  "gpu_ids": "0,1",
+  "cases": {
+    "local": {
+      "directories": [
+        "/tmp/pr10491-overflow-opt-20261205/16K-local-a"
+      ],
+      "completed": 36,
+      "failed": 0,
+      "workload_sha256": "5d22b72b96b4028eb5cb4157c32125669da6399e5f2707ed6302dd747ff0d1c4",
+      "input_lens": [
+        16406,
+        16406,
+        16406,
+        16406,
+        16406,
+        16406,
+        16406,
+        16406,
+        16406,
+        16405,
+        16406,
+        16406
+      ],
+      "mean_ttft_ms": 347.504591414084,
+      "hot_ttft_ms": 151.9244225281808,
+      "overflow_ttft_ms": 543.0847602999874,
+      "mean_audio_ttfp_ms": 666.7652467472685,
+      "mean_e2e_ms": 944.1047885144751,
+      "round_mean_ttft_ms": [
+        339.08690062041086,
+        357.63529237980646,
+        345.79158124203485
+      ],
+      "native_operations": {},
+      "text_matches_all_rounds": true,
+      "audio_duration_matches_all_rounds": true
+    },
+    "mooncake-legacy": {
+      "directories": [
+        "/tmp/pr10491-overflow-opt-20261205/16K-mooncake-study-old-a",
+        "/tmp/pr10491-overflow-opt-20261205/16K-mooncake-study-old-b"
+      ],
+      "completed": 72,
+      "failed": 0,
+      "workload_sha256": "5d22b72b96b4028eb5cb4157c32125669da6399e5f2707ed6302dd747ff0d1c4",
+      "input_lens": [
+        16406,
+        16406,
+        16406,
+        16406,
+        16406,
+        16406,
+        16406,
+        16406,
+        16406,
+        16405,
+        16406,
+        16406
+      ],
+      "mean_ttft_ms": 397.4773114184952,
+      "hot_ttft_ms": 401.79456263366677,
+      "overflow_ttft_ms": 393.1600602033238,
+      "mean_audio_ttfp_ms": 674.5411038864404,
+      "mean_e2e_ms": 945.364996454575,
+      "round_mean_ttft_ms": [
+        400.6166898955901,
+        394.6187561377883,
+        414.6948861889541,
+        388.6313584322731,
+        390.0603746684889,
+        396.24180318787694
+      ],
+      "native_operations": {
+        "lookup_wait": {
+          "seconds": 0.8384055532515049,
+          "count": 78.0,
+          "bytes": 0.0,
+          "mean_ms_per_record": 10.748789144250063
+        },
+        "lookup_exists": {
+          "seconds": 0.13748122565448284,
+          "count": 72.0,
+          "bytes": 0.0,
+          "mean_ms_per_record": 1.9094614674233727
+        },
+        "joint_lookup": {
+          "seconds": 0.3774980828166008,
+          "count": 72.0,
+          "bytes": 0.0,
+          "mean_ms_per_record": 5.243028928008345
+        },
+        "save_exists": {
+          "seconds": 0.12413254752755165,
+          "count": 72.0,
+          "bytes": 0.0,
+          "mean_ms_per_record": 1.7240631601048841
+        },
+        "save_put": {
+          "seconds": 0.0,
+          "count": 0.0,
+          "bytes": 0.0,
+          "mean_ms_per_record": null
+        },
+        "hs_put": {
+          "seconds": 0.0,
+          "count": 0.0,
+          "bytes": 0.0,
+          "mean_ms_per_record": null
+        },
+        "hs_commit": {
+          "seconds": 0.0,
+          "count": 0.0,
+          "bytes": 0.0,
+          "mean_ms_per_record": null
+        },
+        "load_get": {
+          "seconds": 15.963056445121765,
+          "count": 72.0,
+          "bytes": 116077363200.0,
+          "mean_ms_per_record": 221.70911729335785
+        },
+        "hs_get": {
+          "seconds": 20.904946288093925,
+          "count": 72.0,
+          "bytes": 9673113600.0,
+          "mean_ms_per_record": 290.34647622352674
+        },
+        "joint_load": {
+          "seconds": 20.971261270344257,
+          "count": 72.0,
+          "bytes": 9673113600.0,
+          "mean_ms_per_record": 291.26751764367026
+        }
+      },
+      "text_matches_all_rounds": true,
+      "audio_duration_matches_all_rounds": true,
+      "all_combined_gates_pass": null
+    },
+    "mooncake-into2": {
+      "directories": [
+        "/tmp/pr10491-overflow-opt-20261205/16K-mooncake-study-into2-a",
+        "/tmp/pr10491-overflow-opt-20261205/16K-mooncake-study-into2-b"
+      ],
+      "completed": 72,
+      "failed": 0,
+      "workload_sha256": "5d22b72b96b4028eb5cb4157c32125669da6399e5f2707ed6302dd747ff0d1c4",
+      "input_lens": [
+        16406,
+        16406,
+        16406,
+        16406,
+        16406,
+        16406,
+        16406,
+        16406,
+        16406,
+        16405,
+        16406,
+        16406
+      ],
+      "mean_ttft_ms": 341.78448191636966,
+      "hot_ttft_ms": 340.566532789833,
+      "overflow_ttft_ms": 343.00243104290627,
+      "mean_audio_ttfp_ms": 619.9350519778413,
+      "mean_e2e_ms": 890.693494429191,
+      "round_mean_ttft_ms": [
+        350.50779084364575,
+        338.67556725939113,
+        344.0725502247612,
+        343.0928639136255,
+        336.8303005894025,
+        337.52781866739195
+      ],
+      "native_operations": {
+        "lookup_wait": {
+          "seconds": 0.8416800275444984,
+          "count": 78.0,
+          "bytes": 0.0,
+          "mean_ms_per_record": 10.790769583903826
+        },
+        "lookup_exists": {
+          "seconds": 0.13591429218649864,
+          "count": 72.0,
+          "bytes": 0.0,
+          "mean_ms_per_record": 1.8876985025902588
+        },
+        "joint_lookup": {
+          "seconds": 0.38178923912346363,
+          "count": 72.0,
+          "bytes": 0.0,
+          "mean_ms_per_record": 5.302628321159217
+        },
+        "save_exists": {
+          "seconds": 0.11425008065998554,
+          "count": 72.0,
+          "bytes": 0.0,
+          "mean_ms_per_record": 1.5868066758331325
+        },
+        "save_put": {
+          "seconds": 0.0,
+          "count": 0.0,
+          "bytes": 0.0,
+          "mean_ms_per_record": null
+        },
+        "hs_put": {
+          "seconds": 0.0,
+          "count": 0.0,
+          "bytes": 0.0,
+          "mean_ms_per_record": null
+        },
+        "hs_commit": {
+          "seconds": 0.0,
+          "count": 0.0,
+          "bytes": 0.0,
+          "mean_ms_per_record": null
+        },
+        "load_get": {
+          "seconds": 16.002297718077898,
+          "count": 72.0,
+          "bytes": 116077363200.0,
+          "mean_ms_per_record": 222.25413497330413
+        },
+        "hs_get": {
+          "seconds": 16.89488610997796,
+          "count": 72.0,
+          "bytes": 9673113600.0,
+          "mean_ms_per_record": 234.6511959719161
+        },
+        "joint_load": {
+          "seconds": 16.955920269712806,
+          "count": 72.0,
+          "bytes": 9673113600.0,
+          "mean_ms_per_record": 235.49889263490007
+        }
+      },
+      "text_matches_all_rounds": true,
+      "audio_duration_matches_all_rounds": true,
+      "all_combined_gates_pass": null
+    },
+    "two_level-legacy": {
+      "directories": [
+        "/tmp/pr10491-overflow-opt-20261205/16K-two_level-study-old-a",
+        "/tmp/pr10491-overflow-opt-20261205/16K-two_level-study-old-b"
+      ],
+      "completed": 72,
+      "failed": 0,
+      "workload_sha256": "5d22b72b96b4028eb5cb4157c32125669da6399e5f2707ed6302dd747ff0d1c4",
+      "input_lens": [
+        16406,
+        16406,
+        16406,
+        16406,
+        16406,
+        16406,
+        16406,
+        16406,
+        16406,
+        16405,
+        16406,
+        16406
+      ],
+      "mean_ttft_ms": 296.25853978925284,
+      "hot_ttft_ms": 108.98114652890298,
+      "overflow_ttft_ms": 483.53593304960265,
+      "mean_audio_ttfp_ms": 570.7920592329982,
+      "mean_e2e_ms": 839.0590400797212,
+      "round_mean_ttft_ms": [
+        294.4596380305787,
+        288.35342436408,
+        291.06832621619105,
+        298.11845409373444,
+        301.4178314867119,
+        304.13356454422075
+      ],
+      "native_operations": {
+        "lookup_wait": {
+          "seconds": 0.4358221124857664,
+          "count": 42.0,
+          "bytes": 0.0,
+          "mean_ms_per_record": 10.37671696394682
+        },
+        "lookup_exists": {
+          "seconds": 0.07159186154603958,
+          "count": 36.0,
+          "bytes": 0.0,
+          "mean_ms_per_record": 1.9886628207233217
+        },
+        "joint_lookup": {
+          "seconds": 0.18507980555295944,
+          "count": 36.0,
+          "bytes": 0.0,
+          "mean_ms_per_record": 5.141105709804429
+        },
+        "save_exists": {
+          "seconds": 0.0,
+          "count": 0.0,
+          "bytes": 0.0,
+          "mean_ms_per_record": null
+        },
+        "save_put": {
+          "seconds": 0.0,
+          "count": 0.0,
+          "bytes": 0.0,
+          "mean_ms_per_record": null
+        },
+        "hs_put": {
+          "seconds": 0.0,
+          "count": 0.0,
+          "bytes": 0.0,
+          "mean_ms_per_record": null
+        },
+        "hs_commit": {
+          "seconds": 0.0,
+          "count": 0.0,
+          "bytes": 0.0,
+          "mean_ms_per_record": null
+        },
+        "load_get": {
+          "seconds": 7.940276738256216,
+          "count": 36.0,
+          "bytes": 58038681600.0,
+          "mean_ms_per_record": 220.56324272933932
+        },
+        "hs_get": {
+          "seconds": 10.791373929008842,
+          "count": 36.0,
+          "bytes": 4836556800.0,
+          "mean_ms_per_record": 299.76038691691224
+        },
+        "joint_load": {
+          "seconds": 12.952284332364798,
+          "count": 36.0,
+          "bytes": 4836556800.0,
+          "mean_ms_per_record": 359.7856758990222
+        }
+      },
+      "text_matches_all_rounds": true,
+      "audio_duration_matches_all_rounds": true,
+      "all_combined_gates_pass": true
+    },
+    "two_level-into2": {
+      "directories": [
+        "/tmp/pr10491-overflow-opt-20261205/16K-two_level-study-into2-a",
+        "/tmp/pr10491-overflow-opt-20261205/16K-two_level-study-into2-b"
+      ],
+      "completed": 72,
+      "failed": 0,
+      "workload_sha256": "5d22b72b96b4028eb5cb4157c32125669da6399e5f2707ed6302dd747ff0d1c4",
+      "input_lens": [
+        16406,
+        16406,
+        16406,
+        16406,
+        16406,
+        16406,
+        16406,
+        16406,
+        16406,
+        16405,
+        16406,
+        16406
+      ],
+      "mean_ttft_ms": 267.3142526505722,
+      "hot_ttft_ms": 110.62802276056674,
+      "overflow_ttft_ms": 424.00048254057765,
+      "mean_audio_ttfp_ms": 543.3162949565384,
+      "mean_e2e_ms": 811.3986188028422,
+      "round_mean_ttft_ms": [
+        268.23654118925333,
+        262.5405915702383,
+        261.98487107952434,
+        279.87446744615835,
+        266.6991845083733,
+        264.5498601098855
+      ],
+      "native_operations": {
+        "lookup_wait": {
+          "seconds": 0.43721188604831696,
+          "count": 42.0,
+          "bytes": 0.0,
+          "mean_ms_per_record": 10.409806810674214
+        },
+        "lookup_exists": {
+          "seconds": 0.0701854582875967,
+          "count": 36.0,
+          "bytes": 0.0,
+          "mean_ms_per_record": 1.9495960635443528
+        },
+        "joint_lookup": {
+          "seconds": 0.1844601146876812,
+          "count": 36.0,
+          "bytes": 0.0,
+          "mean_ms_per_record": 5.123892074657811
+        },
+        "save_exists": {
+          "seconds": 0.0,
+          "count": 0.0,
+          "bytes": 0.0,
+          "mean_ms_per_record": null
+        },
+        "save_put": {
+          "seconds": 0.0,
+          "count": 0.0,
+          "bytes": 0.0,
+          "mean_ms_per_record": null
+        },
+        "hs_put": {
+          "seconds": 0.0,
+          "count": 0.0,
+          "bytes": 0.0,
+          "mean_ms_per_record": null
+        },
+        "hs_commit": {
+          "seconds": 0.0,
+          "count": 0.0,
+          "bytes": 0.0,
+          "mean_ms_per_record": null
+        },
+        "load_get": {
+          "seconds": 8.00807655788958,
+          "count": 36.0,
+          "bytes": 58038681600.0,
+          "mean_ms_per_record": 222.44657105248837
+        },
+        "hs_get": {
+          "seconds": 8.587295044213533,
+          "count": 36.0,
+          "bytes": 4836556800.0,
+          "mean_ms_per_record": 238.53597345037593
+        },
+        "joint_load": {
+          "seconds": 10.76748906262219,
+          "count": 36.0,
+          "bytes": 4836556800.0,
+          "mean_ms_per_record": 299.09691840617194
+        }
+      },
+      "text_matches_all_rounds": true,
+      "audio_duration_matches_all_rounds": true,
+      "all_combined_gates_pass": true
+    }
+  },
+  "reductions_vs_local_percent": {
+    "mooncake-legacy": {
+      "mean_ttft_ms": -14.380448845599304,
+      "hot_ttft_ms": -164.4700278910963,
+      "overflow_ttft_ms": 27.60613279110403,
+      "mean_audio_ttfp_ms": -1.166206123835245,
+      "mean_e2e_ms": -0.1334817867074678
+    },
+    "mooncake-into2": {
+      "mean_ttft_ms": 1.6460529267937951,
+      "hot_ttft_ms": -124.16839052105698,
+      "overflow_ttft_ms": 36.84182357585587,
+      "mean_audio_ttfp_ms": 7.023490651002351,
+      "mean_e2e_ms": 5.657348075664926
+    },
+    "two_level-legacy": {
+      "mean_ttft_ms": 14.746870369769226,
+      "hot_ttft_ms": 28.26620979343343,
+      "overflow_ttft_ms": 10.964923268605686,
+      "mean_audio_ttfp_ms": 14.393849706844142,
+      "mean_e2e_ms": 11.126492494550389
+    },
+    "two_level-into2": {
+      "mean_ttft_ms": 23.076051581706324,
+      "hot_ttft_ms": 27.1821995966145,
+      "overflow_ttft_ms": 21.927383433412917,
+      "mean_audio_ttfp_ms": 18.51460501172797,
+      "mean_e2e_ms": 14.056296644829303
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "script": "/tmp/pr10491-overflow-opt-20261205/check_promotion.py",
+  "pid": 3439612,
+  "event": "Unexpected CUDA initialization while importing/exercising nominally CPU-only prefix-cache modules; final isolation assertion failed after promotion safety checks. Process exited.",
+  "affected_case": "8K-mooncake-final",
+  "disposition": "Keep raw deployment; exclude it from final uninstrumented net-performance comparison and rerun all three rounds in a fresh deployment.",
+  "corrective_environment": {
+    "CUDA_VISIBLE_DEVICES": "",
+    "VLLM_TARGET_DEVICE": "cpu"
+  },
+  "recorded_unix": 1796488291.0105877
+}

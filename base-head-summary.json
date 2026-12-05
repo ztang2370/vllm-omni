@@ -1,0 +1,233 @@
+{
+  "base": "3c6b9bd6fc9c75cbea236d9f1543c2169a56dc72",
+  "head": "fbe864bfb1406fa2a1dfb614c981b5460f2bded9",
+  "gpu_ids": "4,6",
+  "scope": "One16K combined deployment per revision,3x12 serial requests; exact source revisions without hooks. Separate GPU pair from the primary configuration matrix; absolute values are not mixed.",
+  "matched_manifest_fields": [
+    "model",
+    "model_revision",
+    "source",
+    "deploy_config",
+    "mode",
+    "num_gpu_blocks",
+    "block_size",
+    "prefix_tokens",
+    "hot_documents",
+    "overflow_documents",
+    "rounds",
+    "concurrency",
+    "output_tokens",
+    "audio_output_tokens",
+    "store_size",
+    "transfer_buffer_size",
+    "max_hs_bytes",
+    "batch_invariant",
+    "python",
+    "gpus",
+    "checkpoint_metadata_sha256",
+    "weight_files",
+    "packages"
+  ],
+  "base_measurement": {
+    "directories": [
+      "/tmp/pr10491-production-matrix-20261206/base-16K-two_level"
+    ],
+    "completed": 36,
+    "failed": 0,
+    "workload_sha256": "5d22b72b96b4028eb5cb4157c32125669da6399e5f2707ed6302dd747ff0d1c4",
+    "input_lens": [
+      16406,
+      16406,
+      16406,
+      16406,
+      16406,
+      16406,
+      16406,
+      16406,
+      16406,
+      16405,
+      16406,
+      16406
+    ],
+    "mean_ttft_ms": 382.850208112763,
+    "hot_ttft_ms": 116.87282617721293,
+    "overflow_ttft_ms": 648.8275900483131,
+    "mean_audio_ttfp_ms": 669.0179313946929,
+    "mean_e2e_ms": 942.8910778111053,
+    "round_mean_ttft_ms": [
+      389.06001253053546,
+      379.0316302329302,
+      380.45898157482344
+    ],
+    "native_operations": {
+      "lookup_exists": {
+        "seconds": 0.03630954772233963,
+        "count": 18.0,
+        "bytes": 0.0,
+        "mean_ms_per_record": 2.017197095685535
+      },
+      "joint_lookup": {
+        "seconds": 0.10579189658164978,
+        "count": 18.0,
+        "bytes": 0.0,
+        "mean_ms_per_record": 5.877327587869432
+      },
+      "lookup_wait": {
+        "seconds": 0.2352106086909771,
+        "count": 21.0,
+        "bytes": 0.0,
+        "mean_ms_per_record": 11.200505175760814
+      },
+      "save_exists": {
+        "seconds": 0.0,
+        "count": 0.0,
+        "bytes": 0.0,
+        "mean_ms_per_record": null
+      },
+      "save_put": {
+        "seconds": 0.0,
+        "count": 0.0,
+        "bytes": 0.0,
+        "mean_ms_per_record": null
+      },
+      "hs_put": {
+        "seconds": 0.0,
+        "count": 0.0,
+        "bytes": 0.0,
+        "mean_ms_per_record": null
+      },
+      "hs_commit": {
+        "seconds": 0.0,
+        "count": 0.0,
+        "bytes": 0.0,
+        "mean_ms_per_record": null
+      },
+      "load_get": {
+        "seconds": 3.7403285577893257,
+        "count": 18.0,
+        "bytes": 29019340800.0,
+        "mean_ms_per_record": 207.79603098829588
+      },
+      "hs_get": {
+        "seconds": 8.19337060675025,
+        "count": 18.0,
+        "bytes": 2418278400.0,
+        "mean_ms_per_record": 455.18725593056945
+      },
+      "joint_load": {
+        "seconds": 9.275064317509532,
+        "count": 18.0,
+        "bytes": 2418278400.0,
+        "mean_ms_per_record": 515.2813509727517
+      }
+    },
+    "text_matches_all_rounds": true,
+    "audio_duration_matches_all_rounds": true
+  },
+  "head_measurement": {
+    "directories": [
+      "/tmp/pr10491-production-matrix-20261206/ab-head-16K-two_level"
+    ],
+    "completed": 36,
+    "failed": 0,
+    "workload_sha256": "5d22b72b96b4028eb5cb4157c32125669da6399e5f2707ed6302dd747ff0d1c4",
+    "input_lens": [
+      16406,
+      16406,
+      16406,
+      16406,
+      16406,
+      16406,
+      16406,
+      16406,
+      16406,
+      16405,
+      16406,
+      16406
+    ],
+    "mean_ttft_ms": 256.7075257086092,
+    "hot_ttft_ms": 112.92694715989961,
+    "overflow_ttft_ms": 400.48810425731875,
+    "mean_audio_ttfp_ms": 536.1304896780186,
+    "mean_e2e_ms": 806.4991876793405,
+    "round_mean_ttft_ms": [
+      260.65734944616753,
+      258.3925975486636,
+      251.0726301309963
+    ],
+    "native_operations": {
+      "lookup_wait": {
+        "seconds": 0.22652211785316467,
+        "count": 21.0,
+        "bytes": 0.0,
+        "mean_ms_per_record": 10.786767516817365
+      },
+      "lookup_exists": {
+        "seconds": 0.037263527512550354,
+        "count": 18.0,
+        "bytes": 0.0,
+        "mean_ms_per_record": 2.070195972919464
+      },
+      "joint_lookup": {
+        "seconds": 0.10436246544122696,
+        "count": 18.0,
+        "bytes": 0.0,
+        "mean_ms_per_record": 5.797914746734831
+      },
+      "save_exists": {
+        "seconds": 0.0,
+        "count": 0.0,
+        "bytes": 0.0,
+        "mean_ms_per_record": null
+      },
+      "save_put": {
+        "seconds": 0.0,
+        "count": 0.0,
+        "bytes": 0.0,
+        "mean_ms_per_record": null
+      },
+      "hs_put": {
+        "seconds": 0.0,
+        "count": 0.0,
+        "bytes": 0.0,
+        "mean_ms_per_record": null
+      },
+      "hs_commit": {
+        "seconds": 0.0,
+        "count": 0.0,
+        "bytes": 0.0,
+        "mean_ms_per_record": null
+      },
+      "hs_get": {
+        "seconds": 3.477443689480424,
+        "count": 18.0,
+        "bytes": 2418278400.0,
+        "mean_ms_per_record": 193.19131608224578
+      },
+      "load_get": {
+        "seconds": 4.126359766349196,
+        "count": 18.0,
+        "bytes": 29019340800.0,
+        "mean_ms_per_record": 229.24220924162202
+      },
+      "joint_load": {
+        "seconds": 4.902547197416425,
+        "count": 18.0,
+        "bytes": 2418278400.0,
+        "mean_ms_per_record": 272.3637331898014
+      }
+    },
+    "text_matches_all_rounds": true,
+    "audio_duration_matches_all_rounds": true
+  },
+  "reductions_percent": {
+    "hot_ttft_ms": 3.376215966002416,
+    "overflow_ttft_ms": 38.27511184789514,
+    "mean_ttft_ms": 32.94831235066231,
+    "mean_audio_ttfp_ms": 19.863061284418126,
+    "mean_e2e_ms": 14.465285900084524,
+    "load_get": -10.320783390965783,
+    "hs_get": 57.557837227386344,
+    "joint_load": 47.14271481480337
+  }
+}

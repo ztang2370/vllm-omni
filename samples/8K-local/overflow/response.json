@@ -1,0 +1,36 @@
+{
+  "success": true,
+  "error": "",
+  "generated_text": "The first entry in the document, with catalogue identifier 834680339, is Entry 56226, which describes",
+  "output_tokens": 32,
+  "ttft": 0.24492804892361164,
+  "latency": 0.7025641370564699,
+  "audio_ttfp": 0.4354622680693865,
+  "audio_duration": 3.816875,
+  "audio_frames": 91605,
+  "audio_rtf": 0.18396614195965932,
+  "stage_metrics": {},
+  "stage_durations": null,
+  "server_ttft": null,
+  "server_queue_time": null,
+  "sample_rate": 24000,
+  "channels": 1,
+  "sample_width": 2,
+  "received_audio_chunks": 7,
+  "done": true,
+  "finish_reasons": [
+    "length"
+  ],
+  "continuity": {
+    "max_underrun_s": 0.0,
+    "underrun_event_count": 0,
+    "is_continuous": true
+  },
+  "output_sha256": "ca8b299d10bdc7b25f6cf8e45529fed8946ab23deab29a492450bd0fa0a4a600",
+  "scope": "Untimed recorded output; excluded from benchmark timing populations. Model generated, with the same capped output budget as the timed trace.",
+  "label": "overflow",
+  "validated_lookup_hit_tokens": {
+    "local": 0.0,
+    "external": 0.0
+  }
+}

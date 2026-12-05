@@ -1,0 +1,126 @@
+{
+  "completed": 12,
+  "failed": 0,
+  "errors": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+  ],
+  "ttfts": [
+    0.029230980202555656,
+    0.11023970320820808,
+    0.030606407672166824,
+    0.1114122923463583,
+    0.02936471812427044,
+    0.11093421094119549,
+    0.03072740137577057,
+    0.10881346836686134,
+    0.029761863872408867,
+    0.11142676137387753,
+    0.030010877177119255,
+    0.11151880957186222
+  ],
+  "output_lens": [
+    32,
+    32,
+    32,
+    32,
+    32,
+    32,
+    32,
+    32,
+    32,
+    32,
+    32,
+    32
+  ],
+  "input_lens": [
+    4118,
+    4117,
+    4118,
+    4118,
+    4118,
+    4117,
+    4118,
+    4118,
+    4118,
+    4118,
+    4118,
+    4117
+  ],
+  "generated_texts": [
+    "The first entry in the document, with catalogue identifier 156411172, is an observation of Mars. It has a catalogue value",
+    "The first entry in the document, with catalogue identifier 834680339, is an entry for Mercury. It has a catalogue value",
+    "The first entry in the document, with catalogue identifier 156411172, is an observation of Mars. It has a catalogue value",
+    "The first entry in the document, with catalogue identifier 855397460, is Entry 7684. It describes Venus",
+    "The first entry in the document, with catalogue identifier 156411172, is an observation of Mars. It has a catalogue value",
+    "The first entry in the document, with catalogue identifier 559364094, is about Mars. It has a catalogue value of ",
+    "The first entry in the document, with catalogue identifier 156411172, is an observation of Mars. It has a catalogue value",
+    "The first entry in the document, with catalogue identifier 534016283, is an observation of Earth. It has a catalogue value",
+    "The first entry in the document, with catalogue identifier 156411172, is an observation of Mars. It has a catalogue value",
+    "The first entry in the document, with catalogue identifier 452179425, is an observation of the planet Venus. It has a",
+    "The first entry in the document, with catalogue identifier 156411172, is an observation of Mars. It has a catalogue value",
+    "The first entry in the document, with catalogue identifier 518735834, is for Mars. It has a catalogue value of "
+  ],
+  "request_audio_metrics": [
+    {
+      "audio_duration_s": 3.816875
+    },
+    {
+      "audio_duration_s": 3.816875
+    },
+    {
+      "audio_duration_s": 3.816875
+    },
+    {
+      "audio_duration_s": 3.816875
+    },
+    {
+      "audio_duration_s": 3.816875
+    },
+    {
+      "audio_duration_s": 3.816875
+    },
+    {
+      "audio_duration_s": 3.816875
+    },
+    {
+      "audio_duration_s": 3.816875
+    },
+    {
+      "audio_duration_s": 3.816875
+    },
+    {
+      "audio_duration_s": 3.816875
+    },
+    {
+      "audio_duration_s": 3.816875
+    },
+    {
+      "audio_duration_s": 3.816875
+    }
+  ],
+  "mean_ttft_ms": 70.33729118605454,
+  "mean_e2el_ms": 421.47418406481546,
+  "mean_audio_ttfp_ms": 161.07153007760644,
+  "started_unix": 1796489935.5990124,
+  "finished_unix": 1796489940.6633186,
+  "request_hash": "b7902b99caa483dff1b0899e9cc66f7300094bd0c78bb344a9919dab8040dbee",
+  "control": {
+    "label": "4K-prefetch-study-prefetch-new-b",
+    "kv_chunk_bytes": 100663296,
+    "hs_assembly": "into",
+    "hs_workers": 2,
+    "promotion_pipeline": true,
+    "hs_prefetch": true
+  }
+}

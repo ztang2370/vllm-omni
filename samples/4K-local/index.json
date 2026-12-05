@@ -1,0 +1,74 @@
+[
+  {
+    "success": true,
+    "error": "",
+    "generated_text": "The first entry in the document, with catalogue identifier 156411172, is an observation of Mars. It has a catalogue value",
+    "output_tokens": 32,
+    "ttft": 0.03449850529432297,
+    "latency": 0.38642815686762333,
+    "audio_ttfp": 0.1264340840280056,
+    "audio_duration": 3.816875,
+    "audio_frames": 91605,
+    "audio_rtf": 0.10111841024071178,
+    "stage_metrics": {},
+    "stage_durations": null,
+    "server_ttft": null,
+    "server_queue_time": null,
+    "sample_rate": 24000,
+    "channels": 1,
+    "sample_width": 2,
+    "received_audio_chunks": 7,
+    "done": true,
+    "finish_reasons": [
+      "length"
+    ],
+    "continuity": {
+      "max_underrun_s": 0.0,
+      "underrun_event_count": 0,
+      "is_continuous": true
+    },
+    "output_sha256": "4785efb9e811189e8a941739486b5e9cc956cd1bca9ce67a090bdb7c4f793f5f",
+    "scope": "Untimed recorded output; excluded from benchmark timing populations. Model generated, with the same capped output budget as the timed trace.",
+    "label": "hot",
+    "validated_lookup_hit_tokens": {
+      "local": 4112.0,
+      "external": 0.0
+    }
+  },
+  {
+    "success": true,
+    "error": "",
+    "generated_text": "The first entry in the document, with catalogue identifier 834680339, is an entry for Mercury. It has a catalogue value",
+    "output_tokens": 32,
+    "ttft": 0.12470853328704834,
+    "latency": 0.48834422416985035,
+    "audio_ttfp": 0.22620462998747826,
+    "audio_duration": 3.816875,
+    "audio_frames": 91605,
+    "audio_rtf": 0.12784851091240282,
+    "stage_metrics": {},
+    "stage_durations": null,
+    "server_ttft": null,
+    "server_queue_time": null,
+    "sample_rate": 24000,
+    "channels": 1,
+    "sample_width": 2,
+    "received_audio_chunks": 7,
+    "done": true,
+    "finish_reasons": [
+      "length"
+    ],
+    "continuity": {
+      "max_underrun_s": 0.0,
+      "underrun_event_count": 0,
+      "is_continuous": true
+    },
+    "output_sha256": "4b4683e882e716d9a689bb43f8d17ddd4ee7d9ad33da9985ad1346d781936c56",
+    "scope": "Untimed recorded output; excluded from benchmark timing populations. Model generated, with the same capped output budget as the timed trace.",
+    "label": "overflow",
+    "validated_lookup_hit_tokens": {
+      "local": 0.0,
+      "external": 0.0
+    }
+  }
+]

@@ -1,0 +1,124 @@
+{
+  "completed": 12,
+  "failed": 0,
+  "errors": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+  ],
+  "ttfts": [
+    0.35522351041436195,
+    0.34286636114120483,
+    0.3575632218271494,
+    0.354345740750432,
+    0.34568378143012524,
+    0.32948967814445496,
+    0.34468959644436836,
+    0.3371633943170309,
+    0.3391857426613569,
+    0.33992786332964897,
+    0.33589998446404934,
+    0.3468317277729511
+  ],
+  "output_lens": [
+    32,
+    32,
+    32,
+    32,
+    32,
+    32,
+    32,
+    32,
+    32,
+    32,
+    32,
+    32
+  ],
+  "input_lens": [
+    16406,
+    16406,
+    16406,
+    16406,
+    16406,
+    16406,
+    16406,
+    16406,
+    16406,
+    16405,
+    16406,
+    16406
+  ],
+  "generated_texts": [
+    "The first entry in the document is for **Document 100** with the **catalogue identifier 156411172**",
+    "The first entry in the document is for a catalogue identifier 834680339. It contains information about the planet Mercury, which has",
+    "The first entry in the document is for **Document 100** with the **catalogue identifier 156411172**",
+    "The first entry in the document is for **Document 1001**, which has a **catalogue identifier of 8553974",
+    "The first entry in the document is for **Document 100** with the **catalogue identifier 156411172**",
+    "The first entry in the document is for **Document 1002** with the **catalogue identifier 559364094",
+    "The first entry in the document is for **Document 100** with the **catalogue identifier 156411172**",
+    "The first entry in the document is for **Document 1003**, which has a **catalogue identifier of 5340162",
+    "The first entry in the document is for **Document 100** with the **catalogue identifier 156411172**",
+    "The first entry in the document is for a celestial body named Venus. It has a catalogue identifier of 1004, a catalogue value of 3",
+    "The first entry in the document is for **Document 100** with the **catalogue identifier 156411172**",
+    "The first entry in the document is for an object named \"Mars\". It has a catalogue identifier of 518735834,"
+  ],
+  "request_audio_metrics": [
+    {
+      "audio_duration_s": 3.816875
+    },
+    {
+      "audio_duration_s": 3.816875
+    },
+    {
+      "audio_duration_s": 3.816875
+    },
+    {
+      "audio_duration_s": 3.816875
+    },
+    {
+      "audio_duration_s": 3.816875
+    },
+    {
+      "audio_duration_s": 3.816875
+    },
+    {
+      "audio_duration_s": 3.816875
+    },
+    {
+      "audio_duration_s": 3.816875
+    },
+    {
+      "audio_duration_s": 3.816875
+    },
+    {
+      "audio_duration_s": 3.816875
+    },
+    {
+      "audio_duration_s": 3.816875
+    },
+    {
+      "audio_duration_s": 3.816875
+    }
+  ],
+  "mean_ttft_ms": 344.0725502247612,
+  "mean_e2el_ms": 893.2656636461616,
+  "mean_audio_ttfp_ms": 622.0306853453318,
+  "started_unix": 1796486257.6271105,
+  "finished_unix": 1796486268.3539057,
+  "request_hash": "5d22b72b96b4028eb5cb4157c32125669da6399e5f2707ed6302dd747ff0d1c4",
+  "control": {
+    "label": "16K-mooncake-study-into2-a",
+    "kv_chunk_bytes": 100663296,
+    "hs_assembly": "into",
+    "hs_workers": 2
+  }
+}

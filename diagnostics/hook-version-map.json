@@ -1,0 +1,8 @@
+{
+  "modified_unix": 1796488336.7174568,
+  "versions": {
+    "5b96043a43617978ae8a3be420e386187f93b96c323259b376a9a4a6fc9937cb": "/tmp/pr10491-overflow-opt-20261205/hook-v1/sitecustomize.py",
+    "137b59c5e0c2cb27a07abf8c4de2f65bd16c51a22e7df2c5b7df68ebd8568133": "/tmp/pr10491-overflow-opt-20261205/hook/sitecustomize.py"
+  },
+  "change": "Only add an opt-in promotion pipeline, default disabled. HS decode and KV splitting unchanged."
+}

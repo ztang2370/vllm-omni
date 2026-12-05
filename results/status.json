@@ -1,0 +1,1500 @@
+{
+  "phase": "complete",
+  "head": "fbe864bfb1406fa2a1dfb614c981b5460f2bded9",
+  "results": [
+    {
+      "name": "8K-local",
+      "length": 8192,
+      "mode": "local",
+      "seconds": 309.94340301305056,
+      "measurement": {
+        "directories": [
+          "/tmp/pr10491-production-matrix-20261206/8K-local"
+        ],
+        "completed": 36,
+        "failed": 0,
+        "workload_sha256": "7e1b0d6c89ee959edc9c43fc156db716d6661ead73075dd1683824267ee26f54",
+        "input_lens": [
+          8214,
+          8213,
+          8214,
+          8214,
+          8214,
+          8213,
+          8214,
+          8213,
+          8214,
+          8214,
+          8214,
+          8214
+        ],
+        "mean_ttft_ms": 160.7429129588935,
+        "hot_ttft_ms": 75.60619380739,
+        "overflow_ttft_ms": 245.879632110397,
+        "mean_audio_ttfp_ms": 322.21628596178357,
+        "mean_e2e_ms": 592.6769900446137,
+        "round_mean_ttft_ms": [
+          160.17699893563986,
+          162.03666726748148,
+          160.0150726735592
+        ],
+        "native_operations": {},
+        "text_matches_all_rounds": true,
+        "audio_duration_matches_all_rounds": true
+      },
+      "samples": [
+        {
+          "success": true,
+          "error": "",
+          "generated_text": "The first entry in the document is **Document 100 with catalogue identifier 156411172**. It is followed by",
+          "output_tokens": 32,
+          "ttft": 0.07411606051027775,
+          "latency": 0.5103132594376802,
+          "audio_ttfp": 0.24182952009141445,
+          "audio_duration": 3.816875,
+          "audio_frames": 91605,
+          "audio_rtf": 0.13345298721022392,
+          "stage_metrics": {},
+          "stage_durations": null,
+          "server_ttft": null,
+          "server_queue_time": null,
+          "sample_rate": 24000,
+          "channels": 1,
+          "sample_width": 2,
+          "received_audio_chunks": 7,
+          "done": true,
+          "finish_reasons": [
+            "length"
+          ],
+          "continuity": {
+            "max_underrun_s": 0.0,
+            "underrun_event_count": 0,
+            "is_continuous": true
+          },
+          "output_sha256": "18ec7ba282d44c1d2d032abe13627c49be90fc634b2bd435956caa84759e0e28",
+          "scope": "Untimed recorded output; excluded from benchmark timing populations. Model generated, with the same capped output budget as the timed trace.",
+          "label": "hot",
+          "validated_lookup_hit_tokens": {
+            "local": 8208.0,
+            "external": 0.0
+          }
+        },
+        {
+          "success": true,
+          "error": "",
+          "generated_text": "The first entry in the document, with catalogue identifier 834680339, is Entry 56226, which describes",
+          "output_tokens": 32,
+          "ttft": 0.24492804892361164,
+          "latency": 0.7025641370564699,
+          "audio_ttfp": 0.4354622680693865,
+          "audio_duration": 3.816875,
+          "audio_frames": 91605,
+          "audio_rtf": 0.18396614195965932,
+          "stage_metrics": {},
+          "stage_durations": null,
+          "server_ttft": null,
+          "server_queue_time": null,
+          "sample_rate": 24000,
+          "channels": 1,
+          "sample_width": 2,
+          "received_audio_chunks": 7,
+          "done": true,
+          "finish_reasons": [
+            "length"
+          ],
+          "continuity": {
+            "max_underrun_s": 0.0,
+            "underrun_event_count": 0,
+            "is_continuous": true
+          },
+          "output_sha256": "ca8b299d10bdc7b25f6cf8e45529fed8946ab23deab29a492450bd0fa0a4a600",
+          "scope": "Untimed recorded output; excluded from benchmark timing populations. Model generated, with the same capped output budget as the timed trace.",
+          "label": "overflow",
+          "validated_lookup_hit_tokens": {
+            "local": 0.0,
+            "external": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "8K-two_level",
+      "length": 8192,
+      "mode": "two_level",
+      "seconds": 423.78520530089736,
+      "measurement": {
+        "directories": [
+          "/tmp/pr10491-production-matrix-20261206/8K-two_level"
+        ],
+        "completed": 36,
+        "failed": 0,
+        "workload_sha256": "7e1b0d6c89ee959edc9c43fc156db716d6661ead73075dd1683824267ee26f54",
+        "input_lens": [
+          8214,
+          8213,
+          8214,
+          8214,
+          8214,
+          8213,
+          8214,
+          8213,
+          8214,
+          8214,
+          8214,
+          8214
+        ],
+        "mean_ttft_ms": 139.4331620281769,
+        "hot_ttft_ms": 63.59937093738052,
+        "overflow_ttft_ms": 215.2669531189733,
+        "mean_audio_ttfp_ms": 290.34997057169676,
+        "mean_e2e_ms": 561.4297215619848,
+        "round_mean_ttft_ms": [
+          134.4829259129862,
+          139.42627360423407,
+          144.39028656731048
+        ],
+        "native_operations": {
+          "lookup_wait": {
+            "seconds": 0.1355674508959055,
+            "count": 21.0,
+            "bytes": 0.0,
+            "mean_ms_per_record": 6.455592899805024
+          },
+          "lookup_exists": {
+            "seconds": 0.021197542548179626,
+            "count": 18.0,
+            "bytes": 0.0,
+            "mean_ms_per_record": 1.177641252676646
+          },
+          "joint_lookup": {
+            "seconds": 0.05455288290977478,
+            "count": 18.0,
+            "bytes": 0.0,
+            "mean_ms_per_record": 3.03071571720971
+          },
+          "save_exists": {
+            "seconds": 0.0,
+            "count": 0.0,
+            "bytes": 0.0,
+            "mean_ms_per_record": null
+          },
+          "save_put": {
+            "seconds": 0.0,
+            "count": 0.0,
+            "bytes": 0.0,
+            "mean_ms_per_record": null
+          },
+          "hs_put": {
+            "seconds": 0.0,
+            "count": 0.0,
+            "bytes": 0.0,
+            "mean_ms_per_record": null
+          },
+          "hs_commit": {
+            "seconds": 0.0,
+            "count": 0.0,
+            "bytes": 0.0,
+            "mean_ms_per_record": null
+          },
+          "load_get": {
+            "seconds": 2.138138558715582,
+            "count": 18.0,
+            "bytes": 14523826176.0,
+            "mean_ms_per_record": 118.785475484199
+          },
+          "hs_get": {
+            "seconds": 1.9862526077777147,
+            "count": 18.0,
+            "bytes": 1210318848.0,
+            "mean_ms_per_record": 110.34736709876194
+          },
+          "joint_load": {
+            "seconds": 2.5687594301998615,
+            "count": 18.0,
+            "bytes": 1210318848.0,
+            "mean_ms_per_record": 142.70885723332563
+          }
+        },
+        "text_matches_all_rounds": true,
+        "audio_duration_matches_all_rounds": true
+      },
+      "samples": [
+        {
+          "success": true,
+          "error": "",
+          "generated_text": "The first entry in the document, with catalogue identifier 156411172, is for Mars. It has a catalogue value of ",
+          "output_tokens": 32,
+          "ttft": 0.060768332332372665,
+          "latency": 0.48144623078405857,
+          "audio_ttfp": 0.21486554481089115,
+          "audio_duration": 3.816875,
+          "audio_frames": 91605,
+          "audio_rtf": 0.12605284900815197,
+          "stage_metrics": {},
+          "stage_durations": null,
+          "server_ttft": null,
+          "server_queue_time": null,
+          "sample_rate": 24000,
+          "channels": 1,
+          "sample_width": 2,
+          "received_audio_chunks": 7,
+          "done": true,
+          "finish_reasons": [
+            "length"
+          ],
+          "continuity": {
+            "max_underrun_s": 0.0,
+            "underrun_event_count": 0,
+            "is_continuous": true
+          },
+          "output_sha256": "98129a270c95925f94ec558be468cb090cb8c0f85e0d7070d811c8dcb9e6b116",
+          "scope": "Untimed recorded output; excluded from benchmark timing populations. Model generated, with the same capped output budget as the timed trace.",
+          "label": "hot",
+          "validated_lookup_hit_tokens": {
+            "local": 8208.0,
+            "external": 0.0
+          }
+        },
+        {
+          "success": true,
+          "error": "",
+          "generated_text": "The first entry in the document is for **Document 1000**, which has a **catalogue identifier of 8346803",
+          "output_tokens": 32,
+          "ttft": 0.20927285589277744,
+          "latency": 0.6130821369588375,
+          "audio_ttfp": 0.34808913990855217,
+          "audio_duration": 3.816875,
+          "audio_frames": 91605,
+          "audio_rtf": 0.1605269911637844,
+          "stage_metrics": {},
+          "stage_durations": null,
+          "server_ttft": null,
+          "server_queue_time": null,
+          "sample_rate": 24000,
+          "channels": 1,
+          "sample_width": 2,
+          "received_audio_chunks": 7,
+          "done": true,
+          "finish_reasons": [
+            "length"
+          ],
+          "continuity": {
+            "max_underrun_s": 0.0,
+            "underrun_event_count": 0,
+            "is_continuous": true
+          },
+          "output_sha256": "0df7b568f49c1c26a2f71307fa4256fabef6b367f8f79f9fc6ceef63de2d10ea",
+          "scope": "Untimed recorded output; excluded from benchmark timing populations. Model generated, with the same capped output budget as the timed trace.",
+          "label": "overflow",
+          "validated_lookup_hit_tokens": {
+            "local": 0.0,
+            "external": 8208.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "8K-mooncake",
+      "length": 8192,
+      "mode": "mooncake",
+      "seconds": 435.9437941443175,
+      "measurement": {
+        "directories": [
+          "/tmp/pr10491-production-matrix-20261206/8K-mooncake"
+        ],
+        "completed": 36,
+        "failed": 0,
+        "workload_sha256": "7e1b0d6c89ee959edc9c43fc156db716d6661ead73075dd1683824267ee26f54",
+        "input_lens": [
+          8214,
+          8213,
+          8214,
+          8214,
+          8214,
+          8213,
+          8214,
+          8213,
+          8214,
+          8214,
+          8214,
+          8214
+        ],
+        "mean_ttft_ms": 191.70832778844567,
+        "hot_ttft_ms": 191.13422609451743,
+        "overflow_ttft_ms": 192.2824294823739,
+        "mean_audio_ttfp_ms": 348.0828477380176,
+        "mean_e2e_ms": 615.0572491395804,
+        "round_mean_ttft_ms": [
+          194.97840960199633,
+          185.56869976843396,
+          194.57787399490675
+        ],
+        "native_operations": {
+          "lookup_wait": {
+            "seconds": 0.2641693539917469,
+            "count": 39.0,
+            "bytes": 0.0,
+            "mean_ms_per_record": 6.773573179275561
+          },
+          "lookup_exists": {
+            "seconds": 0.041140442714095116,
+            "count": 36.0,
+            "bytes": 0.0,
+            "mean_ms_per_record": 1.142790075391531
+          },
+          "joint_lookup": {
+            "seconds": 0.11157786846160889,
+            "count": 36.0,
+            "bytes": 0.0,
+            "mean_ms_per_record": 3.099385235044691
+          },
+          "save_exists": {
+            "seconds": 0.04233963042497635,
+            "count": 36.0,
+            "bytes": 0.0,
+            "mean_ms_per_record": 1.176100845138232
+          },
+          "save_put": {
+            "seconds": 0.0,
+            "count": 0.0,
+            "bytes": 0.0,
+            "mean_ms_per_record": null
+          },
+          "hs_put": {
+            "seconds": 0.0,
+            "count": 0.0,
+            "bytes": 0.0,
+            "mean_ms_per_record": null
+          },
+          "hs_commit": {
+            "seconds": 0.0,
+            "count": 0.0,
+            "bytes": 0.0,
+            "mean_ms_per_record": null
+          },
+          "load_get": {
+            "seconds": 4.16549077630043,
+            "count": 36.0,
+            "bytes": 29047652352.0,
+            "mean_ms_per_record": 115.70807711945639
+          },
+          "hs_get": {
+            "seconds": 3.9846809841692448,
+            "count": 36.0,
+            "bytes": 2420637696.0,
+            "mean_ms_per_record": 110.68558289359014
+          },
+          "joint_load": {
+            "seconds": 4.27138464897871,
+            "count": 36.0,
+            "bytes": 2420637696.0,
+            "mean_ms_per_record": 118.64957358274195
+          }
+        },
+        "text_matches_all_rounds": true,
+        "audio_duration_matches_all_rounds": true
+      },
+      "samples": [
+        {
+          "success": true,
+          "error": "",
+          "generated_text": "The first entry in the document, with catalogue identifier 156411172, is for Mars. It has a catalogue value of ",
+          "output_tokens": 32,
+          "ttft": 0.5872049741446972,
+          "latency": 1.3600378967821598,
+          "audio_ttfp": 0.9979764763265848,
+          "audio_duration": 3.816875,
+          "audio_frames": 91605,
+          "audio_rtf": 0.3558104779416964,
+          "stage_metrics": {},
+          "stage_durations": null,
+          "server_ttft": null,
+          "server_queue_time": null,
+          "sample_rate": 24000,
+          "channels": 1,
+          "sample_width": 2,
+          "received_audio_chunks": 7,
+          "done": true,
+          "finish_reasons": [
+            "length"
+          ],
+          "continuity": {
+            "max_underrun_s": 0.0,
+            "underrun_event_count": 0,
+            "is_continuous": true
+          },
+          "output_sha256": "98129a270c95925f94ec558be468cb090cb8c0f85e0d7070d811c8dcb9e6b116",
+          "scope": "Untimed recorded output; excluded from benchmark timing populations. Model generated, with the same capped output budget as the timed trace.",
+          "label": "hot",
+          "validated_lookup_hit_tokens": {
+            "local": 0.0,
+            "external": 8208.0
+          }
+        },
+        {
+          "success": true,
+          "error": "",
+          "generated_text": "The first entry in the document is for **Document 1000**, which has a **catalogue identifier of 8346803",
+          "output_tokens": 32,
+          "ttft": 0.5846660267561674,
+          "latency": 1.398161619901657,
+          "audio_ttfp": 1.0575606673955917,
+          "audio_duration": 3.816875,
+          "audio_frames": 91605,
+          "audio_rtf": 0.3662130832476918,
+          "stage_metrics": {},
+          "stage_durations": null,
+          "server_ttft": null,
+          "server_queue_time": null,
+          "sample_rate": 24000,
+          "channels": 1,
+          "sample_width": 2,
+          "received_audio_chunks": 7,
+          "done": true,
+          "finish_reasons": [
+            "length"
+          ],
+          "continuity": {
+            "max_underrun_s": 0.0,
+            "underrun_event_count": 0,
+            "is_continuous": true
+          },
+          "output_sha256": "0df7b568f49c1c26a2f71307fa4256fabef6b367f8f79f9fc6ceef63de2d10ea",
+          "scope": "Untimed recorded output; excluded from benchmark timing populations. Model generated, with the same capped output budget as the timed trace.",
+          "label": "overflow",
+          "validated_lookup_hit_tokens": {
+            "local": 0.0,
+            "external": 8208.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "16K-mooncake",
+      "length": 16384,
+      "mode": "mooncake",
+      "seconds": 456.41973201185465,
+      "measurement": {
+        "directories": [
+          "/tmp/pr10491-production-matrix-20261206/16K-mooncake"
+        ],
+        "completed": 36,
+        "failed": 0,
+        "workload_sha256": "5d22b72b96b4028eb5cb4157c32125669da6399e5f2707ed6302dd747ff0d1c4",
+        "input_lens": [
+          16406,
+          16406,
+          16406,
+          16406,
+          16406,
+          16406,
+          16406,
+          16406,
+          16406,
+          16405,
+          16406,
+          16406
+        ],
+        "mean_ttft_ms": 390.45194784800213,
+        "hot_ttft_ms": 389.8982149031427,
+        "overflow_ttft_ms": 391.00568079286154,
+        "mean_audio_ttfp_ms": 735.8868004133304,
+        "mean_e2e_ms": 1005.0335585450132,
+        "round_mean_ttft_ms": [
+          384.50336549431086,
+          393.5151466478904,
+          393.3373314018051
+        ],
+        "native_operations": {
+          "lookup_wait": {
+            "seconds": 0.45299738459289074,
+            "count": 39.0,
+            "bytes": 0.0,
+            "mean_ms_per_record": 11.615317553663866
+          },
+          "lookup_exists": {
+            "seconds": 0.07220377400517464,
+            "count": 36.0,
+            "bytes": 0.0,
+            "mean_ms_per_record": 2.005660389032629
+          },
+          "joint_lookup": {
+            "seconds": 0.21220058761537075,
+            "count": 36.0,
+            "bytes": 0.0,
+            "mean_ms_per_record": 5.894460767093632
+          },
+          "save_exists": {
+            "seconds": 0.07183155417442322,
+            "count": 36.0,
+            "bytes": 0.0,
+            "mean_ms_per_record": 1.9953209492895339
+          },
+          "save_put": {
+            "seconds": 0.0,
+            "count": 0.0,
+            "bytes": 0.0,
+            "mean_ms_per_record": null
+          },
+          "hs_put": {
+            "seconds": 0.0,
+            "count": 0.0,
+            "bytes": 0.0,
+            "mean_ms_per_record": null
+          },
+          "hs_commit": {
+            "seconds": 0.0,
+            "count": 0.0,
+            "bytes": 0.0,
+            "mean_ms_per_record": null
+          },
+          "load_get": {
+            "seconds": 8.175630152225494,
+            "count": 36.0,
+            "bytes": 58038681600.0,
+            "mean_ms_per_record": 227.10083756181928
+          },
+          "hs_get": {
+            "seconds": 7.1356103010475636,
+            "count": 36.0,
+            "bytes": 4836556800.0,
+            "mean_ms_per_record": 198.21139725132122
+          },
+          "joint_load": {
+            "seconds": 8.315338298678398,
+            "count": 36.0,
+            "bytes": 4836556800.0,
+            "mean_ms_per_record": 230.9816194077333
+          }
+        },
+        "text_matches_all_rounds": true,
+        "audio_duration_matches_all_rounds": true
+      },
+      "samples": [
+        {
+          "success": true,
+          "error": "",
+          "generated_text": "The first entry in the document is for **Document 100** with the **catalogue identifier 156411172**",
+          "output_tokens": 32,
+          "ttft": 0.3877724874764681,
+          "latency": 1.060850189998746,
+          "audio_ttfp": 0.7903122659772635,
+          "audio_duration": 3.816875,
+          "audio_frames": 91605,
+          "audio_rtf": 0.2778264222840777,
+          "stage_metrics": {},
+          "stage_durations": null,
+          "server_ttft": null,
+          "server_queue_time": null,
+          "sample_rate": 24000,
+          "channels": 1,
+          "sample_width": 2,
+          "received_audio_chunks": 7,
+          "done": true,
+          "finish_reasons": [
+            "length"
+          ],
+          "continuity": {
+            "max_underrun_s": 0.0,
+            "underrun_event_count": 0,
+            "is_continuous": true
+          },
+          "output_sha256": "c78acbdfb3fef6065335078ae957a7fa8662b251bf594a3bf7614ac10b85c661",
+          "scope": "Untimed recorded output; excluded from benchmark timing populations. Model generated, with the same capped output budget as the timed trace.",
+          "label": "hot",
+          "validated_lookup_hit_tokens": {
+            "local": 0.0,
+            "external": 16400.0
+          }
+        },
+        {
+          "success": true,
+          "error": "",
+          "generated_text": "The first entry in the document is for a catalogue identifier 834680339. It contains information about the planet Mercury, which has",
+          "output_tokens": 32,
+          "ttft": 0.3930572681128979,
+          "latency": 1.0504004713147879,
+          "audio_ttfp": 0.7821074314415455,
+          "audio_duration": 3.816875,
+          "audio_frames": 91605,
+          "audio_rtf": 0.2751182193195486,
+          "stage_metrics": {},
+          "stage_durations": null,
+          "server_ttft": null,
+          "server_queue_time": null,
+          "sample_rate": 24000,
+          "channels": 1,
+          "sample_width": 2,
+          "received_audio_chunks": 7,
+          "done": true,
+          "finish_reasons": [
+            "length"
+          ],
+          "continuity": {
+            "max_underrun_s": 0.0,
+            "underrun_event_count": 0,
+            "is_continuous": true
+          },
+          "output_sha256": "5ffd0b3261b65e3c9b368447a4342df5048e8856e595306a0a5f715f0e11ea29",
+          "scope": "Untimed recorded output; excluded from benchmark timing populations. Model generated, with the same capped output budget as the timed trace.",
+          "label": "overflow",
+          "validated_lookup_hit_tokens": {
+            "local": 0.0,
+            "external": 16400.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "16K-two_level",
+      "length": 16384,
+      "mode": "two_level",
+      "seconds": 439.1168594099581,
+      "measurement": {
+        "directories": [
+          "/tmp/pr10491-production-matrix-20261206/16K-two_level"
+        ],
+        "completed": 36,
+        "failed": 0,
+        "workload_sha256": "5d22b72b96b4028eb5cb4157c32125669da6399e5f2707ed6302dd747ff0d1c4",
+        "input_lens": [
+          16406,
+          16406,
+          16406,
+          16406,
+          16406,
+          16406,
+          16406,
+          16406,
+          16406,
+          16405,
+          16406,
+          16406
+        ],
+        "mean_ttft_ms": 261.89100545727547,
+        "hot_ttft_ms": 121.90559723724921,
+        "overflow_ttft_ms": 401.8764136773016,
+        "mean_audio_ttfp_ms": 603.593686543819,
+        "mean_e2e_ms": 872.0236549981767,
+        "round_mean_ttft_ms": [
+          262.87749456241727,
+          251.05323906367022,
+          271.7422827457388
+        ],
+        "native_operations": {
+          "lookup_wait": {
+            "seconds": 0.2278732694685459,
+            "count": 21.0,
+            "bytes": 0.0,
+            "mean_ms_per_record": 10.851108069930758
+          },
+          "lookup_exists": {
+            "seconds": 0.03796425089240074,
+            "count": 18.0,
+            "bytes": 0.0,
+            "mean_ms_per_record": 2.109125049577819
+          },
+          "joint_lookup": {
+            "seconds": 0.1065965723246336,
+            "count": 18.0,
+            "bytes": 0.0,
+            "mean_ms_per_record": 5.922031795812978
+          },
+          "save_exists": {
+            "seconds": 0.0,
+            "count": 0.0,
+            "bytes": 0.0,
+            "mean_ms_per_record": null
+          },
+          "save_put": {
+            "seconds": 0.0,
+            "count": 0.0,
+            "bytes": 0.0,
+            "mean_ms_per_record": null
+          },
+          "hs_put": {
+            "seconds": 0.0,
+            "count": 0.0,
+            "bytes": 0.0,
+            "mean_ms_per_record": null
+          },
+          "hs_commit": {
+            "seconds": 0.0,
+            "count": 0.0,
+            "bytes": 0.0,
+            "mean_ms_per_record": null
+          },
+          "hs_get": {
+            "seconds": 3.476640122011304,
+            "count": 18.0,
+            "bytes": 2418278400.0,
+            "mean_ms_per_record": 193.14667344507245
+          },
+          "load_get": {
+            "seconds": 3.9982120655477047,
+            "count": 18.0,
+            "bytes": 29019340800.0,
+            "mean_ms_per_record": 222.12289253042803
+          },
+          "joint_load": {
+            "seconds": 4.74924392811954,
+            "count": 18.0,
+            "bytes": 2418278400.0,
+            "mean_ms_per_record": 263.84688489553
+          }
+        },
+        "text_matches_all_rounds": true,
+        "audio_duration_matches_all_rounds": true
+      },
+      "samples": [
+        {
+          "success": true,
+          "error": "",
+          "generated_text": "The first entry in the document is for **Document 100** with the **catalogue identifier 156411172**",
+          "output_tokens": 32,
+          "ttft": 0.11975804530084133,
+          "latency": 0.7343681454658508,
+          "audio_ttfp": 0.46460188552737236,
+          "audio_duration": 3.816875,
+          "audio_frames": 91605,
+          "audio_rtf": 0.19229454564368917,
+          "stage_metrics": {},
+          "stage_durations": null,
+          "server_ttft": null,
+          "server_queue_time": null,
+          "sample_rate": 24000,
+          "channels": 1,
+          "sample_width": 2,
+          "received_audio_chunks": 7,
+          "done": true,
+          "finish_reasons": [
+            "length"
+          ],
+          "continuity": {
+            "max_underrun_s": 0.0,
+            "underrun_event_count": 0,
+            "is_continuous": true
+          },
+          "output_sha256": "c78acbdfb3fef6065335078ae957a7fa8662b251bf594a3bf7614ac10b85c661",
+          "scope": "Untimed recorded output; excluded from benchmark timing populations. Model generated, with the same capped output budget as the timed trace.",
+          "label": "hot",
+          "validated_lookup_hit_tokens": {
+            "local": 16400.0,
+            "external": 0.0
+          }
+        },
+        {
+          "success": true,
+          "error": "",
+          "generated_text": "The first entry in the document is for a catalogue identifier 834680339. It contains information about the planet Mercury, which has",
+          "output_tokens": 32,
+          "ttft": 0.4028830286115408,
+          "latency": 1.0181570407003164,
+          "audio_ttfp": 0.7477800417691469,
+          "audio_duration": 3.816875,
+          "audio_frames": 91605,
+          "audio_rtf": 0.2666034581560891,
+          "stage_metrics": {},
+          "stage_durations": null,
+          "server_ttft": null,
+          "server_queue_time": null,
+          "sample_rate": 24000,
+          "channels": 1,
+          "sample_width": 2,
+          "received_audio_chunks": 7,
+          "done": true,
+          "finish_reasons": [
+            "length"
+          ],
+          "continuity": {
+            "max_underrun_s": 0.0,
+            "underrun_event_count": 0,
+            "is_continuous": true
+          },
+          "output_sha256": "5ffd0b3261b65e3c9b368447a4342df5048e8856e595306a0a5f715f0e11ea29",
+          "scope": "Untimed recorded output; excluded from benchmark timing populations. Model generated, with the same capped output budget as the timed trace.",
+          "label": "overflow",
+          "validated_lookup_hit_tokens": {
+            "local": 0.0,
+            "external": 16400.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "16K-local",
+      "length": 16384,
+      "mode": "local",
+      "seconds": 328.31296212784946,
+      "measurement": {
+        "directories": [
+          "/tmp/pr10491-production-matrix-20261206/16K-local"
+        ],
+        "completed": 36,
+        "failed": 0,
+        "workload_sha256": "5d22b72b96b4028eb5cb4157c32125669da6399e5f2707ed6302dd747ff0d1c4",
+        "input_lens": [
+          16406,
+          16406,
+          16406,
+          16406,
+          16406,
+          16406,
+          16406,
+          16406,
+          16406,
+          16405,
+          16406,
+          16406
+        ],
+        "mean_ttft_ms": 339.45733753757344,
+        "hot_ttft_ms": 143.63881562732988,
+        "overflow_ttft_ms": 535.275859447817,
+        "mean_audio_ttfp_ms": 650.7225706138545,
+        "mean_e2e_ms": 920.9969357794357,
+        "round_mean_ttft_ms": [
+          339.96216269830865,
+          340.1831469188134,
+          338.2267029955983
+        ],
+        "native_operations": {},
+        "text_matches_all_rounds": true,
+        "audio_duration_matches_all_rounds": true
+      },
+      "samples": [
+        {
+          "success": true,
+          "error": "",
+          "generated_text": "The first entry in the document is for **Document 100** with the **catalogue identifier 156411172**",
+          "output_tokens": 32,
+          "ttft": 0.14210904203355312,
+          "latency": 0.6956362761557102,
+          "audio_ttfp": 0.427285335958004,
+          "audio_duration": 3.816875,
+          "audio_frames": 91605,
+          "audio_rtf": 0.18213469042839697,
+          "stage_metrics": {},
+          "stage_durations": null,
+          "server_ttft": null,
+          "server_queue_time": null,
+          "sample_rate": 24000,
+          "channels": 1,
+          "sample_width": 2,
+          "received_audio_chunks": 7,
+          "done": true,
+          "finish_reasons": [
+            "length"
+          ],
+          "continuity": {
+            "max_underrun_s": 0.0,
+            "underrun_event_count": 0,
+            "is_continuous": true
+          },
+          "output_sha256": "c78acbdfb3fef6065335078ae957a7fa8662b251bf594a3bf7614ac10b85c661",
+          "scope": "Untimed recorded output; excluded from benchmark timing populations. Model generated, with the same capped output budget as the timed trace.",
+          "label": "hot",
+          "validated_lookup_hit_tokens": {
+            "local": 16400.0,
+            "external": 0.0
+          }
+        },
+        {
+          "success": true,
+          "error": "",
+          "generated_text": "The first entry in the document is for a catalogue identifier 834680339. It describes Mercury, which has a catalogue value of",
+          "output_tokens": 32,
+          "ttft": 0.5306429546326399,
+          "latency": 1.140467731282115,
+          "audio_ttfp": 0.8742972947657108,
+          "audio_duration": 3.816875,
+          "audio_frames": 91605,
+          "audio_rtf": 0.29868327724146965,
+          "stage_metrics": {},
+          "stage_durations": null,
+          "server_ttft": null,
+          "server_queue_time": null,
+          "sample_rate": 24000,
+          "channels": 1,
+          "sample_width": 2,
+          "received_audio_chunks": 7,
+          "done": true,
+          "finish_reasons": [
+            "length"
+          ],
+          "continuity": {
+            "max_underrun_s": 0.0,
+            "underrun_event_count": 0,
+            "is_continuous": true
+          },
+          "output_sha256": "667a8bd78d3487614c774c4513955edd50c7e3ce6f96a623805a967eac92140e",
+          "scope": "Untimed recorded output; excluded from benchmark timing populations. Model generated, with the same capped output budget as the timed trace.",
+          "label": "overflow",
+          "validated_lookup_hit_tokens": {
+            "local": 0.0,
+            "external": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "4K-two_level",
+      "length": 4096,
+      "mode": "two_level",
+      "seconds": 414.2622955478728,
+      "measurement": {
+        "directories": [
+          "/tmp/pr10491-production-matrix-20261206/4K-two_level"
+        ],
+        "completed": 36,
+        "failed": 0,
+        "workload_sha256": "b7902b99caa483dff1b0899e9cc66f7300094bd0c78bb344a9919dab8040dbee",
+        "input_lens": [
+          4118,
+          4117,
+          4118,
+          4118,
+          4118,
+          4117,
+          4118,
+          4118,
+          4118,
+          4118,
+          4118,
+          4117
+        ],
+        "mean_ttft_ms": 74.2075319091479,
+        "hot_ttft_ms": 33.35567139503029,
+        "overflow_ttft_ms": 115.05939242326552,
+        "mean_audio_ttfp_ms": 165.78815608388848,
+        "mean_e2e_ms": 426.34576067535414,
+        "round_mean_ttft_ms": [
+          74.39044055839379,
+          73.7839206121862,
+          74.44823455686371
+        ],
+        "native_operations": {
+          "lookup_wait": {
+            "seconds": 0.08331593684852123,
+            "count": 21.0,
+            "bytes": 0.0,
+            "mean_ms_per_record": 3.9674255642152967
+          },
+          "lookup_exists": {
+            "seconds": 0.016848502680659294,
+            "count": 18.0,
+            "bytes": 0.0,
+            "mean_ms_per_record": 0.9360279267032942
+          },
+          "joint_lookup": {
+            "seconds": 0.02782515622675419,
+            "count": 18.0,
+            "bytes": 0.0,
+            "mean_ms_per_record": 1.545842012597455
+          },
+          "save_exists": {
+            "seconds": 0.0,
+            "count": 0.0,
+            "bytes": 0.0,
+            "mean_ms_per_record": null
+          },
+          "save_put": {
+            "seconds": 0.0,
+            "count": 0.0,
+            "bytes": 0.0,
+            "mean_ms_per_record": null
+          },
+          "hs_put": {
+            "seconds": 0.0,
+            "count": 0.0,
+            "bytes": 0.0,
+            "mean_ms_per_record": null
+          },
+          "hs_commit": {
+            "seconds": 0.0,
+            "count": 0.0,
+            "bytes": 0.0,
+            "mean_ms_per_record": null
+          },
+          "load_get": {
+            "seconds": 1.0176133401691914,
+            "count": 18.0,
+            "bytes": 7276068864.0,
+            "mean_ms_per_record": 56.534074453843964
+          },
+          "hs_get": {
+            "seconds": 1.0749319102615118,
+            "count": 18.0,
+            "bytes": 606339072.0,
+            "mean_ms_per_record": 59.71843945897288
+          },
+          "joint_load": {
+            "seconds": 1.3169416654855013,
+            "count": 18.0,
+            "bytes": 606339072.0,
+            "mean_ms_per_record": 73.16342586030562
+          }
+        },
+        "text_matches_all_rounds": true,
+        "audio_duration_matches_all_rounds": true
+      },
+      "samples": [
+        {
+          "success": true,
+          "error": "",
+          "generated_text": "The first entry in the document, with catalogue identifier 156411172, is an observation of Mars. It has a catalogue value",
+          "output_tokens": 32,
+          "ttft": 0.03161388449370861,
+          "latency": 0.3846982717514038,
+          "audio_ttfp": 0.12098353542387486,
+          "audio_duration": 3.816875,
+          "audio_frames": 91605,
+          "audio_rtf": 0.10068065721547133,
+          "stage_metrics": {},
+          "stage_durations": null,
+          "server_ttft": null,
+          "server_queue_time": null,
+          "sample_rate": 24000,
+          "channels": 1,
+          "sample_width": 2,
+          "received_audio_chunks": 7,
+          "done": true,
+          "finish_reasons": [
+            "length"
+          ],
+          "continuity": {
+            "max_underrun_s": 0.0,
+            "underrun_event_count": 0,
+            "is_continuous": true
+          },
+          "output_sha256": "4785efb9e811189e8a941739486b5e9cc956cd1bca9ce67a090bdb7c4f793f5f",
+          "scope": "Untimed recorded output; excluded from benchmark timing populations. Model generated, with the same capped output budget as the timed trace.",
+          "label": "hot",
+          "validated_lookup_hit_tokens": {
+            "local": 4112.0,
+            "external": 0.0
+          }
+        },
+        {
+          "success": true,
+          "error": "",
+          "generated_text": "The first entry in the document, with catalogue identifier 834680339, is an entry for Mercury. It has a catalogue value",
+          "output_tokens": 32,
+          "ttft": 0.11441739089787006,
+          "latency": 0.46598282642662525,
+          "audio_ttfp": 0.2061622254550457,
+          "audio_duration": 3.816875,
+          "audio_frames": 91605,
+          "audio_rtf": 0.122017893694379,
+          "stage_metrics": {},
+          "stage_durations": null,
+          "server_ttft": null,
+          "server_queue_time": null,
+          "sample_rate": 24000,
+          "channels": 1,
+          "sample_width": 2,
+          "received_audio_chunks": 7,
+          "done": true,
+          "finish_reasons": [
+            "length"
+          ],
+          "continuity": {
+            "max_underrun_s": 0.0,
+            "underrun_event_count": 0,
+            "is_continuous": true
+          },
+          "output_sha256": "4b4683e882e716d9a689bb43f8d17ddd4ee7d9ad33da9985ad1346d781936c56",
+          "scope": "Untimed recorded output; excluded from benchmark timing populations. Model generated, with the same capped output budget as the timed trace.",
+          "label": "overflow",
+          "validated_lookup_hit_tokens": {
+            "local": 0.0,
+            "external": 4112.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "4K-local",
+      "length": 4096,
+      "mode": "local",
+      "seconds": 292.6789001580328,
+      "measurement": {
+        "directories": [
+          "/tmp/pr10491-production-matrix-20261206/4K-local"
+        ],
+        "completed": 36,
+        "failed": 0,
+        "workload_sha256": "b7902b99caa483dff1b0899e9cc66f7300094bd0c78bb344a9919dab8040dbee",
+        "input_lens": [
+          4118,
+          4117,
+          4118,
+          4118,
+          4118,
+          4117,
+          4118,
+          4118,
+          4118,
+          4118,
+          4118,
+          4117
+        ],
+        "mean_ttft_ms": 81.54495262230436,
+        "hot_ttft_ms": 35.80146593352159,
+        "overflow_ttft_ms": 127.28843931108713,
+        "mean_audio_ttfp_ms": 180.44738435289926,
+        "mean_e2e_ms": 442.27673723879786,
+        "round_mean_ttft_ms": [
+          82.07054467250903,
+          80.18885475272934,
+          82.37545844167471
+        ],
+        "native_operations": {},
+        "text_matches_all_rounds": true,
+        "audio_duration_matches_all_rounds": true
+      },
+      "samples": [
+        {
+          "success": true,
+          "error": "",
+          "generated_text": "The first entry in the document, with catalogue identifier 156411172, is an observation of Mars. It has a catalogue value",
+          "output_tokens": 32,
+          "ttft": 0.03449850529432297,
+          "latency": 0.38642815686762333,
+          "audio_ttfp": 0.1264340840280056,
+          "audio_duration": 3.816875,
+          "audio_frames": 91605,
+          "audio_rtf": 0.10111841024071178,
+          "stage_metrics": {},
+          "stage_durations": null,
+          "server_ttft": null,
+          "server_queue_time": null,
+          "sample_rate": 24000,
+          "channels": 1,
+          "sample_width": 2,
+          "received_audio_chunks": 7,
+          "done": true,
+          "finish_reasons": [
+            "length"
+          ],
+          "continuity": {
+            "max_underrun_s": 0.0,
+            "underrun_event_count": 0,
+            "is_continuous": true
+          },
+          "output_sha256": "4785efb9e811189e8a941739486b5e9cc956cd1bca9ce67a090bdb7c4f793f5f",
+          "scope": "Untimed recorded output; excluded from benchmark timing populations. Model generated, with the same capped output budget as the timed trace.",
+          "label": "hot",
+          "validated_lookup_hit_tokens": {
+            "local": 4112.0,
+            "external": 0.0
+          }
+        },
+        {
+          "success": true,
+          "error": "",
+          "generated_text": "The first entry in the document, with catalogue identifier 834680339, is an entry for Mercury. It has a catalogue value",
+          "output_tokens": 32,
+          "ttft": 0.12470853328704834,
+          "latency": 0.48834422416985035,
+          "audio_ttfp": 0.22620462998747826,
+          "audio_duration": 3.816875,
+          "audio_frames": 91605,
+          "audio_rtf": 0.12784851091240282,
+          "stage_metrics": {},
+          "stage_durations": null,
+          "server_ttft": null,
+          "server_queue_time": null,
+          "sample_rate": 24000,
+          "channels": 1,
+          "sample_width": 2,
+          "received_audio_chunks": 7,
+          "done": true,
+          "finish_reasons": [
+            "length"
+          ],
+          "continuity": {
+            "max_underrun_s": 0.0,
+            "underrun_event_count": 0,
+            "is_continuous": true
+          },
+          "output_sha256": "4b4683e882e716d9a689bb43f8d17ddd4ee7d9ad33da9985ad1346d781936c56",
+          "scope": "Untimed recorded output; excluded from benchmark timing populations. Model generated, with the same capped output budget as the timed trace.",
+          "label": "overflow",
+          "validated_lookup_hit_tokens": {
+            "local": 0.0,
+            "external": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "name": "4K-mooncake",
+      "length": 4096,
+      "mode": "mooncake",
+      "seconds": 405.12440006248653,
+      "measurement": {
+        "directories": [
+          "/tmp/pr10491-production-matrix-20261206/4K-mooncake"
+        ],
+        "completed": 36,
+        "failed": 0,
+        "workload_sha256": "b7902b99caa483dff1b0899e9cc66f7300094bd0c78bb344a9919dab8040dbee",
+        "input_lens": [
+          4118,
+          4117,
+          4118,
+          4118,
+          4118,
+          4117,
+          4118,
+          4118,
+          4118,
+          4118,
+          4118,
+          4117
+        ],
+        "mean_ttft_ms": 103.30697149038315,
+        "hot_ttft_ms": 103.63171197887924,
+        "overflow_ttft_ms": 102.98223100188706,
+        "mean_audio_ttfp_ms": 197.83334956607885,
+        "mean_e2e_ms": 459.3206946220663,
+        "round_mean_ttft_ms": [
+          102.95789906134208,
+          103.39029009143512,
+          103.57272531837225
+        ],
+        "native_operations": {
+          "lookup_wait": {
+            "seconds": 0.16160034015774727,
+            "count": 39.0,
+            "bytes": 0.0,
+            "mean_ms_per_record": 4.143598465583263
+          },
+          "lookup_exists": {
+            "seconds": 0.03263184614479542,
+            "count": 36.0,
+            "bytes": 0.0,
+            "mean_ms_per_record": 0.9064401706887616
+          },
+          "joint_lookup": {
+            "seconds": 0.057997794821858406,
+            "count": 36.0,
+            "bytes": 0.0,
+            "mean_ms_per_record": 1.6110498561627336
+          },
+          "save_exists": {
+            "seconds": 0.02413783222436905,
+            "count": 36.0,
+            "bytes": 0.0,
+            "mean_ms_per_record": 0.6704953395658069
+          },
+          "save_put": {
+            "seconds": 0.0,
+            "count": 0.0,
+            "bytes": 0.0,
+            "mean_ms_per_record": null
+          },
+          "hs_put": {
+            "seconds": 0.0,
+            "count": 0.0,
+            "bytes": 0.0,
+            "mean_ms_per_record": null
+          },
+          "hs_commit": {
+            "seconds": 0.0,
+            "count": 0.0,
+            "bytes": 0.0,
+            "mean_ms_per_record": null
+          },
+          "load_get": {
+            "seconds": 2.0773880779743195,
+            "count": 36.0,
+            "bytes": 14552137728.0,
+            "mean_ms_per_record": 57.70522438817554
+          },
+          "hs_get": {
+            "seconds": 2.1703127156943083,
+            "count": 36.0,
+            "bytes": 1212678144.0,
+            "mean_ms_per_record": 60.286464324841894
+          },
+          "joint_load": {
+            "seconds": 2.2107122261077166,
+            "count": 36.0,
+            "bytes": 1212678144.0,
+            "mean_ms_per_record": 61.40867294743657
+          }
+        },
+        "text_matches_all_rounds": true,
+        "audio_duration_matches_all_rounds": true
+      },
+      "samples": [
+        {
+          "success": true,
+          "error": "",
+          "generated_text": "The first entry in the document, with catalogue identifier 156411172, is an observation of Mars. It has a catalogue value",
+          "output_tokens": 32,
+          "ttft": 0.10124427825212479,
+          "latency": 0.4550148192793131,
+          "audio_ttfp": 0.19382676854729652,
+          "audio_duration": 3.816875,
+          "audio_frames": 91605,
+          "audio_rtf": 0.11908775785657609,
+          "stage_metrics": {},
+          "stage_durations": null,
+          "server_ttft": null,
+          "server_queue_time": null,
+          "sample_rate": 24000,
+          "channels": 1,
+          "sample_width": 2,
+          "received_audio_chunks": 7,
+          "done": true,
+          "finish_reasons": [
+            "length"
+          ],
+          "continuity": {
+            "max_underrun_s": 0.0,
+            "underrun_event_count": 0,
+            "is_continuous": true
+          },
+          "output_sha256": "4785efb9e811189e8a941739486b5e9cc956cd1bca9ce67a090bdb7c4f793f5f",
+          "scope": "Untimed recorded output; excluded from benchmark timing populations. Model generated, with the same capped output budget as the timed trace.",
+          "label": "hot",
+          "validated_lookup_hit_tokens": {
+            "local": 0.0,
+            "external": 4112.0
+          }
+        },
+        {
+          "success": true,
+          "error": "",
+          "generated_text": "The first entry in the document, with catalogue identifier 834680339, is an entry for Mercury. It has a catalogue value",
+          "output_tokens": 32,
+          "ttft": 0.09937332198023796,
+          "latency": 0.45187361538410187,
+          "audio_ttfp": 0.1910586953163147,
+          "audio_duration": 3.816875,
+          "audio_frames": 91605,
+          "audio_rtf": 0.11829510440954467,
+          "stage_metrics": {},
+          "stage_durations": null,
+          "server_ttft": null,
+          "server_queue_time": null,
+          "sample_rate": 24000,
+          "channels": 1,
+          "sample_width": 2,
+          "received_audio_chunks": 7,
+          "done": true,
+          "finish_reasons": [
+            "length"
+          ],
+          "continuity": {
+            "max_underrun_s": 0.0,
+            "underrun_event_count": 0,
+            "is_continuous": true
+          },
+          "output_sha256": "4b4683e882e716d9a689bb43f8d17ddd4ee7d9ad33da9985ad1346d781936c56",
+          "scope": "Untimed recorded output; excluded from benchmark timing populations. Model generated, with the same capped output budget as the timed trace.",
+          "label": "overflow",
+          "validated_lookup_hit_tokens": {
+            "local": 0.0,
+            "external": 4112.0
+          }
+        }
+      ]
+    }
+  ],
+  "case_plan": [
+    [
+      8192,
+      "local"
+    ],
+    [
+      8192,
+      "two_level"
+    ],
+    [
+      8192,
+      "mooncake"
+    ],
+    [
+      16384,
+      "mooncake"
+    ],
+    [
+      16384,
+      "two_level"
+    ],
+    [
+      16384,
+      "local"
+    ],
+    [
+      4096,
+      "two_level"
+    ],
+    [
+      4096,
+      "local"
+    ],
+    [
+      4096,
+      "mooncake"
+    ]
+  ],
+  "started_unix": 1796491137.5371134,
+  "gpu_ids": "0,1",
+  "pid": 3548893,
+  "scripts": {
+    "run_matrix.py": "f494af73a528b47aa40a0cbdc02815422f811020bea90c7ae8379f309af0e5c9",
+    "benchmark_production.py": "72e883b06426390d045268e14023d8e156ea266578cf03ca77a64af39934a71c",
+    "sample_stream.py": "0a0c96903b4be8c8aac6124e8d2096e3fafba266c52ac360d9b89afa3de5a6a5"
+  },
+  "updated_unix": 1796494644.1400487,
+  "current": null,
+  "command": [
+    "/tmp/pr10491-progress-20261128/.venv/bin/python",
+    "/tmp/pr10491-production-matrix-20261206/benchmark_production.py",
+    "--source",
+    "/tmp/pr10491-progress-20261128",
+    "--model",
+    "/tmp/pr10491-model/26291f793822fb6be9555850f06dfe95f2d7e695",
+    "--model-revision",
+    "26291f793822fb6be9555850f06dfe95f2d7e695",
+    "--deploy-config",
+    "/tmp/pr10491-length-configs-20261205/BLNHC.yaml",
+    "--mode",
+    "mooncake",
+    "--output-dir",
+    "/tmp/pr10491-production-matrix-20261206/4K-mooncake",
+    "--num-gpu-blocks",
+    "1024",
+    "--block-size",
+    "16",
+    "--prefix-tokens",
+    "4096",
+    "--hot-documents",
+    "1",
+    "--overflow-documents",
+    "6",
+    "--rounds",
+    "3",
+    "--concurrency",
+    "1",
+    "--output-tokens",
+    "32",
+    "--audio-output-tokens",
+    "48",
+    "--store-size",
+    "8GB",
+    "--transfer-buffer-size",
+    "1GB",
+    "--max-hs-bytes",
+    "268435456",
+    "--workloads",
+    "mixed",
+    "--startup-timeout",
+    "1200"
+  ],
+  "finished_unix": 1796494644.1400464
+}

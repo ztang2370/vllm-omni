@@ -1,0 +1,13 @@
+{
+  "scope": "Capture tensors and bulk HS buffers; native configured transfer/Store buffers and fixed local pool are accounted separately as before.",
+  "lookahead_batches": 1,
+  "store_batch_target_bytes": 16777216,
+  "read_workers": 2,
+  "decode_workers_per_active_read": 2,
+  "io_workers_per_active_read": 1,
+  "bulk_bound": "Let R be restored row bytes, C the current batch and N the next. Current decoded block buffers are bounded by C. Output R + current encoded C + decoded C + native/Python next buffers 2N <= R + 2(C+N) <= 3R. Only one next batch exists. Known-format headers use the existing allowance.",
+  "decoder_evidence": "Installed safetensors.torch.load calls deserialize then torch.frombuffer on returned data; it does not clone the returned tensor again. Current group buffers never exceed the current batch.",
+  "native_evidence": "Mooncake 0.3.14 get_batch retains batch BufferHandles while constructing Python bytes and returns them; no third full host copy on the CPU branch. See archived fixed-tag store_py.cpp lines704-748.",
+  "lifetime": "The per-read I/O and decode contexts drain all work, including submissions that queued then raised, before the parent future resolves.",
+  "recorded_unix": 1796489831.5008008
+}

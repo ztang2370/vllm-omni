@@ -1,0 +1,6 @@
+vllm:prefix_cache_hits_total{model_name="/tmp/pr10491-model/26291f793822fb6be9555850f06dfe95f2d7e695",replica="0",stage="0"} 426416.0
+vllm:prefix_cache_hits_total{model_name="/tmp/pr10491-model/26291f793822fb6be9555850f06dfe95f2d7e695",replica="0",stage="1"} 0.0
+vllm:prefix_cache_hits_total{model_name="/tmp/pr10491-model/26291f793822fb6be9555850f06dfe95f2d7e695",replica="0",stage="2"} 0.0
+vllm:external_prefix_cache_hits_total{model_name="/tmp/pr10491-model/26291f793822fb6be9555850f06dfe95f2d7e695",replica="0",stage="0"} 0.0
+vllm:external_prefix_cache_hits_total{model_name="/tmp/pr10491-model/26291f793822fb6be9555850f06dfe95f2d7e695",replica="0",stage="1"} 0.0
+vllm:external_prefix_cache_hits_total{model_name="/tmp/pr10491-model/26291f793822fb6be9555850f06dfe95f2d7e695",replica="0",stage="2"} 0.0

@@ -1,0 +1,6 @@
+{
+  "previous": "/tmp/pr10491-overflow-opt-20261205/hook-v2/sitecustomize.py",
+  "previous_sha256": "137b59c5e0c2cb27a07abf8c4de2f65bd16c51a22e7df2c5b7df68ebd8568133",
+  "new_sha256": "860b40610787b1fcb830d97736361514635067c8746c5b7ae638122ac80eef3c",
+  "new_helper_sha256": "44f0df0414f485f5687d84449caba45393b4c306b28362f3b32ad94bd327d962"
+}

@@ -1,0 +1,86 @@
+[
+  {
+    "label": "4K-prefetch-study-prefetch-old-a",
+    "round": 1,
+    "mean": 74.68857864538829,
+    "hot": 30.20247630774975,
+    "overflow": 119.17468098302682
+  },
+  {
+    "label": "4K-prefetch-study-prefetch-old-a",
+    "round": 2,
+    "mean": 75.34175273030996,
+    "hot": 30.995802953839302,
+    "overflow": 119.68770250678062
+  },
+  {
+    "label": "4K-prefetch-study-prefetch-old-a",
+    "round": 3,
+    "mean": 74.92908804366986,
+    "hot": 30.9597613910834,
+    "overflow": 118.89841469625632
+  },
+  {
+    "label": "4K-prefetch-study-prefetch-new-a",
+    "round": 1,
+    "mean": 70.81162262087066,
+    "hot": 30.583680296937626,
+    "overflow": 111.03956494480371
+  },
+  {
+    "label": "4K-prefetch-study-prefetch-new-a",
+    "round": 2,
+    "mean": 72.35770750169952,
+    "hot": 31.38956862191359,
+    "overflow": 113.32584638148546
+  },
+  {
+    "label": "4K-prefetch-study-prefetch-new-a",
+    "round": 3,
+    "mean": 70.90961979702115,
+    "hot": 30.555123773713905,
+    "overflow": 111.2641158203284
+  },
+  {
+    "label": "4K-prefetch-study-prefetch-old-b",
+    "round": 1,
+    "mean": 74.65267119308312,
+    "hot": 30.578269933660824,
+    "overflow": 118.72707245250542
+  },
+  {
+    "label": "4K-prefetch-study-prefetch-old-b",
+    "round": 2,
+    "mean": 76.55738790829976,
+    "hot": 32.006584418316685,
+    "overflow": 121.10819139828284
+  },
+  {
+    "label": "4K-prefetch-study-prefetch-old-b",
+    "round": 3,
+    "mean": 73.9715937525034,
+    "hot": 30.019790244599182,
+    "overflow": 117.92339726040761
+  },
+  {
+    "label": "4K-prefetch-study-prefetch-new-b",
+    "round": 1,
+    "mean": 70.33729118605454,
+    "hot": 29.950374737381935,
+    "overflow": 110.72420763472716
+  },
+  {
+    "label": "4K-prefetch-study-prefetch-new-b",
+    "round": 2,
+    "mean": 72.41787031913798,
+    "hot": 31.486225314438343,
+    "overflow": 113.3495153238376
+  },
+  {
+    "label": "4K-prefetch-study-prefetch-new-b",
+    "round": 3,
+    "mean": 70.51841697345178,
+    "hot": 30.208873562514782,
+    "overflow": 110.82796038438876
+  }
+]

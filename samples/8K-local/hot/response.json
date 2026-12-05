@@ -1,0 +1,36 @@
+{
+  "success": true,
+  "error": "",
+  "generated_text": "The first entry in the document is **Document 100 with catalogue identifier 156411172**. It is followed by",
+  "output_tokens": 32,
+  "ttft": 0.07411606051027775,
+  "latency": 0.5103132594376802,
+  "audio_ttfp": 0.24182952009141445,
+  "audio_duration": 3.816875,
+  "audio_frames": 91605,
+  "audio_rtf": 0.13345298721022392,
+  "stage_metrics": {},
+  "stage_durations": null,
+  "server_ttft": null,
+  "server_queue_time": null,
+  "sample_rate": 24000,
+  "channels": 1,
+  "sample_width": 2,
+  "received_audio_chunks": 7,
+  "done": true,
+  "finish_reasons": [
+    "length"
+  ],
+  "continuity": {
+    "max_underrun_s": 0.0,
+    "underrun_event_count": 0,
+    "is_continuous": true
+  },
+  "output_sha256": "18ec7ba282d44c1d2d032abe13627c49be90fc634b2bd435956caa84759e0e28",
+  "scope": "Untimed recorded output; excluded from benchmark timing populations. Model generated, with the same capped output budget as the timed trace.",
+  "label": "hot",
+  "validated_lookup_hit_tokens": {
+    "local": 8208.0,
+    "external": 0.0
+  }
+}

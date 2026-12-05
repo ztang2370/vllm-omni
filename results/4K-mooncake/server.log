@@ -1,0 +1,690 @@
+W1206 02:10:45.067000 3677842 .venv/lib/python3.12/site-packages/torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+W1206 02:10:45.067000 3677842 .venv/lib/python3.12/site-packages/torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+W1206 02:10:45.068000 3677842 .venv/lib/python3.12/site-packages/torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+(MainProcess pid=3677842) INFO 12-06 02:10:58 [logo.py:52]        █     █     █▄   ▄█       ▄▀▀▀▀▄ █▄   ▄█ █▄    █ ▀█▀ 
+(MainProcess pid=3677842) INFO 12-06 02:10:58 [logo.py:52]  ▄▄ ▄█ █     █     █ ▀▄▀ █  ▄▄▄  █    █ █ ▀▄▀ █ █ ▀▄  █  █  
+(MainProcess pid=3677842) INFO 12-06 02:10:58 [logo.py:52]   █▄█▀ █     █     █     █       █    █ █     █ █   ▀▄█  █  
+(MainProcess pid=3677842) INFO 12-06 02:10:58 [logo.py:52]    ▀▀  ▀▀▀▀▀ ▀▀▀▀▀ ▀     ▀        ▀▀▀▀  ▀     ▀ ▀     ▀ ▀▀▀ 
+(MainProcess pid=3677842) INFO 12-06 02:10:58 [logo.py:52] 
+(APIServer pid=3677842) INFO 12-06 02:10:58 [startup.py:38] vLLM server version 0.34.0, serving model /tmp/pr10491-model/26291f793822fb6be9555850f06dfe95f2d7e695
+(APIServer pid=3677842) INFO 12-06 02:10:58 [startup.py:96] non-default args: {'model_tag': '/tmp/pr10491-model/26291f793822fb6be9555850f06dfe95f2d7e695', 'host': '127.0.0.1', 'port': 27821, 'model': '/tmp/pr10491-model/26291f793822fb6be9555850f06dfe95f2d7e695', 'revision': '26291f793822fb6be9555850f06dfe95f2d7e695'}
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='default': {'mrope_section', 'interleaved'}
+(APIServer pid=3677842) INFO 12-06 02:10:58 [omni_base.py:217] [AsyncOmni] Initializing with model /tmp/pr10491-model/26291f793822fb6be9555850f06dfe95f2d7e695
+(APIServer pid=3677842) INFO 12-06 02:10:58 [omni_engine_base.py:206] [OmniEngine] Initializing with model /tmp/pr10491-model/26291f793822fb6be9555850f06dfe95f2d7e695
+(APIServer pid=3677842) INFO 12-06 02:10:58 [omni_engine_base.py:368] [OmniEngine] Launching Orchestrator thread with 3 stages
+(APIServer pid=3677842) INFO 12-06 02:10:58 [initialization.py:452] Loaded OmniTransferConfig with 2 connector configurations
+(APIServer pid=3677842) INFO 12-06 02:10:58 [arg_utils.py:259] [Omni] kv_transfer_config: kv_connector=OmniMooncakeStoreConnector
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='default': {'mrope_section', 'interleaved'}
+(APIServer pid=3677842) INFO 12-06 02:10:58 [model.py:761] Resolved architecture: Qwen3OmniMoeForConditionalGeneration
+(APIServer pid=3677842) INFO 12-06 02:10:58 [model.py:2214] Using max model len 4640
+(APIServer pid=3677842) WARNING 12-06 02:10:58 [model.py:1136] Model does not support mm_device_do_normalize, forcing mm_device_do_normalize = False.
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='default': {'mrope_section', 'interleaved'}
+(APIServer pid=3677842) INFO 12-06 02:10:59 [kernel.py:517] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'], gelu_and_mul_sparse=['triton', 'native'])
+(APIServer pid=3677842) INFO 12-06 02:10:59 [vllm.py:2961] EC/KV consumer: accepting pre-computed-embedding inputs, which this role is sent by definition.
+(APIServer pid=3677842) INFO 12-06 02:10:59 [vllm.py:2965] EC/KV consumer: pre-computed-embedding inputs may omit the embedding tensor.
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='default': {'mrope_section', 'interleaved'}
+(APIServer pid=3677842) INFO 12-06 02:10:59 [model.py:761] Resolved architecture: Qwen3OmniMoeForConditionalGeneration
+(APIServer pid=3677842) INFO 12-06 02:10:59 [model.py:2214] Using max model len 65536
+(APIServer pid=3677842) WARNING 12-06 02:10:59 [model.py:1136] Model does not support mm_device_do_normalize, forcing mm_device_do_normalize = False.
+(APIServer pid=3677842) INFO 12-06 02:10:59 [model.py:2214] Using max model len 65536
+(APIServer pid=3677842) INFO 12-06 02:10:59 [scheduler.py:354] Chunked prefill is enabled with max_num_batched_tokens=32768.
+(APIServer pid=3677842) INFO 12-06 02:10:59 [kernel.py:517] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'], gelu_and_mul_sparse=['triton', 'native'])
+(APIServer pid=3677842) INFO 12-06 02:10:59 [stage_init_utils.py:807] [stage_init] Set moe_backend=triton for Qwen3-Omni stage
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='default': {'mrope_section', 'interleaved'}
+(APIServer pid=3677842) INFO 12-06 02:10:59 [model.py:761] Resolved architecture: Qwen3OmniMoeForConditionalGeneration
+(APIServer pid=3677842) INFO 12-06 02:10:59 [model.py:2214] Using max model len 65536
+(APIServer pid=3677842) WARNING 12-06 02:10:59 [model.py:1136] Model does not support mm_device_do_normalize, forcing mm_device_do_normalize = False.
+(APIServer pid=3677842) WARNING 12-06 02:10:59 [arg_utils.py:3096] This model does not officially support disabling chunked prefill. Disabling this manually may cause the engine to crash or produce incorrect outputs.
+(APIServer pid=3677842) INFO 12-06 02:10:59 [kernel.py:517] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'], gelu_and_mul_sparse=['triton', 'native'])
+(APIServer pid=3677842) INFO 12-06 02:10:59 [stage_utils.py:178] Stage 0 logical-to-physical device mapping: 0->0
+(APIServer pid=3677842) INFO 12-06 02:10:59 [stage_utils.py:178] Stage 1 logical-to-physical device mapping: 1->1
+(APIServer pid=3677842) INFO 12-06 02:10:59 [stage_utils.py:178] Stage 2 logical-to-physical device mapping: 1->1
+(APIServer pid=3677842) INFO 12-06 02:10:59 [stage_utils.py:178] Stage 0 logical-to-physical device mapping: 0->0
+(APIServer pid=3677842) INFO 12-06 02:10:59 [stage_utils.py:178] Stage 1 logical-to-physical device mapping: 1->1
+(APIServer pid=3677842) INFO 12-06 02:10:59 [stage_init_utils.py:1081] [stage_init] Stage-0 applied runtime env keys: ['VLLM_KV_CACHE_LAYOUT']
+(APIServer pid=3677842) INFO 12-06 02:10:59 [numa_utils.py:140] Auto-detected NUMA nodes for GPUs: [0]
+(APIServer pid=3677842) INFO 12-06 02:10:59 [numa_utils.py:607] Launching worker subprocess (local_rank=0, dp_local_rank=0) with numactl --cpunodebind=0 --preferred=0
+(APIServer pid=3677842) INFO 12-06 02:10:59 [numa_utils.py:140] Auto-detected NUMA nodes for GPUs: [0]
+(APIServer pid=3677842) INFO 12-06 02:10:59 [numa_utils.py:607] Launching worker subprocess (local_rank=0, dp_local_rank=0) with numactl --cpunodebind=0 --preferred=0
+W1206 02:11:00.936000 3678143 .venv/lib/python3.12/site-packages/torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+W1206 02:11:00.937000 3678143 .venv/lib/python3.12/site-packages/torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+W1206 02:11:00.937000 3678143 .venv/lib/python3.12/site-packages/torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+W1206 02:11:00.988000 3678151 .venv/lib/python3.12/site-packages/torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+W1206 02:11:00.989000 3678151 .venv/lib/python3.12/site-packages/torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+W1206 02:11:00.989000 3678151 .venv/lib/python3.12/site-packages/torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+(StageEngineCoreProc_stage0_replica0 pid=3678143) INFO 12-06 02:11:12 [core.py:153] Initializing a V1 LLM engine (v0.34.0) with config: model='/tmp/pr10491-model/26291f793822fb6be9555850f06dfe95f2d7e695', speculative_config=None, tokenizer='/tmp/pr10491-model/26291f793822fb6be9555850f06dfe95f2d7e695', skip_tokenizer_init=False, tokenizer_mode=auto, revision=26291f793822fb6be9555850f06dfe95f2d7e695, tokenizer_revision=26291f793822fb6be9555850f06dfe95f2d7e695, trust_remote_code=True, dtype=torch.bfloat16, max_seq_len=4640, download_dir=None, load_format=auto, tensor_parallel_size=1, pipeline_parallel_size=1, data_parallel_size=1, decode_context_parallel_size=1, dcp_comm_backend=ag_rs, disable_custom_all_reduce=False, quantization=None, quantization_config=None, enforce_eager=False, aux_output_config=AuxOutputConfig(enable_return_routed_experts=False, max_bytes=None), kv_cache_dtype=auto, device_config=cuda, structured_outputs_config=StructuredOutputsConfig(backend='auto', disable_any_whitespace=False, disable_additional_properties=False, reasoning_parser='', reasoning_parser_plugin='', enable_in_reasoning=False), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None, per_request_spec_decode_metrics='none', kv_cache_metrics=False, kv_cache_metrics_sample=0.01, custom_histogram_buckets=None, cudagraph_metrics=False, enable_layerwise_nvtx_tracing=False, enable_mfu_metrics=False, enable_mm_processor_stats=False, enable_logging_iteration_details=False, jit_monitor_mode='warn', jit_monitor_verbose=False), seed=0, served_model_name=/tmp/pr10491-model/26291f793822fb6be9555850f06dfe95f2d7e695, enable_prefix_caching=False, enable_chunked_prefill=True, pooler_config=None, compilation_config={'mode': <CompilationMode.VLLM_COMPILE: 3>, 'debug_dump_path': None, 'cache_dir': '', 'compile_cache_save_format': 'binary', 'backend': 'inductor', 'custom_ops': ['+rotary_embedding', 'none'], 'ir_enable_torch_wrap': True, 'splitting_ops': ['vllm::unified_attention_with_output', 'vllm::unified_mla_attention_with_output', 'vllm::mamba_mixer2', 'vllm::mamba_mixer', 'vllm::short_conv', 'vllm::zaya_cca', 'vllm::qwen4_exp_ple_short_conv', 'vllm::qwen4_exp_qsa_with_output', 'vllm::qwen4_exp_qsa_prepare_with_output', 'vllm::linear_attention', 'vllm::qwen_gdn_attention_core', 'vllm::qwen_gdn_attention_core_fused_norm_packed', 'vllm::gdn_attention_core_xpu', 'vllm::olmo_hybrid_gdn_full_forward', 'vllm::sparse_attn_indexer', 'vllm::rocm_aiter_sparse_attn_indexer', 'vllm::deepseek_v4_attention', 'vllm::hpc_rope_norm_forward', 'vllm::step5_csa_attention', 'vllm::unified_kv_cache_update', 'vllm::unified_mla_kv_cache_update'], 'compile_mm_encoder': False, 'cudagraph_mm_encoder': False, 'encoder_cudagraph_token_budgets': [], 'encoder_cudagraph_max_token_budget': 5120, 'encoder_cudagraph_max_vision_items_per_batch': 0, 'encoder_cudagraph_max_frames_per_batch': None, 'cudagraph_decoder_replay': True, 'decoder_replay_cudagraph_capture_sizes': [], 'decoder_replay_trim_threshold': 768, 'compile_sizes': [], 'compile_ranges_endpoints': [2048], 'inductor_compile_config': {'enable_auto_functionalized_v2': False, 'combo_kernels': True, 'benchmark_combo_kernel': True}, 'inductor_passes': {}, 'cudagraph_mode': <CUDAGraphMode.FULL_AND_PIECEWISE: (2, 1)>, 'use_breakable_cudagraph': False, 'cudagraph_num_of_warmups': 1, 'cudagraph_capture_sizes': [1, 2, 4, 8, 16, 24, 32, 40, 48, 56, 64, 72, 80, 88, 96, 104, 112, 120, 128], 'prefill_cudagraph_capture_token_sizes': [1, 2, 4, 8, 16, 24, 32, 40, 48, 56, 64, 72, 80, 88, 96, 104, 112, 120, 128], 'max_prefill_cudagraph_capture_tokens': 128, 'decode_cudagraph_capture_request_sizes': [1, 2, 4, 8, 16, 24, 32, 40, 48, 56, 64], 'max_decode_cudagraph_capture_requests': 64, 'max_decode_cudagraph_capture_tokens': None, 'cudagraph_copy_inputs': False, 'cudagraph_specialize_lora': True, 'use_inductor_graph_partition': False, 'pass_config': {'fuse_norm_quant': False, 'fuse_act_quant': False, 'fuse_attn_quant': False, 'fuse_allreduce_rms': False, 'enable_qk_norm_rope_fusion': False, 'fuse_rope_kvcache_cat_mla': False, 'fuse_act_padding': False, 'fuse_qk_norm_rope_kvcache': False}, 'max_cudagraph_capture_size': 128, 'dynamic_shapes_config': {'type': <DynamicShapesType.BACKED: 'backed'>, 'evaluate_guards': False, 'assume_32_bit_indexing': False}, 'local_cache_dir': None, 'fast_moe_cold_start': False, 'static_all_moe_layers': []}, kernel_config=KernelConfig(ir_op_priority=IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'], gelu_and_mul_sparse=['triton', 'native']), enable_flashinfer_autotune=True, enable_rocm_segmented_attn_autotune=False, enable_rocm_aiter_gemm_warmup=False, enable_cutedsl_warmup=True, enable_jit_warmup=True, monokernel=False, moe_backend='triton', sparse_indexer_topk_backend='auto', linear_backend='auto', linear_backend_per_quant=None, rdna_hybrid_w4a16_prefill_dequant='disable')
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='default': {'mrope_section', 'interleaved'}
+(StageEngineCoreProc_stage1_replica0 pid=3678151) INFO 12-06 02:11:13 [core.py:153] Initializing a V1 LLM engine (v0.34.0) with config: model='/tmp/pr10491-model/26291f793822fb6be9555850f06dfe95f2d7e695', speculative_config=None, tokenizer='/tmp/pr10491-model/26291f793822fb6be9555850f06dfe95f2d7e695', skip_tokenizer_init=False, tokenizer_mode=auto, revision=26291f793822fb6be9555850f06dfe95f2d7e695, tokenizer_revision=26291f793822fb6be9555850f06dfe95f2d7e695, trust_remote_code=True, dtype=torch.bfloat16, max_seq_len=65536, download_dir=None, load_format=auto, tensor_parallel_size=1, pipeline_parallel_size=1, data_parallel_size=1, decode_context_parallel_size=1, dcp_comm_backend=ag_rs, disable_custom_all_reduce=False, quantization=None, quantization_config=None, enforce_eager=False, aux_output_config=AuxOutputConfig(enable_return_routed_experts=False, max_bytes=None), kv_cache_dtype=auto, device_config=cuda, structured_outputs_config=StructuredOutputsConfig(backend='auto', disable_any_whitespace=False, disable_additional_properties=False, reasoning_parser='', reasoning_parser_plugin='', enable_in_reasoning=False), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None, per_request_spec_decode_metrics='none', kv_cache_metrics=False, kv_cache_metrics_sample=0.01, custom_histogram_buckets=None, cudagraph_metrics=False, enable_layerwise_nvtx_tracing=False, enable_mfu_metrics=False, enable_mm_processor_stats=False, enable_logging_iteration_details=False, jit_monitor_mode='warn', jit_monitor_verbose=False), seed=0, served_model_name=/tmp/pr10491-model/26291f793822fb6be9555850f06dfe95f2d7e695, enable_prefix_caching=False, enable_chunked_prefill=True, pooler_config=None, compilation_config={'mode': <CompilationMode.VLLM_COMPILE: 3>, 'debug_dump_path': None, 'cache_dir': '', 'compile_cache_save_format': 'binary', 'backend': 'inductor', 'custom_ops': ['none'], 'ir_enable_torch_wrap': True, 'splitting_ops': ['vllm::unified_attention_with_output', 'vllm::unified_mla_attention_with_output', 'vllm::mamba_mixer2', 'vllm::mamba_mixer', 'vllm::short_conv', 'vllm::zaya_cca', 'vllm::qwen4_exp_ple_short_conv', 'vllm::qwen4_exp_qsa_with_output', 'vllm::qwen4_exp_qsa_prepare_with_output', 'vllm::linear_attention', 'vllm::qwen_gdn_attention_core', 'vllm::qwen_gdn_attention_core_fused_norm_packed', 'vllm::gdn_attention_core_xpu', 'vllm::olmo_hybrid_gdn_full_forward', 'vllm::sparse_attn_indexer', 'vllm::rocm_aiter_sparse_attn_indexer', 'vllm::deepseek_v4_attention', 'vllm::hpc_rope_norm_forward', 'vllm::step5_csa_attention', 'vllm::unified_kv_cache_update', 'vllm::unified_mla_kv_cache_update'], 'compile_mm_encoder': False, 'cudagraph_mm_encoder': False, 'encoder_cudagraph_token_budgets': [], 'encoder_cudagraph_max_token_budget': 5120, 'encoder_cudagraph_max_vision_items_per_batch': 0, 'encoder_cudagraph_max_frames_per_batch': None, 'cudagraph_decoder_replay': True, 'decoder_replay_cudagraph_capture_sizes': [], 'decoder_replay_trim_threshold': 768, 'compile_sizes': [], 'compile_ranges_endpoints': [32768], 'inductor_compile_config': {'enable_auto_functionalized_v2': False, 'combo_kernels': True, 'benchmark_combo_kernel': True}, 'inductor_passes': {}, 'cudagraph_mode': <CUDAGraphMode.FULL_AND_PIECEWISE: (2, 1)>, 'use_breakable_cudagraph': False, 'cudagraph_num_of_warmups': 1, 'cudagraph_capture_sizes': [1, 2, 4, 8, 16, 24, 32, 40, 48, 56, 64, 72, 80, 88, 96, 104, 112, 120, 128], 'prefill_cudagraph_capture_token_sizes': [1, 2, 4, 8, 16, 24, 32, 40, 48, 56, 64, 72, 80, 88, 96, 104, 112, 120, 128], 'max_prefill_cudagraph_capture_tokens': 128, 'decode_cudagraph_capture_request_sizes': [1, 2, 4, 8, 16, 24, 32, 40, 48, 56, 64], 'max_decode_cudagraph_capture_requests': 64, 'max_decode_cudagraph_capture_tokens': None, 'cudagraph_copy_inputs': False, 'cudagraph_specialize_lora': True, 'use_inductor_graph_partition': False, 'pass_config': {'fuse_norm_quant': False, 'fuse_act_quant': False, 'fuse_attn_quant': False, 'fuse_allreduce_rms': False, 'enable_qk_norm_rope_fusion': False, 'fuse_rope_kvcache_cat_mla': False, 'fuse_act_padding': False, 'fuse_qk_norm_rope_kvcache': False}, 'max_cudagraph_capture_size': 128, 'dynamic_shapes_config': {'type': <DynamicShapesType.BACKED: 'backed'>, 'evaluate_guards': False, 'assume_32_bit_indexing': False}, 'local_cache_dir': None, 'fast_moe_cold_start': False, 'static_all_moe_layers': []}, kernel_config=KernelConfig(ir_op_priority=IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'], gelu_and_mul_sparse=['triton', 'native']), enable_flashinfer_autotune=True, enable_rocm_segmented_attn_autotune=False, enable_rocm_aiter_gemm_warmup=False, enable_cutedsl_warmup=True, enable_jit_warmup=True, monokernel=False, moe_backend='triton', sparse_indexer_topk_backend='auto', linear_backend='auto', linear_backend_per_quant=None, rdna_hybrid_w4a16_prefill_dequant='disable')
+(StageEngineCoreProc_stage0_replica0 pid=3678143) INFO 12-06 02:11:13 [parallel_state.py:1935] world_size=1 rank=0 local_rank=0 distributed_init_method=file:///tmp/vllm_dist_23d0122670db4045a15d47fe1bae5027 backend=nccl
+(StageEngineCoreProc_stage0_replica0 pid=3678143) INFO 12-06 02:11:13 [parallel_state.py:2394] rank 0 in world size 1 is assigned as DP rank 0, PP rank 0, PCP rank 0, TP rank 0, ETP rank 0, EP rank 0, EPLB rank N/A
+(StageEngineCoreProc_stage1_replica0 pid=3678151) INFO 12-06 02:11:13 [parallel_state.py:1935] world_size=1 rank=0 local_rank=0 distributed_init_method=file:///tmp/vllm_dist_4bd4b47276ac4ea8910769e2bd2acd16 backend=nccl
+(StageEngineCoreProc_stage1_replica0 pid=3678151) INFO 12-06 02:11:13 [parallel_state.py:2394] rank 0 in world size 1 is assigned as DP rank 0, PP rank 0, PCP rank 0, TP rank 0, ETP rank 0, EP rank 0, EPLB rank N/A
+(StageEngineCoreProc_stage0_replica0 pid=3678143) INFO 12-06 02:11:14 [gpu_ar_worker.py:151] Using MR v2 OmniARModelRunner for omni AR stage (stage_id=0 model_stage=thinker).
+(StageEngineCoreProc_stage0_replica0 pid=3678143) INFO 12-06 02:11:14 [cuda.py:239] NVIDIA Confidential Computing not detected via NVML
+(StageEngineCoreProc_stage0_replica0 pid=3678143) INFO 12-06 02:11:14 [factory.py:46] Created connector: SharedMemoryConnector
+(StageEngineCoreProc_stage0_replica0 pid=3678143) WARNING 12-06 02:11:14 [base.py:473] [LLM Worker 0] Sleep Mode DISABLED.
+(StageEngineCoreProc_stage0_replica0 pid=3678143) WARNING 12-06 02:11:14 [base.py:473] [LLM Worker 0] Sleep Mode DISABLED.
+(StageEngineCoreProc_stage1_replica0 pid=3678151) INFO 12-06 02:11:14 [gpu_ar_worker.py:151] Using MR v2 OmniARModelRunner for omni AR stage (stage_id=1 model_stage=talker).
+(StageEngineCoreProc_stage1_replica0 pid=3678151) INFO 12-06 02:11:14 [cuda.py:239] NVIDIA Confidential Computing not detected via NVML
+(StageEngineCoreProc_stage1_replica0 pid=3678151) INFO 12-06 02:11:14 [factory.py:46] Created connector: SharedMemoryConnector
+(StageEngineCoreProc_stage1_replica0 pid=3678151) WARNING 12-06 02:11:14 [base.py:473] [LLM Worker 0] Sleep Mode DISABLED.
+(StageEngineCoreProc_stage1_replica0 pid=3678151) WARNING 12-06 02:11:14 [base.py:473] [LLM Worker 0] Sleep Mode DISABLED.
+(StageEngineCoreProc_stage0_replica0 pid=3678143) INFO 12-06 02:11:14 [model_runner.py:412] Loading model from scratch...
+(StageEngineCoreProc_stage0_replica0 pid=3678143) INFO 12-06 02:11:14 [cuda.py:608] Using backend AttentionBackendEnum.FLASH_ATTN for vit attention
+(StageEngineCoreProc_stage0_replica0 pid=3678143) INFO 12-06 02:11:14 [mm_encoder_attention.py:372] Using AttentionBackendEnum.FLASH_ATTN for MMEncoderAttention.
+(StageEngineCoreProc_stage0_replica0 pid=3678143) INFO 12-06 02:11:14 [cuda.py:549] Using FLASH_ATTN attention backend out of potential backends: ['FLASH_ATTN', 'FLASHINFER', 'TRITON_ATTN', 'FLEX_ATTENTION'].
+(StageEngineCoreProc_stage0_replica0 pid=3678143) INFO 12-06 02:11:14 [flash_attn.py:1131] Using FlashAttention version 3
+(StageEngineCoreProc_stage0_replica0 pid=3678143) INFO 12-06 02:11:14 [base.py:237] Using TRITON Unquantized MoE backend out of potential backends: ['TRITON', 'BATCHED_TRITON', 'FlashInfer TRTLLM', 'FlashInfer CUTLASS'].
+(StageEngineCoreProc_stage1_replica0 pid=3678151) INFO 12-06 02:11:14 [model_runner.py:412] Loading model from scratch...
+(StageEngineCoreProc_stage1_replica0 pid=3678151) INFO 12-06 02:11:15 [cuda.py:549] Using FLASH_ATTN attention backend out of potential backends: ['FLASH_ATTN', 'FLASHINFER', 'TRITON_ATTN', 'FLEX_ATTENTION'].
+(StageEngineCoreProc_stage1_replica0 pid=3678151) INFO 12-06 02:11:15 [flash_attn.py:1131] Using FlashAttention version 3
+(StageEngineCoreProc_stage1_replica0 pid=3678151) INFO 12-06 02:11:15 [base.py:237] Using TRITON Unquantized MoE backend out of potential backends: ['TRITON', 'BATCHED_TRITON', 'FlashInfer TRTLLM', 'FlashInfer CUTLASS'].
+(StageEngineCoreProc_stage0_replica0 pid=3678143) INFO 12-06 02:11:15 [base_loader.py:95] Initializing model took 0.595335 seconds
+(StageEngineCoreProc_stage0_replica0 pid=3678143) INFO 12-06 02:11:15 [weight_utils.py:1154] Filesystem type for checkpoints: OVERLAY. Checkpoint size: 65.68 GiB. Available RAM: 373.53 GiB.
+(StageEngineCoreProc_stage0_replica0 pid=3678143) INFO 12-06 02:11:15 [weight_utils.py:1177] Auto-prefetch is disabled because the filesystem (OVERLAY) is not a recognized network FS (NFS/Lustre). If you want to force prefetching, start vLLM with --safetensors-load-strategy=prefetch.
+Loading safetensors checkpoint shards:   0% Completed | 0/15 [00:00<?, ?it/s]
+(StageEngineCoreProc_stage1_replica0 pid=3678151) WARNING 12-06 02:11:15 [vllm.py:3737] `torch.compile` is turned on, but the model /tmp/pr10491-model/26291f793822fb6be9555850f06dfe95f2d7e695 does not support it. Please open an issue on GitHub if you want it to be supported.
+(StageEngineCoreProc_stage1_replica0 pid=3678151) INFO 12-06 02:11:15 [qwen3_omni.py:459] Qwen3-Omni Talker decodes first-frame audio in-stage
+(StageEngineCoreProc_stage1_replica0 pid=3678151) INFO 12-06 02:11:15 [base_loader.py:95] Initializing model took 0.499741 seconds
+(StageEngineCoreProc_stage1_replica0 pid=3678151) INFO 12-06 02:11:15 [weight_utils.py:1154] Filesystem type for checkpoints: OVERLAY. Checkpoint size: 65.68 GiB. Available RAM: 373.44 GiB.
+(StageEngineCoreProc_stage1_replica0 pid=3678151) INFO 12-06 02:11:15 [weight_utils.py:1177] Auto-prefetch is disabled because the filesystem (OVERLAY) is not a recognized network FS (NFS/Lustre). If you want to force prefetching, start vLLM with --safetensors-load-strategy=prefetch.
+Loading safetensors checkpoint shards:   0% Completed | 0/15 [00:00<?, ?it/s]
+Loading safetensors checkpoint shards:  27% Completed | 4/15 [00:00<00:00, 37.44it/s]
+Loading safetensors checkpoint shards:  53% Completed | 8/15 [00:00<00:00, 35.93it/s]
+Loading safetensors checkpoint shards:  80% Completed | 12/15 [00:00<00:00, 35.85it/s]
+Loading safetensors checkpoint shards:   7% Completed | 1/15 [00:00<00:13,  1.04it/s]
+Loading safetensors checkpoint shards:  13% Completed | 2/15 [00:02<00:13,  1.08s/it]
+Loading safetensors checkpoint shards: 100% Completed | 15/15 [00:02<00:00,  6.13it/s]
+
+(StageEngineCoreProc_stage1_replica0 pid=3678151) INFO 12-06 02:11:17 [qwen3_omni_moe_talker.py:333] [Model Loaded] name=Qwen3OmniMoeTalkerForConditionalGeneration, success=True, size=6341.16 MB, device=cuda:0
+(StageEngineCoreProc_stage1_replica0 pid=3678151) INFO 12-06 02:11:18 [qwen3_omni_code2wav.py:627] [Model Loaded] name=Qwen3OmniMoeCode2Wav, success=True, size=412.02 MB, device=cuda:0
+(StageEngineCoreProc_stage1_replica0 pid=3678151) INFO 12-06 02:11:18 [qwen3_omni_code2wav.py:283] Precomputed exp caches for 29 SnakeBeta activations
+(StageEngineCoreProc_stage1_replica0 pid=3678151) INFO 12-06 02:11:18 [qwen3_omni.py:2046] Loaded 554 weights for Qwen3OmniMoe (stage=talker)
+(StageEngineCoreProc_stage1_replica0 pid=3678151) INFO 12-06 02:11:18 [default_loader.py:543] Loading weights took 2.58 seconds
+Loading safetensors checkpoint shards:  20% Completed | 3/15 [00:03<00:13,  1.10s/it]
+(StageEngineCoreProc_stage1_replica0 pid=3678151) INFO 12-06 02:11:18 [base.py:286] Using MoEPrepareAndFinalizeNoDPEPModular
+(StageEngineCoreProc_stage1_replica0 pid=3678151) INFO 12-06 02:11:18 [base.py:288] Using TritonExperts MoE backend
+Loading safetensors checkpoint shards:  27% Completed | 4/15 [00:04<00:12,  1.11s/it]
+(StageEngineCoreProc_stage1_replica0 pid=3678151) INFO 12-06 02:11:20 [model_runner.py:441] Model loading took 6.67 GiB memory and 5.573145 seconds
+(StageEngineCoreProc_stage1_replica0 pid=3678151) INFO 12-06 02:11:20 [omni_model_state.py:222] Eager Talker-MTP frames enabled
+(StageEngineCoreProc_stage1_replica0 pid=3678151) INFO 12-06 02:11:20 [topk_topp_sampler.py:89] FlashInfer top-p/top-k sampling disabled via VLLM_USE_FLASHINFER_SAMPLER=0.
+(StageEngineCoreProc_stage1_replica0 pid=3678151) INFO 12-06 02:11:20 [talker_sampler.py:48] Qwen3-Omni Talker: codebook 0 uses the V1 per-request generator
+(StageEngineCoreProc_stage1_replica0 pid=3678151) INFO 12-06 02:11:20 [utils.py:419] Using LBNHC KV cache layout.
+Loading safetensors checkpoint shards:  33% Completed | 5/15 [00:05<00:11,  1.10s/it]
+Loading safetensors checkpoint shards:  40% Completed | 6/15 [00:06<00:09,  1.09s/it]
+(StageEngineCoreProc_stage1_replica0 pid=3678151) INFO 12-06 02:11:21 [caching.py:368] reconstructed serializable fn from standalone compile artifacts. num_artifacts=4 num_submods=21
+(StageEngineCoreProc_stage1_replica0 pid=3678151) INFO 12-06 02:11:21 [decorators.py:326] [backbone] Directly load AOT compilation from path /data/pengsiv/.cache/vllm/torch_compile_cache/torch_aot_compile/f73b0404782d8eb608088d969ce976c76aa8460edd71f46cb90080c21bea5865/rank_0_0/model
+(StageEngineCoreProc_stage1_replica0 pid=3678151) INFO 12-06 02:11:21 [monitor.py:62] [backbone] torch.compile took 0.16 s in total
+(StageEngineCoreProc_stage1_replica0 pid=3678151) WARNING 12-06 02:11:22 [fused_moe.py:1253] Using default MoE config. Performance might be sub-optimal! Config file not found at /tmp/pr10491-progress-20261128/.venv/lib/python3.12/site-packages/vllm/model_executor/layers/fused_moe/configs/E=128,N=384,device_name=NVIDIA_L20X.json
+(StageEngineCoreProc_stage1_replica0 pid=3678151) INFO 12-06 02:11:22 [monitor.py:91] [backbone] Initial profiling/warmup run took 0.37 s
+Loading safetensors checkpoint shards:  47% Completed | 7/15 [00:07<00:08,  1.09s/it]
+(StageEngineCoreProc_stage1_replica0 pid=3678151) INFO 12-06 02:11:23 [base.py:402] Available KV cache memory: 75.41 GiB (device-level profiling)
+(StageEngineCoreProc_stage1_replica0 pid=3678151) WARNING 12-06 02:11:23 [base.py:473] [LLM Worker 0] Sleep Mode DISABLED.
+(StageEngineCoreProc_stage1_replica0 pid=3678151) WARNING 12-06 02:11:23 [base.py:473] [LLM Worker 0] Sleep Mode DISABLED.
+Loading safetensors checkpoint shards:  53% Completed | 8/15 [00:08<00:07,  1.09s/it]
+(StageEngineCoreProc_stage1_replica0 pid=3678151) INFO 12-06 02:11:23 [moe_prefill_warmup.py:148] MoE prefill warmup ran 15 batch sizes (129..4097) in 0.58s.
+(StageEngineCoreProc_stage1_replica0 pid=3678151) INFO 12-06 02:11:23 [kernel_warmup.py:294] JIT kernel warmup starting.
+JIT kernel warmup (88 compile keys):   0%|          | 0/4 [00:00<?, ?kernel/s]JIT kernel warmup (88 compile keys): 100%|██████████| 4/4 [00:00<00:00, 18.21kernel/s, _DecoratedTritonJitKernel (20 keys)]
+(StageEngineCoreProc_stage1_replica0 pid=3678151) INFO 12-06 02:11:24 [kernel_warmup.py:304] JIT kernel warmup finished in 0.27s.
+(StageEngineCoreProc_stage1_replica0 pid=3678151) INFO 12-06 02:11:24 [qwen_vl_triton_warmup.py:102] Warmed M-RoPE Triton kernels.
+(StageEngineCoreProc_stage1_replica0 pid=3678151) INFO 12-06 02:11:24 [kernel_warmup.py:161] Warming up ll_bf16 router GEMM kernels for shapes: ((1024, 128),).
+Loading safetensors checkpoint shards:  60% Completed | 9/15 [00:09<00:06,  1.09s/it]
+Loading safetensors checkpoint shards:  67% Completed | 10/15 [00:10<00:05,  1.09s/it]
+Loading safetensors checkpoint shards:  73% Completed | 11/15 [00:11<00:04,  1.09s/it]
+Loading safetensors checkpoint shards:  80% Completed | 12/15 [00:13<00:03,  1.10s/it]
+(StageEngineCoreProc_stage1_replica0 pid=3678151) INFO 12-06 02:11:28 [kernel_warmup.py:578] Skipping FlashInfer autotuning for ops ('trtllm_batch_decode_mla',)
+(StageEngineCoreProc_stage1_replica0 pid=3678151) INFO 12-06 02:11:28 [kernel_warmup.py:591] Using FlashInfer managed autotune cache (root=flashinfer default). Pass --disable-flashinfer-autotune to skip autotuning.
+2026-12-06 02:11:28,592 - INFO - autotuner.py:1121 - flashinfer.jit: [Autotuner]: Autotuning process starts ...
+2026-12-06 02:11:28,682 - INFO - autotune_cache.py:582 - flashinfer.jit: [Autotuner]: Managed autotune cache attached for this process: ManagedAutotuneCache(env_dir='/data/pengsiv/.cache/flashinfer/autotune/v2/6445f1ec7046f171', hits=0, misses=0)
+(StageEngineCoreProc_stage1_replica0 pid=3678151) INFO 12-06 02:11:28 [kernel_warmup.py:476] Running FlashInfer autotune with 32768 tokens and token buckets (1, 2, 4, 8, 16, 32, 64, 128, 256, 512, 768, 1024, 1280, 1536, 1792, 2048, 2560, 3072, 3584, 4096, 8192, 16384, 32768).
+2026-12-06 02:11:28,756 - INFO - autotuner.py:1146 - flashinfer.jit: [Autotuner]: Autotuning process ends
+Loading safetensors checkpoint shards:  87% Completed | 13/15 [00:13<00:02,  1.01s/it]
+Loading safetensors checkpoint shards: 100% Completed | 15/15 [00:13<00:00,  1.77it/s]
+Loading safetensors checkpoint shards: 100% Completed | 15/15 [00:13<00:00,  1.07it/s]
+
+(StageEngineCoreProc_stage0_replica0 pid=3678143) INFO 12-06 02:11:29 [qwen3_omni.py:2046] Loaded 1183 weights for Qwen3OmniMoe (stage=thinker)
+(StageEngineCoreProc_stage0_replica0 pid=3678143) INFO 12-06 02:11:29 [default_loader.py:543] Loading weights took 14.07 seconds
+(StageEngineCoreProc_stage0_replica0 pid=3678143) INFO 12-06 02:11:29 [base.py:286] Using MoEPrepareAndFinalizeNoDPEPModular
+(StageEngineCoreProc_stage0_replica0 pid=3678143) INFO 12-06 02:11:29 [base.py:288] Using TritonExperts MoE backend
+Capturing CUDA graphs (PIECEWISE):   0%|          | 0/19 [00:00<?, ?it/s]Capturing CUDA graphs (PIECEWISE):  11%|█         | 2/19 [00:00<00:01, 12.43it/s](StageEngineCoreProc_stage0_replica0 pid=3678143) INFO 12-06 02:11:31 [model_runner.py:441] Model loading took 59.19 GiB memory and 17.199505 seconds
+(StageEngineCoreProc_stage0_replica0 pid=3678143) INFO 12-06 02:11:31 [topk_topp_sampler.py:89] FlashInfer top-p/top-k sampling disabled via VLLM_USE_FLASHINFER_SAMPLER=0.
+Capturing CUDA graphs (PIECEWISE):  21%|██        | 4/19 [00:00<00:01, 12.56it/s]Capturing CUDA graphs (PIECEWISE):  32%|███▏      | 6/19 [00:00<00:01, 12.10it/s]Capturing CUDA graphs (PIECEWISE):  42%|████▏     | 8/19 [00:00<00:00, 12.24it/s](StageEngineCoreProc_stage0_replica0 pid=3678143) INFO 12-06 02:11:31 [utils.py:419] Using BLNHC KV cache layout.
+Capturing CUDA graphs (PIECEWISE):  53%|█████▎    | 10/19 [00:00<00:00, 12.39it/s]Capturing CUDA graphs (PIECEWISE):  63%|██████▎   | 12/19 [00:00<00:00, 12.36it/s]Capturing CUDA graphs (PIECEWISE):  74%|███████▎  | 14/19 [00:01<00:00, 12.18it/s][transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='default': {'mrope_section', 'interleaved'}
+Capturing CUDA graphs (PIECEWISE):  84%|████████▍ | 16/19 [00:01<00:00, 10.52it/s][transformers] The `use_fast` parameter is deprecated and will be removed in a future version. Use `backend="torchvision"` instead of `use_fast=True`, or `backend="pil"` instead of `use_fast=False`.
+Capturing CUDA graphs (PIECEWISE):  95%|█████████▍| 18/19 [00:01<00:00, 11.55it/s]Capturing CUDA graphs (PIECEWISE): 100%|██████████| 19/19 [00:01<00:00, 11.03it/s]
+Capturing CUDA graphs (FULL):   0%|          | 0/11 [00:00<?, ?it/s]Capturing CUDA graphs (FULL):  18%|█▊        | 2/11 [00:00<00:00, 15.71it/s][transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='default': {'mrope_section', 'interleaved'}
+Capturing CUDA graphs (FULL):  36%|███▋      | 4/11 [00:00<00:00, 13.02it/s]Capturing CUDA graphs (FULL):  55%|█████▍    | 6/11 [00:00<00:00, 14.34it/s]Capturing CUDA graphs (FULL):  73%|███████▎  | 8/11 [00:00<00:00, 15.34it/s]Capturing CUDA graphs (FULL):  91%|█████████ | 10/11 [00:00<00:00, 13.40it/s]Capturing CUDA graphs (FULL): 100%|██████████| 11/11 [00:00<00:00, 14.11it/s]
+[transformers] Qwen2VL video processing does not apply the per-frame pixel cap the reference implementation (qwen-vl-utils) applies, so some videos cost far more tokens than they would there. In v5.22 the capped behavior will become the default and `cap_pixels_per_frame` will be removed. Pass `cap_pixels_per_frame=True` to adopt the reference behavior now, or `False` to keep the current behavior and silence this warning.
+(StageEngineCoreProc_stage0_replica0 pid=3678143) INFO 12-06 02:11:33 [encoder_runner.py:131] Encoder cache will be initialized with a budget of 12544 tokens, and profiled with 1 video items of the maximum feature size.
+(StageEngineCoreProc_stage1_replica0 pid=3678151) INFO 12-06 02:11:34 [model_runner.py:1216] Graph capturing finished in 4 secs, took 0.19 GiB
+(StageEngineCoreProc_stage1_replica0 pid=3678151) INFO 12-06 02:11:34 [mtp_model_state.py:799] Capturing MRv2 mtp graphs for sizes [64, 56, 48, 40, 32, 24, 16, 8, 4, 2, 1]
+(StageEngineCoreProc_stage0_replica0 pid=3678143) INFO 12-06 02:11:34 [monitor.py:40] [backbone] Starting torch.compile
+(StageEngineCoreProc_stage1_replica0 pid=3678151) INFO 12-06 02:11:35 [qwen3_code_predictor.py:1278] code_predictor: warmup done for buckets [1, 2, 4, 8, 16, 32, 64]
+(StageEngineCoreProc_stage1_replica0 pid=3678151) INFO 12-06 02:11:35 [torch_compile.py:24] code_predictor: compiled region took 1.9 s; Inductor cache /data/pengsiv/.cache/vllm/torch_compile_cache/torch_aot_compile/f73b0404782d8eb608088d969ce976c76aa8460edd71f46cb90080c21bea5865/inductor_cache: 2 hits, 0 misses, 0 bypasses
+(StageEngineCoreProc_stage1_replica0 pid=3678151) INFO 12-06 02:11:35 [qwen3_code_predictor.py:1025] code_predictor: torch.compile (dynamic=False, no epilogue fusion)
+(StageEngineCoreProc_stage1_replica0 pid=3678151) INFO 12-06 02:11:36 [mtp_model_state.py:843] Captured MRv2 mtp graphs for 11 sizes
+(StageEngineCoreProc_stage1_replica0 pid=3678151) INFO 12-06 02:11:37 [first_frame_decoder.py:80] Captured Qwen3-Omni Talker first-frame decoder graphs for batch sizes [1, 2, 4, 8]
+(StageEngineCoreProc_stage1_replica0 pid=3678151) INFO 12-06 02:11:37 [gpu_worker.py:1175] Free memory on device (139.18/139.81 GiB) on startup. Desired GPU memory utilization is (0.6, 83.89 GiB). Actual usage is 7.82 GiB for consumed memory (weights + non-torch), 0.67 GiB for peak activation, and 0.33 GiB for CUDAGraph memory. Replace gpu_memory_utilization config with `--kv-cache-memory=80445531751` (74.92 GiB) to fit into requested memory, or `--kv-cache-memory=139815747584` (130.21 GiB) to fully utilize gpu memory. Current kv cache memory in use is 75.41 GiB.
+(StageEngineCoreProc_stage1_replica0 pid=3678151) INFO 12-06 02:11:37 [jit_monitor.py:87] Kernel JIT monitor activated; monitored JIT compilations during inference will use mode=warn.
+(StageEngineCoreProc_stage1_replica0 pid=3678151) INFO 12-06 02:11:38 [extensible_kv_cache.py:693] Memory after warmup: 130.49 GiB free, 0.04 GiB committed to the KV cache, 0.9 GiB kept for transient activations (0.67 GiB allocated at peak, 0.9 GiB of torch reservation growth); 60864 KV cache blocks (74.3 GiB) fit within the requested 83.89 GiB. Torch may reserve up to 63.97 GiB.
+(StageEngineCoreProc_stage1_replica0 pid=3678151) INFO 12-06 02:11:38 [kv_cache_utils.py:1168] GPU KV cache size: 3,895,296 tokens, Maximum concurrency for 65,536 tokens per request: 59.44x
+(StageEngineCoreProc_stage1_replica0 pid=3678151) INFO 12-06 02:11:38 [extensible_kv_cache.py:536] Extended KV cache to 60864 blocks (74.30 GiB).
+(StageEngineCoreProc_stage1_replica0 pid=3678151) INFO 12-06 02:11:38 [core.py:451] init engine (profile, create kv cache, warmup model) took 17.72 s (compilation: 0.16 s)
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='default': {'interleaved', 'mrope_section'}
+(StageEngineCoreProc_stage1_replica0 pid=3678151) WARNING 12-06 02:11:38 [scheduler.py:282] Using custom scheduler class vllm_omni.core.sched.omni_ar_scheduler.OmniARAsyncScheduler. This scheduler interface is not public and compatibility may not be maintained. If you have subclassed Scheduler instead of AsyncScheduler, you will see degraded performance due to async scheduling being disabled.
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='default': {'interleaved', 'mrope_section'}
+[transformers] The `use_fast` parameter is deprecated and will be removed in a future version. Use `backend="torchvision"` instead of `use_fast=True`, or `backend="pil"` instead of `use_fast=False`.
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='default': {'interleaved', 'mrope_section'}
+(StageEngineCoreProc_stage1_replica0 pid=3678151) INFO 12-06 02:11:39 [fast_allocate.py:95] Decode allocate_slots fast path enabled (block_size=64)
+(StageEngineCoreProc_stage1_replica0 pid=3678151) INFO 12-06 02:11:39 [kernel.py:517] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'], gelu_and_mul_sparse=['triton', 'native'])
+(APIServer pid=3677842) INFO 12-06 02:11:39 [stage_engine_core_client.py:196] [StageEngineCoreClient] stage-1 [rep-0] initializing EngineCore
+(StageEngineCoreProc_stage1_replica0 pid=3678151) INFO 12-06 02:11:39 [stage_engine_core_proc.py:153] Bound native MRv2 connector readiness directly to the scheduler inbox.
+(APIServer pid=3677842) INFO 12-06 02:11:40 [stage_engine_core_client.py:256] [StageEngineCoreClient] stage-1 [rep-0] EngineCore running
+(APIServer pid=3677842) INFO 12-06 02:11:40 [stage_utils.py:178] Stage 2 logical-to-physical device mapping: 1->1
+(APIServer pid=3677842) INFO 12-06 02:11:40 [numa_utils.py:140] Auto-detected NUMA nodes for GPUs: [0]
+(APIServer pid=3677842) INFO 12-06 02:11:40 [numa_utils.py:607] Launching worker subprocess (local_rank=0, dp_local_rank=0) with numactl --cpunodebind=0 --preferred=0
+W1206 02:11:41.492000 3679310 .venv/lib/python3.12/site-packages/torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+W1206 02:11:41.492000 3679310 .venv/lib/python3.12/site-packages/torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+W1206 02:11:41.492000 3679310 .venv/lib/python3.12/site-packages/torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+(StageEngineCoreProc_stage0_replica0 pid=3678143) INFO 12-06 02:11:42 [backends.py:1110] [backbone] Using cache directory: /data/pengsiv/.cache/vllm/torch_compile_cache/2a92fa1602/rank_0_0/backbone for vLLM's torch.compile
+(StageEngineCoreProc_stage0_replica0 pid=3678143) INFO 12-06 02:11:42 [backends.py:1167] [backbone] Dynamo bytecode transform time: 7.77 s
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:11:53 [core.py:153] Initializing a V1 LLM engine (v0.34.0) with config: model='/tmp/pr10491-model/26291f793822fb6be9555850f06dfe95f2d7e695', speculative_config=None, tokenizer='/tmp/pr10491-model/26291f793822fb6be9555850f06dfe95f2d7e695', skip_tokenizer_init=False, tokenizer_mode=auto, revision=26291f793822fb6be9555850f06dfe95f2d7e695, tokenizer_revision=26291f793822fb6be9555850f06dfe95f2d7e695, trust_remote_code=True, dtype=torch.bfloat16, max_seq_len=65536, download_dir=None, load_format=auto, tensor_parallel_size=1, pipeline_parallel_size=1, data_parallel_size=1, decode_context_parallel_size=1, dcp_comm_backend=ag_rs, disable_custom_all_reduce=False, quantization=None, quantization_config=None, enforce_eager=False, aux_output_config=AuxOutputConfig(enable_return_routed_experts=False, max_bytes=None), kv_cache_dtype=auto, device_config=cuda, structured_outputs_config=StructuredOutputsConfig(backend='auto', disable_any_whitespace=False, disable_additional_properties=False, reasoning_parser='', reasoning_parser_plugin='', enable_in_reasoning=False), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None, per_request_spec_decode_metrics='none', kv_cache_metrics=False, kv_cache_metrics_sample=0.01, custom_histogram_buckets=None, cudagraph_metrics=False, enable_layerwise_nvtx_tracing=False, enable_mfu_metrics=False, enable_mm_processor_stats=False, enable_logging_iteration_details=False, jit_monitor_mode='warn', jit_monitor_verbose=False), seed=0, served_model_name=/tmp/pr10491-model/26291f793822fb6be9555850f06dfe95f2d7e695, enable_prefix_caching=False, enable_chunked_prefill=False, pooler_config=None, compilation_config={'mode': <CompilationMode.VLLM_COMPILE: 3>, 'debug_dump_path': None, 'cache_dir': '', 'compile_cache_save_format': 'binary', 'backend': 'inductor', 'custom_ops': ['none'], 'ir_enable_torch_wrap': True, 'splitting_ops': ['vllm::unified_attention_with_output', 'vllm::unified_mla_attention_with_output', 'vllm::mamba_mixer2', 'vllm::mamba_mixer', 'vllm::short_conv', 'vllm::zaya_cca', 'vllm::qwen4_exp_ple_short_conv', 'vllm::qwen4_exp_qsa_with_output', 'vllm::qwen4_exp_qsa_prepare_with_output', 'vllm::linear_attention', 'vllm::qwen_gdn_attention_core', 'vllm::qwen_gdn_attention_core_fused_norm_packed', 'vllm::gdn_attention_core_xpu', 'vllm::olmo_hybrid_gdn_full_forward', 'vllm::sparse_attn_indexer', 'vllm::rocm_aiter_sparse_attn_indexer', 'vllm::deepseek_v4_attention', 'vllm::hpc_rope_norm_forward', 'vllm::step5_csa_attention', 'vllm::unified_kv_cache_update', 'vllm::unified_mla_kv_cache_update'], 'compile_mm_encoder': False, 'cudagraph_mm_encoder': False, 'encoder_cudagraph_token_budgets': [], 'encoder_cudagraph_max_token_budget': 5120, 'encoder_cudagraph_max_vision_items_per_batch': 0, 'encoder_cudagraph_max_frames_per_batch': None, 'cudagraph_decoder_replay': True, 'decoder_replay_cudagraph_capture_sizes': [], 'decoder_replay_trim_threshold': 768, 'compile_sizes': [], 'compile_ranges_endpoints': [65536], 'inductor_compile_config': {'enable_auto_functionalized_v2': False, 'combo_kernels': True, 'benchmark_combo_kernel': True}, 'inductor_passes': {}, 'cudagraph_mode': <CUDAGraphMode.FULL_AND_PIECEWISE: (2, 1)>, 'use_breakable_cudagraph': False, 'cudagraph_num_of_warmups': 1, 'cudagraph_capture_sizes': [1, 2, 4, 8, 16, 24, 32, 40, 48, 56, 64, 72, 80, 88, 96, 104, 112, 120, 128], 'prefill_cudagraph_capture_token_sizes': [1, 2, 4, 8, 16, 24, 32, 40, 48, 56, 64, 72, 80, 88, 96, 104, 112, 120, 128], 'max_prefill_cudagraph_capture_tokens': 128, 'decode_cudagraph_capture_request_sizes': [1, 2, 4, 8, 16, 24, 32, 40, 48, 56, 64], 'max_decode_cudagraph_capture_requests': 64, 'max_decode_cudagraph_capture_tokens': None, 'cudagraph_copy_inputs': False, 'cudagraph_specialize_lora': True, 'use_inductor_graph_partition': False, 'pass_config': {'fuse_norm_quant': False, 'fuse_act_quant': False, 'fuse_attn_quant': False, 'fuse_allreduce_rms': False, 'enable_qk_norm_rope_fusion': False, 'fuse_rope_kvcache_cat_mla': False, 'fuse_act_padding': False, 'fuse_qk_norm_rope_kvcache': False}, 'max_cudagraph_capture_size': 128, 'dynamic_shapes_config': {'type': <DynamicShapesType.BACKED: 'backed'>, 'evaluate_guards': False, 'assume_32_bit_indexing': False}, 'local_cache_dir': None, 'fast_moe_cold_start': False, 'static_all_moe_layers': []}, kernel_config=KernelConfig(ir_op_priority=IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'], gelu_and_mul_sparse=['triton', 'native']), enable_flashinfer_autotune=True, enable_rocm_segmented_attn_autotune=False, enable_rocm_aiter_gemm_warmup=False, enable_cutedsl_warmup=True, enable_jit_warmup=True, monokernel=False, moe_backend='triton', sparse_indexer_topk_backend='auto', linear_backend='auto', linear_backend_per_quant=None, rdna_hybrid_w4a16_prefill_dequant='disable')
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:11:53 [parallel_state.py:1935] world_size=1 rank=0 local_rank=0 distributed_init_method=file:///tmp/vllm_dist_cc9cce319f8c4c069d0c8840a1842421 backend=nccl
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:11:53 [parallel_state.py:2394] rank 0 in world size 1 is assigned as DP rank 0, PP rank 0, PCP rank 0, TP rank 0, ETP rank 0, EP rank 0, EPLB rank N/A
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:11:54 [gpu_generation_worker.py:105] Using MR v2 OmniGenerationModelRunner for generation stage.
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:11:54 [cuda.py:239] NVIDIA Confidential Computing not detected via NVML
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:11:54 [factory.py:46] Created connector: SharedMemoryConnector
+(StageEngineCoreProc_stage2_replica0 pid=3679310) WARNING 12-06 02:11:54 [base.py:473] [LLM Worker 0] Sleep Mode DISABLED.
+(StageEngineCoreProc_stage2_replica0 pid=3679310) WARNING 12-06 02:11:54 [base.py:473] [LLM Worker 0] Sleep Mode DISABLED.
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:11:54 [model_runner.py:412] Loading model from scratch...
+(StageEngineCoreProc_stage2_replica0 pid=3679310) WARNING 12-06 02:11:54 [vllm.py:3737] `torch.compile` is turned on, but the model /tmp/pr10491-model/26291f793822fb6be9555850f06dfe95f2d7e695 does not support it. Please open an issue on GitHub if you want it to be supported.
+(StageEngineCoreProc_stage2_replica0 pid=3679310) WARNING 12-06 02:11:54 [vllm.py:3737] `torch.compile` is turned on, but the model /tmp/pr10491-model/26291f793822fb6be9555850f06dfe95f2d7e695 does not support it. Please open an issue on GitHub if you want it to be supported.
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:11:54 [base_loader.py:95] Initializing model took 0.148647 seconds
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:11:55 [weight_utils.py:1154] Filesystem type for checkpoints: OVERLAY. Checkpoint size: 65.68 GiB. Available RAM: 370.58 GiB.
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:11:55 [weight_utils.py:1177] Auto-prefetch is disabled because the filesystem (OVERLAY) is not a recognized network FS (NFS/Lustre). If you want to force prefetching, start vLLM with --safetensors-load-strategy=prefetch.
+Loading safetensors checkpoint shards:   0% Completed | 0/15 [00:00<?, ?it/s]
+Loading safetensors checkpoint shards:  27% Completed | 4/15 [00:00<00:00, 38.49it/s]
+Loading safetensors checkpoint shards:  53% Completed | 8/15 [00:00<00:00, 37.34it/s]
+Loading safetensors checkpoint shards:  80% Completed | 12/15 [00:00<00:00, 37.37it/s]
+Loading safetensors checkpoint shards: 100% Completed | 15/15 [00:00<00:00, 26.62it/s]
+
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:11:55 [qwen3_omni_code2wav.py:627] [Model Loaded] name=Qwen3OmniMoeCode2Wav, success=True, size=412.02 MB, device=cuda:0
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:11:55 [qwen3_omni_code2wav.py:283] Precomputed exp caches for 29 SnakeBeta activations
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:11:55 [qwen3_omni.py:2046] Loaded 230 weights for Qwen3OmniMoe (stage=code2wav)
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:11:55 [default_loader.py:543] Loading weights took 0.60 seconds
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:11:57 [model_runner.py:441] Model loading took 0.4 GiB memory and 3.040901 seconds
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:11:57 [topk_topp_sampler.py:89] FlashInfer top-p/top-k sampling disabled via VLLM_USE_FLASHINFER_SAMPLER=0.
+(StageEngineCoreProc_stage2_replica0 pid=3679310) WARNING 12-06 02:11:57 [abstract.py:175] Disabling the extensible KV cache: the model has no KV cache. The KV cache will be sized from profiling estimates instead of measured memory.
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:11:57 [cuda.py:549] Using FLASH_ATTN attention backend out of potential backends: ['FLASH_ATTN', 'FLASHINFER', 'TRITON_ATTN', 'FLEX_ATTENTION'].
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:11:57 [utils.py:419] Using LBNHC KV cache layout.
+(StageEngineCoreProc_stage2_replica0 pid=3679310) WARNING 12-06 02:11:57 [base.py:473] [LLM Worker 0] Sleep Mode DISABLED.
+(StageEngineCoreProc_stage2_replica0 pid=3679310) WARNING 12-06 02:11:57 [base.py:473] [LLM Worker 0] Sleep Mode DISABLED.
+(StageEngineCoreProc_stage2_replica0 pid=3679310) WARNING 12-06 02:11:57 [compilation.py:1636] Cudagraph mode FULL_AND_PIECEWISE requires piecewise capture, but the loaded model provides neither a compiled submodule nor breakable CUDA graphs. Overriding to FULL_DECODE_ONLY.
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:11:57 [cuda_graph_decoder_wrapper.py:274] Starting CUDA Graph warmup for 92 shapes: batch_sizes=[1] seq_lens=[1, 2, 3, 4, 7, 8, 15, 16, 25, 31, 32, 50, 64, 128, 256, 325] extra_shapes=[(2, 1), (2, 2), (2, 3), (2, 4), (2, 7), (2, 8), (2, 15), (2, 16), (2, 25), (2, 31), (2, 32), (2, 50), (3, 1), (3, 2), (3, 3), (3, 4), (3, 7), (3, 8), (3, 15), (3, 16), (3, 25), (3, 31), (3, 32), (3, 50), (4, 1), (4, 2), (4, 3), (4, 4), (4, 7), (4, 8), (4, 15), (4, 16), (4, 25), (4, 31), (4, 32), (4, 50), (6, 1), (6, 2), (6, 3), (6, 4), (6, 7), (6, 8), (6, 15), (6, 16), (6, 25), (6, 31), (6, 32), (6, 50), (8, 1), (8, 2), (8, 3), (8, 4), (8, 7), (8, 8), (8, 15), (8, 16), (8, 25), (8, 31), (8, 32), (12, 1), (12, 2), (12, 3), (12, 4), (12, 7), (12, 8), (12, 15), (12, 16), (12, 25), (16, 1), (16, 2), (16, 3), (16, 4), (16, 7), (16, 8), (16, 15), (16, 16)]
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:01 [cuda_graph_decoder_wrapper.py:295]   Captured CUDA Graph for batch=1 size=1
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:01 [cuda_graph_decoder_wrapper.py:295]   Captured CUDA Graph for batch=1 size=2
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:01 [cuda_graph_decoder_wrapper.py:295]   Captured CUDA Graph for batch=1 size=3
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:01 [cuda_graph_decoder_wrapper.py:295]   Captured CUDA Graph for batch=1 size=4
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:01 [cuda_graph_decoder_wrapper.py:295]   Captured CUDA Graph for batch=1 size=7
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:01 [cuda_graph_decoder_wrapper.py:295]   Captured CUDA Graph for batch=1 size=8
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:01 [cuda_graph_decoder_wrapper.py:295]   Captured CUDA Graph for batch=1 size=15
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:01 [cuda_graph_decoder_wrapper.py:295]   Captured CUDA Graph for batch=1 size=16
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:01 [cuda_graph_decoder_wrapper.py:295]   Captured CUDA Graph for batch=1 size=25
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:01 [cuda_graph_decoder_wrapper.py:295]   Captured CUDA Graph for batch=1 size=31
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:01 [cuda_graph_decoder_wrapper.py:295]   Captured CUDA Graph for batch=1 size=32
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:01 [cuda_graph_decoder_wrapper.py:295]   Captured CUDA Graph for batch=1 size=50
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:01 [cuda_graph_decoder_wrapper.py:295]   Captured CUDA Graph for batch=1 size=64
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:01 [cuda_graph_decoder_wrapper.py:295]   Captured CUDA Graph for batch=1 size=128
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:01 [cuda_graph_decoder_wrapper.py:295]   Captured CUDA Graph for batch=1 size=256
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:02 [cuda_graph_decoder_wrapper.py:295]   Captured CUDA Graph for batch=1 size=325
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:02 [cuda_graph_decoder_wrapper.py:295]   Captured CUDA Graph for batch=2 size=1
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:02 [cuda_graph_decoder_wrapper.py:295]   Captured CUDA Graph for batch=2 size=2
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:02 [cuda_graph_decoder_wrapper.py:295]   Captured CUDA Graph for batch=2 size=3
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:02 [cuda_graph_decoder_wrapper.py:295]   Captured CUDA Graph for batch=2 size=4
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:02 [cuda_graph_decoder_wrapper.py:295]   Captured CUDA Graph for batch=2 size=7
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:02 [cuda_graph_decoder_wrapper.py:295]   Captured CUDA Graph for batch=2 size=8
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:02 [cuda_graph_decoder_wrapper.py:295]   Captured CUDA Graph for batch=2 size=15
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:02 [cuda_graph_decoder_wrapper.py:295]   Captured CUDA Graph for batch=2 size=16
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:02 [cuda_graph_decoder_wrapper.py:295]   Captured CUDA Graph for batch=2 size=25
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:02 [cuda_graph_decoder_wrapper.py:295]   Captured CUDA Graph for batch=2 size=31
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:02 [cuda_graph_decoder_wrapper.py:295]   Captured CUDA Graph for batch=2 size=32
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:02 [cuda_graph_decoder_wrapper.py:295]   Captured CUDA Graph for batch=2 size=50
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:02 [cuda_graph_decoder_wrapper.py:295]   Captured CUDA Graph for batch=3 size=1
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:02 [cuda_graph_decoder_wrapper.py:295]   Captured CUDA Graph for batch=3 size=2
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:02 [cuda_graph_decoder_wrapper.py:295]   Captured CUDA Graph for batch=3 size=3
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:02 [cuda_graph_decoder_wrapper.py:295]   Captured CUDA Graph for batch=3 size=4
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:02 [cuda_graph_decoder_wrapper.py:295]   Captured CUDA Graph for batch=3 size=7
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:02 [cuda_graph_decoder_wrapper.py:295]   Captured CUDA Graph for batch=3 size=8
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:02 [cuda_graph_decoder_wrapper.py:295]   Captured CUDA Graph for batch=3 size=15
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:02 [cuda_graph_decoder_wrapper.py:295]   Captured CUDA Graph for batch=3 size=16
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:02 [cuda_graph_decoder_wrapper.py:295]   Captured CUDA Graph for batch=3 size=25
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:02 [cuda_graph_decoder_wrapper.py:295]   Captured CUDA Graph for batch=3 size=31
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:02 [cuda_graph_decoder_wrapper.py:295]   Captured CUDA Graph for batch=3 size=32
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:02 [cuda_graph_decoder_wrapper.py:295]   Captured CUDA Graph for batch=3 size=50
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:02 [cuda_graph_decoder_wrapper.py:295]   Captured CUDA Graph for batch=4 size=1
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:02 [cuda_graph_decoder_wrapper.py:295]   Captured CUDA Graph for batch=4 size=2
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:03 [cuda_graph_decoder_wrapper.py:295]   Captured CUDA Graph for batch=4 size=3
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:03 [cuda_graph_decoder_wrapper.py:295]   Captured CUDA Graph for batch=4 size=4
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:03 [cuda_graph_decoder_wrapper.py:295]   Captured CUDA Graph for batch=4 size=7
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:03 [cuda_graph_decoder_wrapper.py:295]   Captured CUDA Graph for batch=4 size=8
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:03 [cuda_graph_decoder_wrapper.py:295]   Captured CUDA Graph for batch=4 size=15
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:03 [cuda_graph_decoder_wrapper.py:295]   Captured CUDA Graph for batch=4 size=16
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:03 [cuda_graph_decoder_wrapper.py:295]   Captured CUDA Graph for batch=4 size=25
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:03 [cuda_graph_decoder_wrapper.py:295]   Captured CUDA Graph for batch=4 size=31
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:03 [cuda_graph_decoder_wrapper.py:295]   Captured CUDA Graph for batch=4 size=32
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:03 [cuda_graph_decoder_wrapper.py:295]   Captured CUDA Graph for batch=4 size=50
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:03 [cuda_graph_decoder_wrapper.py:295]   Captured CUDA Graph for batch=6 size=1
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:03 [cuda_graph_decoder_wrapper.py:295]   Captured CUDA Graph for batch=6 size=2
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:03 [cuda_graph_decoder_wrapper.py:295]   Captured CUDA Graph for batch=6 size=3
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:03 [cuda_graph_decoder_wrapper.py:295]   Captured CUDA Graph for batch=6 size=4
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:03 [cuda_graph_decoder_wrapper.py:295]   Captured CUDA Graph for batch=6 size=7
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:03 [cuda_graph_decoder_wrapper.py:295]   Captured CUDA Graph for batch=6 size=8
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:03 [cuda_graph_decoder_wrapper.py:295]   Captured CUDA Graph for batch=6 size=15
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:03 [cuda_graph_decoder_wrapper.py:295]   Captured CUDA Graph for batch=6 size=16
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:03 [cuda_graph_decoder_wrapper.py:295]   Captured CUDA Graph for batch=6 size=25
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:03 [cuda_graph_decoder_wrapper.py:295]   Captured CUDA Graph for batch=6 size=31
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:03 [cuda_graph_decoder_wrapper.py:295]   Captured CUDA Graph for batch=6 size=32
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:03 [cuda_graph_decoder_wrapper.py:295]   Captured CUDA Graph for batch=6 size=50
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:03 [cuda_graph_decoder_wrapper.py:295]   Captured CUDA Graph for batch=8 size=1
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:03 [cuda_graph_decoder_wrapper.py:295]   Captured CUDA Graph for batch=8 size=2
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:03 [cuda_graph_decoder_wrapper.py:295]   Captured CUDA Graph for batch=8 size=3
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:03 [cuda_graph_decoder_wrapper.py:295]   Captured CUDA Graph for batch=8 size=4
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:03 [cuda_graph_decoder_wrapper.py:295]   Captured CUDA Graph for batch=8 size=7
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:03 [cuda_graph_decoder_wrapper.py:295]   Captured CUDA Graph for batch=8 size=8
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:03 [cuda_graph_decoder_wrapper.py:295]   Captured CUDA Graph for batch=8 size=15
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:03 [cuda_graph_decoder_wrapper.py:295]   Captured CUDA Graph for batch=8 size=16
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:03 [cuda_graph_decoder_wrapper.py:295]   Captured CUDA Graph for batch=8 size=25
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:03 [cuda_graph_decoder_wrapper.py:295]   Captured CUDA Graph for batch=8 size=31
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:04 [cuda_graph_decoder_wrapper.py:295]   Captured CUDA Graph for batch=8 size=32
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:04 [cuda_graph_decoder_wrapper.py:295]   Captured CUDA Graph for batch=12 size=1
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:04 [cuda_graph_decoder_wrapper.py:295]   Captured CUDA Graph for batch=12 size=2
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:04 [cuda_graph_decoder_wrapper.py:295]   Captured CUDA Graph for batch=12 size=3
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:04 [cuda_graph_decoder_wrapper.py:295]   Captured CUDA Graph for batch=12 size=4
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:04 [cuda_graph_decoder_wrapper.py:295]   Captured CUDA Graph for batch=12 size=7
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:04 [cuda_graph_decoder_wrapper.py:295]   Captured CUDA Graph for batch=12 size=8
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:04 [cuda_graph_decoder_wrapper.py:295]   Captured CUDA Graph for batch=12 size=15
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:04 [cuda_graph_decoder_wrapper.py:295]   Captured CUDA Graph for batch=12 size=16
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:04 [cuda_graph_decoder_wrapper.py:295]   Captured CUDA Graph for batch=12 size=25
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:04 [cuda_graph_decoder_wrapper.py:295]   Captured CUDA Graph for batch=16 size=1
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:04 [cuda_graph_decoder_wrapper.py:295]   Captured CUDA Graph for batch=16 size=2
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:04 [cuda_graph_decoder_wrapper.py:295]   Captured CUDA Graph for batch=16 size=3
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:04 [cuda_graph_decoder_wrapper.py:295]   Captured CUDA Graph for batch=16 size=4
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:04 [cuda_graph_decoder_wrapper.py:295]   Captured CUDA Graph for batch=16 size=7
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:04 [cuda_graph_decoder_wrapper.py:295]   Captured CUDA Graph for batch=16 size=8
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:04 [cuda_graph_decoder_wrapper.py:295]   Captured CUDA Graph for batch=16 size=15
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:04 [cuda_graph_decoder_wrapper.py:295]   Captured CUDA Graph for batch=16 size=16
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:04 [cuda_graph_decoder_wrapper.py:305] CUDA Graph warmup complete: 92/92 captured in 6631.2 ms (cuda_mem allocated 0.70->0.79 GiB, reserved 0.71->2.24 GiB, max_reserved 0.71->3.42 GiB)
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:04 [qwen3_omni_code2wav.py:380] CUDA Graph enabled for Code2Wav: num_quantizers=16, sizes=[1, 2, 3, 4, 7, 8, 15, 16, 25, 31, 32, 50, 64, 128, 256, 325], multi-row shapes=[(2, 1), (2, 2), (2, 3), (2, 4), (2, 7), (2, 8), (2, 15), (2, 16), (2, 25), (2, 31), (2, 32), (2, 50), (3, 1), (3, 2), (3, 3), (3, 4), (3, 7), (3, 8), (3, 15), (3, 16), (3, 25), (3, 31), (3, 32), (3, 50), (4, 1), (4, 2), (4, 3), (4, 4), (4, 7), (4, 8), (4, 15), (4, 16), (4, 25), (4, 31), (4, 32), (4, 50), (6, 1), (6, 2), (6, 3), (6, 4), (6, 7), (6, 8), (6, 15), (6, 16), (6, 25), (6, 31), (6, 32), (6, 50), (8, 1), (8, 2), (8, 3), (8, 4), (8, 7), (8, 8), (8, 15), (8, 16), (8, 25), (8, 31), (8, 32), (12, 1), (12, 2), (12, 3), (12, 4), (12, 7), (12, 8), (12, 15), (12, 16), (12, 25), (16, 1), (16, 2), (16, 3), (16, 4), (16, 7), (16, 8), (16, 15), (16, 16)]
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:04 [core.py:451] init engine (profile, create kv cache, warmup model) took 6.69 s (compilation: 6.63 s)
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='default': {'mrope_section', 'interleaved'}
+(StageEngineCoreProc_stage2_replica0 pid=3679310) WARNING 12-06 02:12:04 [scheduler.py:282] Using custom scheduler class vllm_omni.core.sched.omni_generation_scheduler.OmniGenerationScheduler. This scheduler interface is not public and compatibility may not be maintained. If you have subclassed Scheduler instead of AsyncScheduler, you will see degraded performance due to async scheduling being disabled.
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='default': {'mrope_section', 'interleaved'}
+[transformers] The `use_fast` parameter is deprecated and will be removed in a future version. Use `backend="torchvision"` instead of `use_fast=True`, or `backend="pil"` instead of `use_fast=False`.
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='default': {'mrope_section', 'interleaved'}
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:06 [kernel.py:517] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'], gelu_and_mul_sparse=['triton', 'native'])
+(APIServer pid=3677842) INFO 12-06 02:12:06 [stage_engine_core_client.py:196] [StageEngineCoreClient] stage-2 [rep-0] initializing EngineCore
+(StageEngineCoreProc_stage2_replica0 pid=3679310) INFO 12-06 02:12:06 [stage_engine_core_proc.py:153] Bound native MRv2 connector readiness directly to the scheduler inbox.
+(APIServer pid=3677842) INFO 12-06 02:12:06 [stage_engine_core_client.py:256] [StageEngineCoreClient] stage-2 [rep-0] EngineCore running
+(StageEngineCoreProc_stage0_replica0 pid=3678143) INFO 12-06 02:12:59 [backends.py:421] [backbone] Compiling a graph for compile range (1, 2048) takes 77.05 s
+(StageEngineCoreProc_stage0_replica0 pid=3678143) INFO 12-06 02:13:03 [backends.py:952] collected artifacts: 49 entries, 49 artifacts, 82745328 bytes total
+(StageEngineCoreProc_stage0_replica0 pid=3678143) INFO 12-06 02:13:03 [decorators.py:752] [backbone] saved AOT compiled function to /data/pengsiv/.cache/vllm/torch_compile_cache/torch_aot_compile/543f66b2dc5848f37460d267254f1d356437c574398938f3a41bb0222a1d269a/rank_0_0/model
+(StageEngineCoreProc_stage0_replica0 pid=3678143) INFO 12-06 02:13:03 [monitor.py:62] [backbone] torch.compile took 89.33 s in total
+(StageEngineCoreProc_stage0_replica0 pid=3678143) WARNING 12-06 02:13:03 [fused_moe.py:1253] Using default MoE config. Performance might be sub-optimal! Config file not found at /tmp/pr10491-progress-20261128/.venv/lib/python3.12/site-packages/vllm/model_executor/layers/fused_moe/configs/E=128,N=768,device_name=NVIDIA_L20X.json
+(StageEngineCoreProc_stage0_replica0 pid=3678143) INFO 12-06 02:13:05 [monitor.py:91] [backbone] Initial profiling/warmup run took 1.16 s
+Capturing CUDA graphs (PIECEWISE):   0%|          | 0/19 [00:00<?, ?it/s]Capturing CUDA graphs (PIECEWISE):   5%|▌         | 1/19 [00:01<00:22,  1.27s/it]Capturing CUDA graphs (PIECEWISE):  11%|█         | 2/19 [00:01<00:10,  1.66it/s]Capturing CUDA graphs (PIECEWISE):  16%|█▌        | 3/19 [00:01<00:06,  2.58it/s]Capturing CUDA graphs (PIECEWISE):  21%|██        | 4/19 [00:01<00:04,  3.40it/s]Capturing CUDA graphs (PIECEWISE):  26%|██▋       | 5/19 [00:02<00:08,  1.69it/s]Capturing CUDA graphs (PIECEWISE):  32%|███▏      | 6/19 [00:02<00:05,  2.23it/s]Capturing CUDA graphs (PIECEWISE):  37%|███▋      | 7/19 [00:03<00:04,  2.87it/s]Capturing CUDA graphs (PIECEWISE):  42%|████▏     | 8/19 [00:03<00:03,  3.54it/s]Capturing CUDA graphs (PIECEWISE):  47%|████▋     | 9/19 [00:04<00:05,  1.84it/s]Capturing CUDA graphs (PIECEWISE):  53%|█████▎    | 10/19 [00:04<00:03,  2.38it/s]Capturing CUDA graphs (PIECEWISE):  58%|█████▊    | 11/19 [00:04<00:02,  2.96it/s]Capturing CUDA graphs (PIECEWISE):  63%|██████▎   | 12/19 [00:04<00:01,  3.57it/s]Capturing CUDA graphs (PIECEWISE):  68%|██████▊   | 13/19 [00:05<00:03,  1.98it/s]Capturing CUDA graphs (PIECEWISE):  74%|███████▎  | 14/19 [00:05<00:01,  2.55it/s]Capturing CUDA graphs (PIECEWISE):  79%|███████▉  | 15/19 [00:06<00:01,  2.96it/s]Capturing CUDA graphs (PIECEWISE):  84%|████████▍ | 16/19 [00:06<00:00,  3.46it/s]Capturing CUDA graphs (PIECEWISE):  89%|████████▉ | 17/19 [00:07<00:01,  1.98it/s]Capturing CUDA graphs (PIECEWISE):  95%|█████████▍| 18/19 [00:07<00:00,  2.59it/s]Capturing CUDA graphs (PIECEWISE): 100%|██████████| 19/19 [00:08<00:00,  1.75it/s]Capturing CUDA graphs (PIECEWISE): 100%|██████████| 19/19 [00:08<00:00,  2.24it/s]
+Capturing CUDA graphs (FULL):   0%|          | 0/2 [00:00<?, ?it/s]Capturing CUDA graphs (FULL): 100%|██████████| 2/2 [00:00<00:00, 10.49it/s]Capturing CUDA graphs (FULL): 100%|██████████| 2/2 [00:00<00:00, 10.48it/s]
+(StageEngineCoreProc_stage0_replica0 pid=3678143) INFO 12-06 02:13:25 [model_runner.py:1216] Graph capturing finished in 10 secs, took 0.23 GiB
+(StageEngineCoreProc_stage0_replica0 pid=3678143) INFO 12-06 02:13:25 [base.py:402] Available KV cache memory: 58.82 GiB (device-level profiling)
+(StageEngineCoreProc_stage0_replica0 pid=3678143) INFO 12-06 02:13:25 [base.py:435] Reserved 0.27 GiB for CUDA graphs out of this stage's KV budget; raise --gpu-memory-utilization from 0.8500 to 0.8520 to keep the previous KV size, or set VLLM_MEMORY_PROFILER_ESTIMATE_CUDAGRAPHS=0 to leave the graph pool unreserved.
+(StageEngineCoreProc_stage0_replica0 pid=3678143) INFO 12-06 02:13:25 [kv_cache_planning.py:1627] Overriding num_gpu_blocks=40155 with num_gpu_blocks_override=1024
+(StageEngineCoreProc_stage0_replica0 pid=3678143) INFO 12-06 02:13:25 [kv_cache_utils.py:1168] GPU KV cache size: 16,384 tokens, Maximum concurrency for 4,640 tokens per request: 3.53x
+(StageEngineCoreProc_stage0_replica0 pid=3678143) WARNING 12-06 02:13:25 [base.py:473] [LLM Worker 0] Sleep Mode DISABLED.
+(StageEngineCoreProc_stage0_replica0 pid=3678143) INFO 12-06 02:13:25 [factory.py:62] Creating v1 connector with name: OmniMooncakeStoreConnector and engine_id: d1ef537c-ffb6-4312-8c18-ed2baf8830ff
+(StageEngineCoreProc_stage0_replica0 pid=3678143) WARNING 12-06 02:13:25 [base.py:238] Initializing KVConnectorBase_V1. This API is experimental and subject to change in the future as we iterate the design.
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I1206 02:13:25.969743 3678143 client_metric.cpp:83] Client metrics enabled (default enabled)
+I1206 02:13:25.969882 3678143 client_metric.cpp:84] Client bandwidth summary enabled via MC_STORE_CLIENT_METRIC_BANDWIDTH
+I1206 02:13:25.974974 3678143 client_service.cpp:471] client_id=10541872234225384381-14916441609248122797
+I1206 02:13:25.974998 3678143 client_service.cpp:473] client_id=10541872234225384381-14916441609248122797, host_id=192.168.16.150
+I1206 02:13:25.975003 3678143 client_service.cpp:485] Client metrics enabled but reporting disabled (interval=0)
+I1206 02:13:25.976663 3678143 client_service.cpp:1254] Storage root directory is not set. persisting data is disabled.
+I1206 02:13:25.976905 3678143 transfer_engine_impl.cpp:1184] Metrics reporting is disabled (set MC_TE_METRIC=1 to enable)
+I1206 02:13:25.976939 3678143 transfer_engine_impl.cpp:147] Transfer Engine parseHostNameWithPort. server_name: 192.168.16.150 port: 12456
+I1206 02:13:25.977165 3678143 transfer_metadata_plugin.cpp:1504] Found active interface eth0 with IP 192.168.16.150
+I1206 02:13:25.977378 3678143 transfer_engine_impl.cpp:214] Transfer Engine RPC using new RPC mapping, listening on 192.168.16.150:15625
+E1206 02:13:25.977849 3678143 transfer_metadata_plugin.cpp:379] GET http://127.0.0.1:29715/metadata?key=mooncake%2Frpc_meta%2F192.168.16.150%3A12456 http=404 body: metadata not found
+I1206 02:13:25.977988 3678143 client_service.cpp:1023] Transfer engine auto discovery is disabled for protocol: tcp
+W1206 02:13:25.978087 3678143 transfer_metadata.cpp:1389] Failed to retrieve segment descriptor, name 192.168.16.150:12456
+E1206 02:13:25.978245 3678143 transfer_metadata_plugin.cpp:379] GET http://127.0.0.1:29715/metadata?key=mooncake%2Fram%2F192.168.16.150%3A12456 http=404 body: metadata not found
+I1206 02:13:25.978372 3678143 tcp_transport.cpp:432] TcpTransport: listen on port 15314
+I1206 02:13:25.978497 3678143 tcp_transport.cpp:448] TcpTransport: I/O pool started with 1 thread(s)
+I1206 02:13:25.979858 3678143 transfer_task.cpp:1096] MC_STORE_MEMCPY not set, auto-detected: TCP-only environment, memcpy enabled
+I1206 02:13:25.979871 3678143 real_client.cpp:1179] Successfully created client on port 12456 after 1 attempt(s)
+I1206 02:13:25.980912 3678143 real_client.cpp:1234] Registering local memory: 1073741824 bytes
+I1206 02:13:25.981259 3678143 real_client.cpp:1472] Mounting segment: 8589934592 bytes, 8589934592 of 8589934592
+I1206 02:13:25.981269 3678143 registered_pinned_memory.cpp:79] Store segment pinned memory is disabled, max_bytes=0
+(StageEngineCoreProc_stage0_replica0 pid=3678143) INFO 12-06 02:13:25 [worker.py:1626] Mooncake mode=embedded (global_segment_size=8589934592, local_buffer_size=1073741824, preferred_segment=<none>, enable_offload=False, tenant_id=default)
+(StageEngineCoreProc_stage0_replica0 pid=3678143) WARNING 12-06 02:13:26 [base.py:473] [LLM Worker 0] Sleep Mode DISABLED.
+(StageEngineCoreProc_stage0_replica0 pid=3678143) INFO 12-06 02:13:26 [worker.py:2221] Registered KV caches: num_groups=1, num_segments=0 (host=0, device=0)
+(StageEngineCoreProc_stage0_replica0 pid=3678143) INFO 12-06 02:13:26 [worker.py:2279] Started 1 Mooncake KV-load receive thread(s)
+(StageEngineCoreProc_stage0_replica0 pid=3678143) INFO 12-06 02:13:29 [moe_prefill_warmup.py:148] MoE prefill warmup ran 10 batch sizes (129..2048) in 3.23s.
+(StageEngineCoreProc_stage0_replica0 pid=3678143) INFO 12-06 02:13:29 [kernel_warmup.py:294] JIT kernel warmup starting.
+JIT kernel warmup (40 compile keys):   0%|          | 0/4 [00:00<?, ?kernel/s]JIT kernel warmup (40 compile keys): 100%|██████████| 4/4 [00:11<00:00,  2.93s/kernel, _DecoratedTritonJitKernel (8 keys)]
+(StageEngineCoreProc_stage0_replica0 pid=3678143) INFO 12-06 02:13:41 [kernel_warmup.py:304] JIT kernel warmup finished in 11.78s.
+(StageEngineCoreProc_stage0_replica0 pid=3678143) INFO 12-06 02:13:42 [qwen_vl_triton_warmup.py:102] Warmed M-RoPE Triton kernels.
+(StageEngineCoreProc_stage0_replica0 pid=3678143) INFO 12-06 02:13:42 [kernel_warmup.py:161] Warming up ll_bf16 router GEMM kernels for shapes: ((2048, 128),).
+(StageEngineCoreProc_stage0_replica0 pid=3678143) INFO 12-06 02:13:43 [kernel_warmup.py:591] Using FlashInfer managed autotune cache (root=flashinfer default). Pass --disable-flashinfer-autotune to skip autotuning.
+2026-12-06 02:13:43,697 - INFO - autotuner.py:1121 - flashinfer.jit: [Autotuner]: Autotuning process starts ...
+2026-12-06 02:13:43,801 - INFO - autotune_cache.py:582 - flashinfer.jit: [Autotuner]: Managed autotune cache attached for this process: ManagedAutotuneCache(env_dir='/data/pengsiv/.cache/flashinfer/autotune/v2/6445f1ec7046f171', hits=0, misses=0)
+(StageEngineCoreProc_stage0_replica0 pid=3678143) INFO 12-06 02:13:43 [kernel_warmup.py:476] Running FlashInfer autotune with 2048 tokens and token buckets (1, 2, 4, 8, 16, 32, 64, 128, 256, 512, 768, 1024, 1280, 1536, 1792, 2048).
+2026-12-06 02:13:43,889 - INFO - autotuner.py:1146 - flashinfer.jit: [Autotuner]: Autotuning process ends
+Capturing CUDA graphs (PIECEWISE):   0%|          | 0/19 [00:00<?, ?it/s]Capturing CUDA graphs (PIECEWISE):   5%|▌         | 1/19 [00:00<00:02,  6.62it/s]Capturing CUDA graphs (PIECEWISE):  11%|█         | 2/19 [00:00<00:02,  7.05it/s]Capturing CUDA graphs (PIECEWISE):  16%|█▌        | 3/19 [00:00<00:02,  7.23it/s]Capturing CUDA graphs (PIECEWISE):  21%|██        | 4/19 [00:00<00:02,  6.69it/s]Capturing CUDA graphs (PIECEWISE):  26%|██▋       | 5/19 [00:00<00:02,  6.23it/s]Capturing CUDA graphs (PIECEWISE):  32%|███▏      | 6/19 [00:00<00:01,  6.56it/s]Capturing CUDA graphs (PIECEWISE):  37%|███▋      | 7/19 [00:01<00:01,  6.74it/s]Capturing CUDA graphs (PIECEWISE):  42%|████▏     | 8/19 [00:01<00:01,  6.95it/s]Capturing CUDA graphs (PIECEWISE):  47%|████▋     | 9/19 [00:01<00:01,  7.06it/s]Capturing CUDA graphs (PIECEWISE):  53%|█████▎    | 10/19 [00:01<00:01,  7.00it/s]Capturing CUDA graphs (PIECEWISE):  58%|█████▊    | 11/19 [00:01<00:01,  6.99it/s]Capturing CUDA graphs (PIECEWISE):  63%|██████▎   | 12/19 [00:01<00:01,  6.82it/s]Capturing CUDA graphs (PIECEWISE):  68%|██████▊   | 13/19 [00:01<00:00,  7.10it/s]Capturing CUDA graphs (PIECEWISE):  74%|███████▎  | 14/19 [00:02<00:00,  7.27it/s]Capturing CUDA graphs (PIECEWISE):  79%|███████▉  | 15/19 [00:02<00:00,  7.19it/s]Capturing CUDA graphs (PIECEWISE):  84%|████████▍ | 16/19 [00:02<00:00,  7.29it/s]Capturing CUDA graphs (PIECEWISE):  89%|████████▉ | 17/19 [00:02<00:00,  7.49it/s]Capturing CUDA graphs (PIECEWISE):  95%|█████████▍| 18/19 [00:02<00:00,  8.01it/s]Capturing CUDA graphs (PIECEWISE): 100%|██████████| 19/19 [00:02<00:00,  8.40it/s]Capturing CUDA graphs (PIECEWISE): 100%|██████████| 19/19 [00:02<00:00,  7.23it/s]
+Capturing CUDA graphs (FULL):   0%|          | 0/11 [00:00<?, ?it/s]Capturing CUDA graphs (FULL):  18%|█▊        | 2/11 [00:00<00:00, 11.39it/s]Capturing CUDA graphs (FULL):  36%|███▋      | 4/11 [00:00<00:00, 11.41it/s]Capturing CUDA graphs (FULL):  55%|█████▍    | 6/11 [00:00<00:00, 11.45it/s]Capturing CUDA graphs (FULL):  73%|███████▎  | 8/11 [00:00<00:00, 11.46it/s]Capturing CUDA graphs (FULL):  91%|█████████ | 10/11 [00:00<00:00, 11.64it/s]Capturing CUDA graphs (FULL): 100%|██████████| 11/11 [00:00<00:00, 11.56it/s]
+(StageEngineCoreProc_stage0_replica0 pid=3678143) INFO 12-06 02:13:51 [model_runner.py:1216] Graph capturing finished in 5 secs, took 0.12 GiB
+(StageEngineCoreProc_stage0_replica0 pid=3678143) INFO 12-06 02:13:51 [gpu_worker.py:1112] CUDA graph pool memory: 0.12 GiB (actual), 0.27 GiB (estimated), difference: 0.15 GiB (126.2%).
+(StageEngineCoreProc_stage0_replica0 pid=3678143) INFO 12-06 02:13:51 [gpu_worker.py:1175] Free memory on device (139.3/139.81 GiB) on startup. Desired GPU memory utilization is (0.85, 118.84 GiB). Actual usage is 59.85 GiB for consumed memory (weights + non-torch), 0.07 GiB for peak activation, and 0.12 GiB for CUDAGraph memory. Replace gpu_memory_utilization config with `--kv-cache-memory=62976811623` (58.65 GiB) to fit into requested memory, or `--kv-cache-memory=84942535680` (79.11 GiB) to fully utilize gpu memory. Current kv cache memory in use is 58.82 GiB.
+(StageEngineCoreProc_stage0_replica0 pid=3678143) INFO 12-06 02:13:51 [jit_monitor.py:87] Kernel JIT monitor activated; monitored JIT compilations during inference will use mode=warn.
+(StageEngineCoreProc_stage0_replica0 pid=3678143) INFO 12-06 02:13:52 [core.py:451] init engine (profile, create kv cache, warmup model) took 140.78 s (compilation: 89.33 s)
+(StageEngineCoreProc_stage0_replica0 pid=3678143) WARNING 12-06 02:13:52 [scheduler.py:282] Using custom scheduler class vllm_omni.core.sched.omni_ar_scheduler.OmniARAsyncScheduler. This scheduler interface is not public and compatibility may not be maintained. If you have subclassed Scheduler instead of AsyncScheduler, you will see degraded performance due to async scheduling being disabled.
+(StageEngineCoreProc_stage0_replica0 pid=3678143) INFO 12-06 02:13:52 [factory.py:62] Creating v1 connector with name: OmniMooncakeStoreConnector and engine_id: d1ef537c-ffb6-4312-8c18-ed2baf8830ff
+(StageEngineCoreProc_stage0_replica0 pid=3678143) WARNING 12-06 02:13:52 [base.py:238] Initializing KVConnectorBase_V1. This API is experimental and subject to change in the future as we iterate the design.
+(StageEngineCoreProc_stage0_replica0 pid=3678143) INFO 12-06 02:13:52 [fast_allocate.py:95] Decode allocate_slots fast path enabled (block_size=16)
+(StageEngineCoreProc_stage0_replica0 pid=3678143) INFO 12-06 02:13:52 [kernel.py:517] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'], gelu_and_mul_sparse=['triton', 'native'])
+(APIServer pid=3677842) INFO 12-06 02:13:52 [stage_engine_core_client.py:196] [StageEngineCoreClient] stage-0 [rep-0] initializing EngineCore
+(StageEngineCoreProc_stage0_replica0 pid=3678143) INFO 12-06 02:13:52 [vllm.py:2965] EC/KV consumer: pre-computed-embedding inputs may omit the embedding tensor.
+(StageEngineCoreProc_stage0_replica0 pid=3678143) INFO 12-06 02:13:52 [stage_engine_core_proc.py:153] Bound native MRv2 connector readiness directly to the scheduler inbox.
+(APIServer pid=3677842) INFO 12-06 02:13:52 [stage_engine_core_client.py:256] [StageEngineCoreClient] stage-0 [rep-0] EngineCore running
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='default': {'mrope_section', 'interleaved'}
+[transformers] The `use_fast` parameter is deprecated and will be removed in a future version. Use `backend="torchvision"` instead of `use_fast=True`, or `backend="pil"` instead of `use_fast=False`.
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='default': {'mrope_section', 'interleaved'}
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='default': {'mrope_section', 'interleaved'}
+(APIServer pid=3677842) INFO 12-06 02:13:56 [orchestrator.py:620] [Orchestrator] Starting event loop
+(APIServer pid=3677842) INFO 12-06 02:13:56 [orchestrator.py:1586] [Orchestrator] Event-driven orchestration loop enabled (VLLM_OMNI_EVENT_DRIVEN_ORCH): 3 LLM replica readers, 0 diffusion pollers
+(APIServer pid=3677842) INFO 12-06 02:13:56 [omni_engine_base.py:401] [OmniEngine] Orchestrator ready with 3 stages
+(APIServer pid=3677842) INFO 12-06 02:13:56 [omni_base.py:238] [AsyncOmni] AsyncOmniEngine initialized in 178.21 seconds
+(APIServer pid=3677842) INFO 12-06 02:13:56 [omni_base.py:256] [AsyncOmni] Initialized with 3 stages for model /tmp/pr10491-model/26291f793822fb6be9555850f06dfe95f2d7e695
+(APIServer pid=3677842) INFO 12-06 02:13:56 [factories.py:105] Scale-out endpoints are disabled. Restart vllm serve with --enable-scale-out to enable them.
+(APIServer pid=3677842) INFO 12-06 02:13:57 [api_server.py:1051] Supported tasks: {'generate', 'speech'}
+(APIServer pid=3677842) INFO 12-06 02:13:57 [chat_template.py:54] Loaded chat template from /tmp/pr10491-model/26291f793822fb6be9555850f06dfe95f2d7e695/chat_template.json
+(APIServer pid=3677842) INFO 12-06 02:13:57 [hf.py:743] Detected the chat template content format to be 'openai'. You can set `--chat-template-content-format` to override this.
+[transformers] Qwen2VL video processing does not apply the per-frame pixel cap the reference implementation (qwen-vl-utils) applies, so some videos cost far more tokens than they would there. In v5.22 the capped behavior will become the default and `cap_pixels_per_frame` will be removed. Pass `cap_pixels_per_frame=True` to adopt the reference behavior now, or `False` to keep the current behavior and silence this warning.
+(APIServer pid=3677842) INFO 12-06 02:13:57 [base.py:283] Multi-modal warmup completed in 0.448s
+(APIServer pid=3677842) INFO 12-06 02:13:57 [serving_speech.py:475] Speech cache configuration: SpeechCacheConfig(resolve_max_bytes=4294967296, resolve_max_entries=2048, speaker_max_bytes=536870912)
+(APIServer pid=3677842) INFO 12-06 02:13:57 [speaker_cache.py:245] Speaker cache ready (max_bytes=536870912)
+(APIServer pid=3677842) INFO 12-06 02:13:57 [serving_speech.py:491] Speaker storage: dir=/data/pengsiv/.cache/vllm-omni/speakers, max_speakers=1000, restored=0
+(APIServer pid=3677842) INFO 12-06 02:13:57 [serving_speech.py:779] Loaded 0 supported speakers: []
+(APIServer pid=3677842) INFO 12-06 02:13:57 [serving.py:108] Robot OpenPI serving disabled for model /tmp/pr10491-model/26291f793822fb6be9555850f06dfe95f2d7e695
+(APIServer pid=3677842) INFO 12-06 02:13:57 [api_server.py:557] Starting vLLM API server 0 on http://127.0.0.1:27821
+(APIServer pid=3677842) INFO 12-06 02:13:57 [launcher.py:188] Available routes are:
+(APIServer pid=3677842) INFO 12-06 02:13:57 [launcher.py:197] Route: /openapi.json, Methods: HEAD, GET
+(APIServer pid=3677842) INFO 12-06 02:13:57 [launcher.py:197] Route: /docs, Methods: HEAD, GET
+(APIServer pid=3677842) INFO 12-06 02:13:57 [launcher.py:197] Route: /docs/oauth2-redirect, Methods: HEAD, GET
+(APIServer pid=3677842) INFO 12-06 02:13:57 [launcher.py:197] Route: /redoc, Methods: HEAD, GET
+(APIServer pid=3677842) INFO 12-06 02:13:57 [launcher.py:197] Route: /load, Methods: GET
+(APIServer pid=3677842) INFO 12-06 02:13:57 [launcher.py:197] Route: /version, Methods: GET
+(APIServer pid=3677842) INFO 12-06 02:13:57 [launcher.py:197] Route: /kv_event_sources, Methods: GET
+(APIServer pid=3677842) INFO 12-06 02:13:57 [launcher.py:197] Route: /metrics, Methods: GET
+(APIServer pid=3677842) INFO 12-06 02:13:57 [launcher.py:197] Route: /tokenize, Methods: POST
+(APIServer pid=3677842) INFO 12-06 02:13:57 [launcher.py:197] Route: /detokenize, Methods: POST
+(APIServer pid=3677842) INFO 12-06 02:13:57 [launcher.py:197] Route: /v1/systemone, Methods: POST
+(APIServer pid=3677842) INFO 12-06 02:13:57 [launcher.py:197] Route: /v1/decisions, Methods: POST
+(APIServer pid=3677842) INFO 12-06 02:13:57 [launcher.py:197] Route: /ping, Methods: GET
+(APIServer pid=3677842) INFO 12-06 02:13:57 [launcher.py:197] Route: /ping, Methods: POST
+(APIServer pid=3677842) INFO 12-06 02:13:57 [launcher.py:197] Route: /invocations, Methods: POST
+(APIServer pid=3677842) INFO 12-06 02:13:57 [launcher.py:197] Route: /v1/responses, Methods: POST
+(APIServer pid=3677842) INFO 12-06 02:13:57 [launcher.py:197] Route: /v1/responses/{response_id}, Methods: GET
+(APIServer pid=3677842) INFO 12-06 02:13:57 [launcher.py:197] Route: /v1/responses/{response_id}/cancel, Methods: POST
+(APIServer pid=3677842) INFO 12-06 02:13:57 [launcher.py:197] Route: /v1/messages, Methods: POST
+(APIServer pid=3677842) INFO 12-06 02:13:57 [launcher.py:197] Route: /v1/messages/count_tokens, Methods: POST
+(APIServer pid=3677842) INFO 12-06 02:13:57 [launcher.py:197] Route: /generative_scoring, Methods: POST
+(APIServer pid=3677842) INFO 12-06 02:13:57 [launcher.py:197] Route: /scale_elastic_ep, Methods: POST
+(APIServer pid=3677842) INFO 12-06 02:13:57 [launcher.py:197] Route: /is_scaling_elastic_ep, Methods: POST
+(APIServer pid=3677842) INFO 12-06 02:13:57 [launcher.py:197] Route: /v1/chat/completions/render, Methods: POST
+(APIServer pid=3677842) INFO 12-06 02:13:57 [launcher.py:197] Route: /v1/messages/render, Methods: POST
+(APIServer pid=3677842) INFO 12-06 02:13:57 [launcher.py:197] Route: /v1/completions/render, Methods: POST
+(APIServer pid=3677842) INFO 12-06 02:13:57 [launcher.py:197] Route: /v1/responses/render, Methods: POST
+(APIServer pid=3677842) INFO 12-06 02:13:57 [launcher.py:197] Route: /v1/chat/completions/derender, Methods: POST
+(APIServer pid=3677842) INFO 12-06 02:13:57 [launcher.py:197] Route: /v1/completions/derender, Methods: POST
+(APIServer pid=3677842) INFO 12-06 02:13:57 [launcher.py:197] Route: /inference/v1/generate, Methods: POST
+(APIServer pid=3677842) INFO 12-06 02:13:57 [launcher.py:197] Route: /inference/v1/abort_requests, Methods: POST
+(APIServer pid=3677842) INFO 12-06 02:13:57 [launcher.py:197] Route: /v1/chat/completions, Methods: POST
+(APIServer pid=3677842) INFO 12-06 02:13:57 [launcher.py:197] Route: /v1/chat/completions/batch, Methods: POST
+(APIServer pid=3677842) INFO 12-06 02:13:57 [launcher.py:197] Route: /v1/audio/speech, Methods: POST
+(APIServer pid=3677842) INFO 12-06 02:13:57 [launcher.py:197] Route: /v1/audio/speech/batch, Methods: POST
+(APIServer pid=3677842) INFO 12-06 02:13:57 [launcher.py:197] Route: /v1/audio/generate, Methods: POST
+(APIServer pid=3677842) INFO 12-06 02:13:57 [launcher.py:197] Route: /v1/audio/voices, Methods: GET
+(APIServer pid=3677842) INFO 12-06 02:13:57 [launcher.py:197] Route: /v1/audio/voices, Methods: POST
+(APIServer pid=3677842) INFO 12-06 02:13:57 [launcher.py:197] Route: /v1/audio/voices/{name}, Methods: DELETE
+(APIServer pid=3677842) INFO 12-06 02:13:57 [launcher.py:197] Route: /v1/realtime/sessions, Methods: POST
+(APIServer pid=3677842) INFO 12-06 02:13:57 [launcher.py:197] Route: /v1/realtime/sessions/{session_id}/step, Methods: POST
+(APIServer pid=3677842) INFO 12-06 02:13:57 [launcher.py:197] Route: /v1/realtime/sessions/{session_id}/reset, Methods: POST
+(APIServer pid=3677842) INFO 12-06 02:13:57 [launcher.py:197] Route: /v1/realtime/sessions/{session_id}/close, Methods: POST
+(APIServer pid=3677842) INFO 12-06 02:13:57 [launcher.py:197] Route: /v1/realtime/sessions/{session_id}/status, Methods: GET
+(APIServer pid=3677842) INFO 12-06 02:13:57 [launcher.py:197] Route: /health, Methods: GET
+(APIServer pid=3677842) INFO 12-06 02:13:57 [launcher.py:197] Route: /v1/models, Methods: GET
+(APIServer pid=3677842) INFO 12-06 02:13:57 [launcher.py:197] Route: /v1/images/generations, Methods: POST
+(APIServer pid=3677842) INFO 12-06 02:13:57 [launcher.py:197] Route: /v1/images/edits, Methods: POST
+(APIServer pid=3677842) INFO 12-06 02:13:57 [launcher.py:197] Route: /v1/images/segmentations, Methods: POST
+(APIServer pid=3677842) INFO 12-06 02:13:57 [launcher.py:197] Route: /v1/videos/segmentations, Methods: POST
+(APIServer pid=3677842) INFO 12-06 02:13:57 [launcher.py:197] Route: /v1/videos/depth, Methods: POST
+(APIServer pid=3677842) INFO 12-06 02:13:57 [launcher.py:197] Route: /v1/videos, Methods: POST
+(APIServer pid=3677842) INFO 12-06 02:13:57 [launcher.py:197] Route: /v1/videos/sync, Methods: POST
+(APIServer pid=3677842) INFO 12-06 02:13:57 [launcher.py:197] Route: /v1/videos, Methods: GET
+(APIServer pid=3677842) INFO 12-06 02:13:57 [launcher.py:197] Route: /v1/videos/{video_id}, Methods: GET
+(APIServer pid=3677842) INFO 12-06 02:13:57 [launcher.py:197] Route: /v1/videos/{video_id}, Methods: DELETE
+(APIServer pid=3677842) INFO 12-06 02:13:57 [launcher.py:197] Route: /v1/videos/{video_id}/content, Methods: GET
+(APIServer pid=3677842) INFO 12-06 02:13:57 [launcher.py:197] Route: /v1/omni/sleep, Methods: POST
+(APIServer pid=3677842) INFO 12-06 02:13:57 [launcher.py:197] Route: /v1/omni/wakeup, Methods: POST
+(APIServer pid=3677842) INFO 12-06 02:13:57 [launcher.py:197] Route: /v1/completions, Methods: POST
+(APIServer pid=3677842) INFO 12-06 02:13:57 [launcher.py:197] Route: /v1/run, Methods: POST
+(APIServer pid=3677842) INFO 12-06 02:13:57 [launcher.py:208] Route: /v1/audio/speech/stream, Endpoint: streaming_speech
+(APIServer pid=3677842) INFO 12-06 02:13:57 [launcher.py:208] Route: /v1/video/chat/stream, Endpoint: streaming_video_chat
+(APIServer pid=3677842) INFO 12-06 02:13:57 [launcher.py:208] Route: /v1/realtime/video, Endpoint: streaming_video_output
+(APIServer pid=3677842) INFO 12-06 02:13:57 [launcher.py:208] Route: /v1/realtime, Endpoint: realtime_websocket
+(APIServer pid=3677842) INFO 12-06 02:13:57 [launcher.py:208] Route: /v1/duplex, Endpoint: duplex_websocket
+(APIServer pid=3677842) INFO 12-06 02:13:57 [launcher.py:208] Route: /v1/realtime/robot/openpi, Endpoint: realtime_robot_openpi
+INFO:     Started server process [3677842]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     127.0.0.1:40752 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40766 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34196 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3677842) INFO 12-06 02:14:14 [stats.py:957] [OmniTiming] req=chatcmpl-bench-e9e50989-0-a3a0d728 total=0.14s preprocess=0.00s engine=0.14s stages=[0:0.16s,1:0.12s,2:0.14s] transfers=[0->1=0.00ms,1->2=0.00ms]
+INFO:     127.0.0.1:34200 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3677842) INFO 12-06 02:14:14 [stats.py:957] [OmniTiming] req=chatcmpl-bench-e9e50989-1-bc654bae total=0.11s preprocess=0.00s engine=0.10s stages=[1:0.09s,2:0.10s] transfers=[0->1=0.00ms,1->2=0.00ms]
+(APIServer pid=3677842) INFO 12-06 02:14:16 [stats.py:957] [OmniTiming] req=chatcmpl-ae71040b5418978c-89bb31d4 total=0.02s preprocess=0.00s engine=0.02s stages=[0:0.02s]
+INFO:     127.0.0.1:34202 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34206 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34210 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33234 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3677842) INFO 12-06 02:14:32 [stats.py:957] [OmniTiming] req=chatcmpl-bench-750dc2e5-0-9968e22a total=0.69s preprocess=0.00s engine=0.69s stages=[0:0.45s,1:0.68s,2:0.69s] transfers=[0->1=0.00ms,1->2=0.00ms]
+(APIServer pid=3677842) INFO 12-06 02:14:33 [stats.py:957] [OmniTiming] req=chatcmpl-a22bfe2ca1414f66-83f48403 total=0.02s preprocess=0.00s engine=0.02s stages=[0:0.02s]
+INFO:     127.0.0.1:33240 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33246 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33252 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60140 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3677842) INFO 12-06 02:14:50 [stats.py:957] [OmniTiming] req=chatcmpl-bench-dc512e04-0-9a2b1e3a total=0.63s preprocess=0.00s engine=0.63s stages=[0:0.42s,1:0.61s,2:0.63s] transfers=[0->1=0.00ms,1->2=0.00ms]
+INFO:     127.0.0.1:60144 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3677842) INFO 12-06 02:14:50 [stats.py:957] [OmniTiming] req=chatcmpl-bench-dc512e04-1-9bd45cf5 total=0.61s preprocess=0.00s engine=0.61s stages=[0:0.41s,1:0.60s,2:0.61s] transfers=[0->1=0.00ms,1->2=0.00ms]
+INFO:     127.0.0.1:60154 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3677842) INFO 12-06 02:14:51 [stats.py:957] [OmniTiming] req=chatcmpl-bench-dc512e04-2-b035cea2 total=0.62s preprocess=0.00s engine=0.62s stages=[0:0.42s,1:0.61s,2:0.62s] transfers=[0->1=0.00ms,1->2=0.00ms]
+INFO:     127.0.0.1:60156 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3677842) INFO 12-06 02:14:51 [stats.py:957] [OmniTiming] req=chatcmpl-bench-dc512e04-3-b0896766 total=0.61s preprocess=0.00s engine=0.61s stages=[0:0.41s,1:0.60s,2:0.61s] transfers=[0->1=0.00ms,1->2=0.00ms]
+INFO:     127.0.0.1:60166 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3677842) INFO 12-06 02:14:52 [stats.py:957] [OmniTiming] req=chatcmpl-bench-dc512e04-4-9e41bb2e total=0.61s preprocess=0.00s engine=0.61s stages=[0:0.41s,1:0.60s,2:0.61s] transfers=[0->1=0.00ms,1->2=0.00ms]
+INFO:     127.0.0.1:60178 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3677842) INFO 12-06 02:14:53 [stats.py:957] [OmniTiming] req=chatcmpl-bench-dc512e04-5-a6fab5e8 total=0.62s preprocess=0.00s engine=0.62s stages=[0:0.43s,1:0.61s,2:0.62s] transfers=[0->1=0.00ms,1->2=0.00ms]
+INFO:     127.0.0.1:60186 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3677842) INFO 12-06 02:14:53 [stats.py:957] [OmniTiming] req=chatcmpl-bench-dc512e04-6-ab9a1ea8 total=0.61s preprocess=0.00s engine=0.61s stages=[0:0.41s,1:0.60s,2:0.61s] transfers=[0->1=0.00ms,1->2=0.00ms]
+(APIServer pid=3677842) INFO 12-06 02:14:55 [stats.py:957] [OmniTiming] req=chatcmpl-b752b5e69ea99d70-b9b1072f total=0.02s preprocess=0.00s engine=0.01s stages=[0:0.02s]
+INFO:     127.0.0.1:60202 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60214 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60218 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51958 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3677842) INFO 12-06 02:15:11 [stats.py:957] [OmniTiming] req=chatcmpl-bench-acd86270-0-abe2ad9a total=0.46s preprocess=0.00s engine=0.46s stages=[0:0.26s,1:0.45s] transfers=[0->1=0.00ms]
+(APIServer pid=3677842) INFO 12-06 02:15:12 [stats.py:957] [OmniTiming] req=chatcmpl-8102e9cfc40c8fe7-ab01ff28 total=0.02s preprocess=0.00s engine=0.01s stages=[0:0.01s]
+INFO:     127.0.0.1:51964 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51980 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51994 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47476 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3677842) INFO 12-06 02:15:28 [stats.py:957] [OmniTiming] req=chatcmpl-bench-d962aa94-0-89e71cdb total=0.44s preprocess=0.00s engine=0.44s stages=[0:0.24s,1:0.43s,2:0.44s] transfers=[0->1=0.00ms,1->2=0.00ms]
+INFO:     127.0.0.1:47488 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3677842) INFO 12-06 02:15:29 [stats.py:957] [OmniTiming] req=chatcmpl-bench-d962aa94-1-a4f514ec total=0.45s preprocess=0.00s engine=0.45s stages=[0:0.24s,1:0.43s] transfers=[0->1=0.00ms]
+INFO:     127.0.0.1:47498 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3677842) INFO 12-06 02:15:29 [stats.py:957] [OmniTiming] req=chatcmpl-bench-d962aa94-2-9f005f57 total=0.44s preprocess=0.00s engine=0.44s stages=[0:0.24s,1:0.43s,2:0.44s] transfers=[0->1=0.00ms,1->2=0.00ms]
+INFO:     127.0.0.1:47512 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3677842) INFO 12-06 02:15:30 [stats.py:957] [OmniTiming] req=chatcmpl-bench-d962aa94-3-afcbaf43 total=0.46s preprocess=0.00s engine=0.46s stages=[0:0.25s,1:0.45s,2:0.46s] transfers=[0->1=0.00ms,1->2=0.00ms]
+INFO:     127.0.0.1:47514 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3677842) INFO 12-06 02:15:30 [stats.py:957] [OmniTiming] req=chatcmpl-bench-d962aa94-4-a7ed2b15 total=0.44s preprocess=0.00s engine=0.44s stages=[0:0.24s,1:0.43s] transfers=[0->1=0.00ms]
+INFO:     127.0.0.1:47528 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3677842) INFO 12-06 02:15:31 [stats.py:957] [OmniTiming] req=chatcmpl-bench-d962aa94-5-a7bc31d2 total=0.44s preprocess=0.00s engine=0.44s stages=[0:0.24s,1:0.43s,2:0.44s] transfers=[0->1=0.00ms,1->2=0.00ms]
+INFO:     127.0.0.1:47544 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3677842) INFO 12-06 02:15:31 [stats.py:957] [OmniTiming] req=chatcmpl-bench-d962aa94-6-aa0add84 total=0.44s preprocess=0.00s engine=0.44s stages=[0:0.24s,1:0.43s] transfers=[0->1=0.00ms]
+INFO:     127.0.0.1:47548 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3677842) INFO 12-06 02:15:31 [stats.py:957] [OmniTiming] req=chatcmpl-bench-d962aa94-7-a1450abf total=0.44s preprocess=0.00s engine=0.44s stages=[0:0.24s,1:0.43s,2:0.44s] transfers=[0->1=0.00ms,1->2=0.00ms]
+INFO:     127.0.0.1:47550 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3677842) INFO 12-06 02:15:32 [stats.py:957] [OmniTiming] req=chatcmpl-bench-d962aa94-8-97c2e23f total=0.44s preprocess=0.00s engine=0.44s stages=[0:0.24s,1:0.43s,2:0.44s] transfers=[0->1=0.00ms,1->2=0.00ms]
+INFO:     127.0.0.1:47558 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3677842) INFO 12-06 02:15:32 [stats.py:957] [OmniTiming] req=chatcmpl-bench-d962aa94-9-a89f65ee total=0.44s preprocess=0.00s engine=0.44s stages=[0:0.24s,1:0.43s,2:0.44s] transfers=[0->1=0.00ms,1->2=0.00ms]
+INFO:     127.0.0.1:47572 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3677842) INFO 12-06 02:15:33 [stats.py:957] [OmniTiming] req=chatcmpl-bench-d962aa94-10-825f8d16 total=0.45s preprocess=0.00s engine=0.45s stages=[0:0.25s,1:0.43s,2:0.45s] transfers=[0->1=0.00ms,1->2=0.00ms]
+INFO:     127.0.0.1:47576 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3677842) INFO 12-06 02:15:33 [stats.py:957] [OmniTiming] req=chatcmpl-bench-d962aa94-11-b1e5e5d8 total=0.44s preprocess=0.00s engine=0.44s stages=[0:0.24s,1:0.43s] transfers=[0->1=0.00ms]
+(APIServer pid=3677842) INFO 12-06 02:15:35 [stats.py:957] [OmniTiming] req=chatcmpl-b42744f92cb2ae67-a9ed3da2 total=0.01s preprocess=0.00s engine=0.01s stages=[0:0.01s]
+INFO:     127.0.0.1:47584 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47596 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47608 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50126 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3677842) INFO 12-06 02:15:51 [stats.py:957] [OmniTiming] req=chatcmpl-bench-f06cc6dc-0-bfc9c9de total=0.45s preprocess=0.00s engine=0.45s stages=[0:0.24s,1:0.43s] transfers=[0->1=0.00ms]
+INFO:     127.0.0.1:50142 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3677842) INFO 12-06 02:15:51 [stats.py:957] [OmniTiming] req=chatcmpl-bench-f06cc6dc-1-b7a70ba2 total=0.48s preprocess=0.00s engine=0.48s stages=[0:0.25s,1:0.47s,2:0.48s] transfers=[0->1=0.00ms,1->2=0.00ms]
+INFO:     127.0.0.1:50150 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3677842) INFO 12-06 02:15:52 [stats.py:957] [OmniTiming] req=chatcmpl-bench-f06cc6dc-2-be37eb99 total=0.44s preprocess=0.00s engine=0.44s stages=[0:0.24s,1:0.43s,2:0.44s] transfers=[0->1=0.00ms,1->2=0.00ms]
+INFO:     127.0.0.1:50160 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3677842) INFO 12-06 02:15:52 [stats.py:957] [OmniTiming] req=chatcmpl-bench-f06cc6dc-3-b563ef39 total=0.44s preprocess=0.00s engine=0.44s stages=[0:0.24s,1:0.43s] transfers=[0->1=0.00ms]
+INFO:     127.0.0.1:50164 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3677842) INFO 12-06 02:15:52 [stats.py:957] [OmniTiming] req=chatcmpl-bench-f06cc6dc-4-abb9132a total=0.44s preprocess=0.00s engine=0.44s stages=[0:0.24s,1:0.43s,2:0.44s] transfers=[0->1=0.00ms,1->2=0.00ms]
+INFO:     127.0.0.1:50172 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3677842) INFO 12-06 02:15:53 [stats.py:957] [OmniTiming] req=chatcmpl-bench-f06cc6dc-5-9627fd66 total=0.44s preprocess=0.00s engine=0.44s stages=[0:0.24s,1:0.43s,2:0.44s] transfers=[0->1=0.00ms,1->2=0.00ms]
+INFO:     127.0.0.1:50178 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3677842) INFO 12-06 02:15:53 [stats.py:957] [OmniTiming] req=chatcmpl-bench-f06cc6dc-6-87882963 total=0.45s preprocess=0.00s engine=0.45s stages=[0:0.24s,1:0.44s,2:0.45s] transfers=[0->1=0.00ms,1->2=0.00ms]
+INFO:     127.0.0.1:50180 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3677842) INFO 12-06 02:15:54 [stats.py:957] [OmniTiming] req=chatcmpl-bench-f06cc6dc-7-bd8fb01c total=0.45s preprocess=0.00s engine=0.45s stages=[0:0.24s,1:0.44s,2:0.45s] transfers=[0->1=0.00ms,1->2=0.00ms]
+INFO:     127.0.0.1:50192 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3677842) INFO 12-06 02:15:54 [stats.py:957] [OmniTiming] req=chatcmpl-bench-f06cc6dc-8-a082b4c7 total=0.44s preprocess=0.00s engine=0.44s stages=[0:0.24s,1:0.43s,2:0.44s] transfers=[0->1=0.00ms,1->2=0.00ms]
+INFO:     127.0.0.1:50196 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3677842) INFO 12-06 02:15:55 [stats.py:957] [OmniTiming] req=chatcmpl-bench-f06cc6dc-9-87d2b599 total=0.45s preprocess=0.00s engine=0.45s stages=[0:0.24s,1:0.43s] transfers=[0->1=0.00ms]
+INFO:     127.0.0.1:50204 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3677842) INFO 12-06 02:15:55 [stats.py:957] [OmniTiming] req=chatcmpl-bench-f06cc6dc-10-bea6aa71 total=0.44s preprocess=0.00s engine=0.44s stages=[0:0.24s,1:0.43s] transfers=[0->1=0.00ms]
+INFO:     127.0.0.1:50214 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3677842) INFO 12-06 02:15:56 [stats.py:957] [OmniTiming] req=chatcmpl-bench-f06cc6dc-11-b7ad481f total=0.44s preprocess=0.00s engine=0.44s stages=[0:0.24s,1:0.43s,2:0.44s] transfers=[0->1=0.00ms,1->2=0.00ms]
+(APIServer pid=3677842) INFO 12-06 02:15:57 [stats.py:957] [OmniTiming] req=chatcmpl-b12fbe49bd449c58-b969e829 total=0.02s preprocess=0.00s engine=0.01s stages=[0:0.01s]
+INFO:     127.0.0.1:34658 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34660 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34664 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36870 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3677842) INFO 12-06 02:16:13 [stats.py:957] [OmniTiming] req=chatcmpl-bench-1119c9c0-0-9c4b5983 total=0.45s preprocess=0.00s engine=0.45s stages=[0:0.24s,1:0.43s] transfers=[0->1=0.00ms]
+INFO:     127.0.0.1:36876 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3677842) INFO 12-06 02:16:14 [stats.py:957] [OmniTiming] req=chatcmpl-bench-1119c9c0-1-a5414a8d total=0.44s preprocess=0.00s engine=0.44s stages=[0:0.24s,1:0.43s,2:0.44s] transfers=[0->1=0.00ms,1->2=0.00ms]
+INFO:     127.0.0.1:36888 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3677842) INFO 12-06 02:16:14 [stats.py:957] [OmniTiming] req=chatcmpl-bench-1119c9c0-2-b83d0ffb total=0.45s preprocess=0.00s engine=0.45s stages=[0:0.25s,1:0.44s,2:0.45s] transfers=[0->1=0.00ms,1->2=0.00ms]
+INFO:     127.0.0.1:36892 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3677842) INFO 12-06 02:16:15 [stats.py:957] [OmniTiming] req=chatcmpl-bench-1119c9c0-3-a7f8595c total=0.44s preprocess=0.00s engine=0.44s stages=[0:0.24s,1:0.43s,2:0.44s] transfers=[0->1=0.00ms,1->2=0.00ms]
+INFO:     127.0.0.1:36902 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3677842) INFO 12-06 02:16:15 [stats.py:957] [OmniTiming] req=chatcmpl-bench-1119c9c0-4-aa91c367 total=0.45s preprocess=0.00s engine=0.45s stages=[0:0.24s,1:0.44s,2:0.45s] transfers=[0->1=0.00ms,1->2=0.00ms]
+INFO:     127.0.0.1:36904 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3677842) INFO 12-06 02:16:16 [stats.py:957] [OmniTiming] req=chatcmpl-bench-1119c9c0-5-8f6e3247 total=0.44s preprocess=0.00s engine=0.44s stages=[0:0.24s,1:0.43s,2:0.44s] transfers=[0->1=0.00ms,1->2=0.00ms]
+INFO:     127.0.0.1:36918 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3677842) INFO 12-06 02:16:16 [stats.py:957] [OmniTiming] req=chatcmpl-bench-1119c9c0-6-abcb8676 total=0.44s preprocess=0.00s engine=0.44s stages=[0:0.24s,1:0.43s] transfers=[0->1=0.00ms]
+INFO:     127.0.0.1:36926 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3677842) INFO 12-06 02:16:16 [stats.py:957] [OmniTiming] req=chatcmpl-bench-1119c9c0-7-b2e49099 total=0.44s preprocess=0.00s engine=0.44s stages=[0:0.24s,1:0.43s,2:0.44s] transfers=[0->1=0.00ms,1->2=0.00ms]
+INFO:     127.0.0.1:55222 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3677842) INFO 12-06 02:16:17 [stats.py:957] [OmniTiming] req=chatcmpl-bench-1119c9c0-8-b31fcbb4 total=0.44s preprocess=0.00s engine=0.44s stages=[0:0.24s,1:0.43s,2:0.44s] transfers=[0->1=0.00ms,1->2=0.00ms]
+INFO:     127.0.0.1:55226 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3677842) INFO 12-06 02:16:17 [stats.py:957] [OmniTiming] req=chatcmpl-bench-1119c9c0-9-b360619b total=0.44s preprocess=0.00s engine=0.44s stages=[0:0.24s,1:0.43s,2:0.44s] transfers=[0->1=0.00ms,1->2=0.00ms]
+INFO:     127.0.0.1:55230 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3677842) INFO 12-06 02:16:18 [stats.py:957] [OmniTiming] req=chatcmpl-bench-1119c9c0-10-b9a1ceed total=0.44s preprocess=0.00s engine=0.44s stages=[0:0.24s,1:0.43s,2:0.44s] transfers=[0->1=0.00ms,1->2=0.00ms]
+INFO:     127.0.0.1:55238 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3677842) INFO 12-06 02:16:18 [stats.py:957] [OmniTiming] req=chatcmpl-bench-1119c9c0-11-8a678514 total=0.44s preprocess=0.00s engine=0.44s stages=[0:0.24s,1:0.43s,2:0.44s] transfers=[0->1=0.00ms,1->2=0.00ms]
+(APIServer pid=3677842) INFO 12-06 02:16:20 [stats.py:957] [OmniTiming] req=chatcmpl-8ab8aeb4bc466e60-aca23e4f total=0.01s preprocess=0.00s engine=0.01s stages=[0:0.01s]
+INFO:     127.0.0.1:55242 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55254 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55270 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43522 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3677842) INFO 12-06 02:16:35 [stats.py:957] [OmniTiming] req=chatcmpl-bench-09b45dd7-0-98b3c220 total=0.44s preprocess=0.00s engine=0.44s stages=[0:0.24s,1:0.43s,2:0.44s] transfers=[0->1=0.00ms,1->2=0.00ms]
+(APIServer pid=3677842) INFO 12-06 02:16:37 [stats.py:957] [OmniTiming] req=chatcmpl-b8e33eb67f14dbc6-b4c45217 total=0.02s preprocess=0.00s engine=0.02s stages=[0:0.01s]
+INFO:     127.0.0.1:38128 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38140 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38152 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43228 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3677842) INFO 12-06 02:16:53 [stats.py:957] [OmniTiming] req=chatcmpl-bench-52d7a357-0-9b370685 total=0.44s preprocess=0.00s engine=0.44s stages=[0:0.24s,1:0.43s,2:0.44s] transfers=[0->1=0.00ms,1->2=0.00ms]
+(APIServer pid=3677842) INFO 12-06 02:16:54 [stats.py:957] [OmniTiming] req=chatcmpl-a0f927c06706523b-8ecb8d4e total=0.01s preprocess=0.00s engine=0.01s stages=[0:0.01s]
+INFO:     127.0.0.1:43234 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43246 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53564 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3677842) INFO 12-06 02:17:05 [stats.py:957] [OmniTiming] req=chatcmpl-artifact-prime-c458393541274dc684afc243416a319b-808d6dad total=0.44s preprocess=0.00s engine=0.44s stages=[0:0.24s,1:0.43s,2:0.44s] transfers=[0->1=0.00ms,1->2=0.00ms]
+INFO:     127.0.0.1:53564 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3677842) INFO 12-06 02:17:05 [stats.py:957] [OmniTiming] req=chatcmpl-artifact-prime-04a8977f36d14871b9db0ed784a63be4-b12e1305 total=0.44s preprocess=0.00s engine=0.44s stages=[0:0.24s,1:0.43s,2:0.44s] transfers=[0->1=0.00ms,1->2=0.00ms]
+INFO:     127.0.0.1:53564 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3677842) INFO 12-06 02:17:06 [stats.py:957] [OmniTiming] req=chatcmpl-artifact-prime-0442662157714f5eb5af78608cb068b6-acad6233 total=0.46s preprocess=0.00s engine=0.46s stages=[0:0.25s,1:0.44s] transfers=[0->1=0.00ms]
+INFO:     127.0.0.1:53564 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3677842) INFO 12-06 02:17:06 [stats.py:957] [OmniTiming] req=chatcmpl-artifact-prime-73207048d1bf4a7193c5ab15eb09dc41-be0dc5a7 total=0.45s preprocess=0.00s engine=0.45s stages=[0:0.25s,1:0.43s,2:0.45s] transfers=[0->1=0.00ms,1->2=0.00ms]
+INFO:     127.0.0.1:53564 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3677842) INFO 12-06 02:17:07 [stats.py:957] [OmniTiming] req=chatcmpl-artifact-prime-f80c9da7c3a84c91a89b9bef71035523-8b75d603 total=0.45s preprocess=0.00s engine=0.45s stages=[0:0.25s,1:0.44s,2:0.45s] transfers=[0->1=0.00ms,1->2=0.00ms]
+INFO:     127.0.0.1:53564 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3677842) INFO 12-06 02:17:07 [stats.py:957] [OmniTiming] req=chatcmpl-artifact-prime-c16adccf2a7647b2bbeb5a40e5f98c35-8b1879cf total=0.45s preprocess=0.00s engine=0.45s stages=[0:0.25s,1:0.44s] transfers=[0->1=0.00ms]
+INFO:     127.0.0.1:53564 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3677842) INFO 12-06 02:17:07 [stats.py:957] [OmniTiming] req=chatcmpl-artifact-prime-8d8296fe9f504f3a97c5c94bedd37cef-88908bd6 total=0.45s preprocess=0.00s engine=0.45s stages=[0:0.25s,1:0.44s,2:0.45s] transfers=[0->1=0.00ms,1->2=0.00ms]
+INFO:     127.0.0.1:53564 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3677842) INFO 12-06 02:17:08 [stats.py:957] [OmniTiming] req=chatcmpl-artifact-prime-4aec816f2a744641ac81e7ccb7afecad-9a22ba65 total=0.45s preprocess=0.00s engine=0.45s stages=[0:0.25s,1:0.44s,2:0.45s] transfers=[0->1=0.00ms,1->2=0.00ms]
+INFO:     127.0.0.1:53564 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3677842) INFO 12-06 02:17:08 [stats.py:957] [OmniTiming] req=chatcmpl-artifact-prime-96a921b2912c412abe2cf3f04a8d1ba6-930124b6 total=0.45s preprocess=0.00s engine=0.45s stages=[0:0.25s,1:0.44s,2:0.45s] transfers=[0->1=0.00ms,1->2=0.00ms]
+INFO:     127.0.0.1:53564 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3677842) INFO 12-06 02:17:09 [stats.py:957] [OmniTiming] req=chatcmpl-artifact-prime-ee43c213b9bd4d19893ac5db64639e58-bab44a56 total=0.44s preprocess=0.00s engine=0.44s stages=[0:0.24s,1:0.43s] transfers=[0->1=0.00ms]
+INFO:     127.0.0.1:53564 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3677842) INFO 12-06 02:17:09 [stats.py:957] [OmniTiming] req=chatcmpl-artifact-prime-e7bb180bf4ea4ac290ff39e0488e0b69-a5212d17 total=0.44s preprocess=0.00s engine=0.44s stages=[0:0.24s,1:0.43s,2:0.44s] transfers=[0->1=0.00ms,1->2=0.00ms]
+INFO:     127.0.0.1:53564 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3677842) INFO 12-06 02:17:10 [stats.py:957] [OmniTiming] req=chatcmpl-artifact-prime-12b414de179c4de28cd939f8880ae2bc-b72de517 total=0.45s preprocess=0.00s engine=0.45s stages=[0:0.24s,1:0.44s] transfers=[0->1=0.00ms]
+(APIServer pid=3677842) INFO 12-06 02:17:11 [stats.py:957] [OmniTiming] req=chatcmpl-ae02356a54c5b823-806a9484 total=0.01s preprocess=0.00s engine=0.01s stages=[0:0.01s]
+INFO:     127.0.0.1:36290 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36294 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53564 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3677842) INFO 12-06 02:17:11 [stats.py:957] [OmniTiming] req=chatcmpl-artifact-hot-f6803d380b1d46f7911fff2883497112-8b5cbe33 total=0.44s preprocess=0.00s engine=0.44s stages=[0:0.24s,1:0.43s,2:0.44s] transfers=[0->1=0.00ms,1->2=0.00ms]
+(APIServer pid=3677842) INFO 12-06 02:17:13 [stats.py:957] [OmniTiming] req=chatcmpl-ba91b798d6e58e74-8e93d7f2 total=0.01s preprocess=0.00s engine=0.01s stages=[0:0.01s]
+INFO:     127.0.0.1:36296 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36300 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36306 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53564 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3677842) INFO 12-06 02:17:13 [stats.py:957] [OmniTiming] req=chatcmpl-artifact-overflow-6efaff2720d34aa5a24e0a0418a62acd-976f1100 total=0.44s preprocess=0.00s engine=0.44s stages=[0:0.24s,1:0.43s,2:0.44s] transfers=[0->1=0.00ms,1->2=0.00ms]
+(APIServer pid=3677842) INFO 12-06 02:17:14 [stats.py:957] [OmniTiming] req=chatcmpl-8495171506154703-b7fc2efc total=0.02s preprocess=0.00s engine=0.02s stages=[0:0.02s]
+INFO:     127.0.0.1:36322 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36324 - "GET /metrics HTTP/1.1" 200 OK
+(APIServer pid=3677842) INFO 12-06 02:17:16 [launcher.py:256] [shutdown] API server: shutdown triggered
+(APIServer pid=3677842) INFO 12-06 02:17:16 [launcher.py:269] [shutdown] API server: stopping engine client mode=abort timeout=0s
+(APIServer pid=3677842) INFO 12-06 02:17:16 [omni_base.py:793] [AsyncOmni] Shutting down
+(APIServer pid=3677842) INFO 12-06 02:17:16 [omni_engine_base.py:992] [OmniEngine] Shutting down Orchestrator
+(APIServer pid=3677842) INFO 12-06 02:17:16 [orchestrator.py:817] [Orchestrator] Received shutdown signal
+(APIServer pid=3677842) INFO 12-06 02:17:16 [orchestrator.py:4006] [Orchestrator] Shutting down all 3 client(s)
+(APIServer pid=3677842) INFO 12-06 02:17:16 [core_client.py:822] [shutdown] MPClient: start timeout=default
+(APIServer pid=3677842) INFO 12-06 02:17:16 [core_client.py:824] [shutdown] MPClient: stopping engine manager
+(APIServer pid=3677842) INFO 12-06 02:17:16 [utils.py:628] [shutdown] Process manager: send sigterm to process StageEngineCoreProc_stage0_replica0
+(APIServer pid=3677842) INFO 12-06 02:17:20 [utils.py:628] [shutdown] Process manager: send sigterm to process StageEngineCoreProc_stage2_replica0
+(APIServer pid=3677842) WARNING 12-06 02:17:20 [core_client.py:869] [shutdown] MPClient: engine core exited unexpectedly; starting cleanup
+(APIServer pid=3677842) INFO 12-06 02:17:20 [core_client.py:822] [shutdown] MPClient: start timeout=default
+(APIServer pid=3677842) INFO 12-06 02:17:20 [core_client.py:826] [shutdown] MPClient: engine manager stopped
+(APIServer pid=3677842) INFO 12-06 02:17:20 [core_client.py:827] [shutdown] MPClient: cleaning up background resources
+(APIServer pid=3677842) INFO 12-06 02:17:20 [core_client.py:829] [shutdown] MPClient: complete
+(APIServer pid=3677842) INFO 12-06 02:17:20 [utils.py:628] [shutdown] Process manager: send sigterm to process StageEngineCoreProc_stage1_replica0
+(APIServer pid=3677842) INFO 12-06 02:17:21 [core_client.py:822] [shutdown] MPClient: start timeout=default
+(APIServer pid=3677842) WARNING 12-06 02:17:21 [utils.py:648] [shutdown] Process manager: force killing remaining processes count=1
+(APIServer pid=3677842) WARNING 12-06 02:17:21 [utils.py:653] [shutdown] Process manager: force killing remaining process StageEngineCoreProc_stage0_replica0 pid 3678143
+(APIServer pid=3677842) INFO 12-06 02:17:21 [stage_pool.py:2230] [StagePool] Stage 0 replica 0 shut down
+(APIServer pid=3677842) INFO 12-06 02:17:21 [stage_pool.py:2230] [StagePool] Stage 1 replica 0 shut down
+(APIServer pid=3677842) INFO 12-06 02:17:21 [stage_pool.py:2230] [StagePool] Stage 2 replica 0 shut down
+(APIServer pid=3677842) INFO 12-06 02:17:21 [launcher.py:278] [shutdown] API server: engine client stopped
+(APIServer pid=3677842) INFO 12-06 02:17:21 [launcher.py:281] [shutdown] API server: signalling HTTP server shutdown
+(APIServer pid=3677842) INFO 12-06 02:17:21 [launcher.py:304] [shutdown] API server: shutting down FastAPI HTTP server
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+(APIServer pid=3677842) INFO 12-06 02:17:21 [omni_base.py:793] [AsyncOmni] Shutting down

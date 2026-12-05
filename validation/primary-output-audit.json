@@ -1,0 +1,159 @@
+{
+  "samples": 18,
+  "all_received_chunks_equal_final_pcm": true,
+  "records": [
+    {
+      "case": "8K-local",
+      "label": "hot",
+      "chunks": 7,
+      "frames": 91605,
+      "sha256": "18ec7ba282d44c1d2d032abe13627c49be90fc634b2bd435956caa84759e0e28"
+    },
+    {
+      "case": "8K-local",
+      "label": "overflow",
+      "chunks": 7,
+      "frames": 91605,
+      "sha256": "ca8b299d10bdc7b25f6cf8e45529fed8946ab23deab29a492450bd0fa0a4a600"
+    },
+    {
+      "case": "8K-two_level",
+      "label": "hot",
+      "chunks": 7,
+      "frames": 91605,
+      "sha256": "98129a270c95925f94ec558be468cb090cb8c0f85e0d7070d811c8dcb9e6b116"
+    },
+    {
+      "case": "8K-two_level",
+      "label": "overflow",
+      "chunks": 7,
+      "frames": 91605,
+      "sha256": "0df7b568f49c1c26a2f71307fa4256fabef6b367f8f79f9fc6ceef63de2d10ea"
+    },
+    {
+      "case": "8K-mooncake",
+      "label": "hot",
+      "chunks": 7,
+      "frames": 91605,
+      "sha256": "98129a270c95925f94ec558be468cb090cb8c0f85e0d7070d811c8dcb9e6b116"
+    },
+    {
+      "case": "8K-mooncake",
+      "label": "overflow",
+      "chunks": 7,
+      "frames": 91605,
+      "sha256": "0df7b568f49c1c26a2f71307fa4256fabef6b367f8f79f9fc6ceef63de2d10ea"
+    },
+    {
+      "case": "16K-mooncake",
+      "label": "hot",
+      "chunks": 7,
+      "frames": 91605,
+      "sha256": "c78acbdfb3fef6065335078ae957a7fa8662b251bf594a3bf7614ac10b85c661"
+    },
+    {
+      "case": "16K-mooncake",
+      "label": "overflow",
+      "chunks": 7,
+      "frames": 91605,
+      "sha256": "5ffd0b3261b65e3c9b368447a4342df5048e8856e595306a0a5f715f0e11ea29"
+    },
+    {
+      "case": "16K-two_level",
+      "label": "hot",
+      "chunks": 7,
+      "frames": 91605,
+      "sha256": "c78acbdfb3fef6065335078ae957a7fa8662b251bf594a3bf7614ac10b85c661"
+    },
+    {
+      "case": "16K-two_level",
+      "label": "overflow",
+      "chunks": 7,
+      "frames": 91605,
+      "sha256": "5ffd0b3261b65e3c9b368447a4342df5048e8856e595306a0a5f715f0e11ea29"
+    },
+    {
+      "case": "16K-local",
+      "label": "hot",
+      "chunks": 7,
+      "frames": 91605,
+      "sha256": "c78acbdfb3fef6065335078ae957a7fa8662b251bf594a3bf7614ac10b85c661"
+    },
+    {
+      "case": "16K-local",
+      "label": "overflow",
+      "chunks": 7,
+      "frames": 91605,
+      "sha256": "667a8bd78d3487614c774c4513955edd50c7e3ce6f96a623805a967eac92140e"
+    },
+    {
+      "case": "4K-two_level",
+      "label": "hot",
+      "chunks": 7,
+      "frames": 91605,
+      "sha256": "4785efb9e811189e8a941739486b5e9cc956cd1bca9ce67a090bdb7c4f793f5f"
+    },
+    {
+      "case": "4K-two_level",
+      "label": "overflow",
+      "chunks": 7,
+      "frames": 91605,
+      "sha256": "4b4683e882e716d9a689bb43f8d17ddd4ee7d9ad33da9985ad1346d781936c56"
+    },
+    {
+      "case": "4K-local",
+      "label": "hot",
+      "chunks": 7,
+      "frames": 91605,
+      "sha256": "4785efb9e811189e8a941739486b5e9cc956cd1bca9ce67a090bdb7c4f793f5f"
+    },
+    {
+      "case": "4K-local",
+      "label": "overflow",
+      "chunks": 7,
+      "frames": 91605,
+      "sha256": "4b4683e882e716d9a689bb43f8d17ddd4ee7d9ad33da9985ad1346d781936c56"
+    },
+    {
+      "case": "4K-mooncake",
+      "label": "hot",
+      "chunks": 7,
+      "frames": 91605,
+      "sha256": "4785efb9e811189e8a941739486b5e9cc956cd1bca9ce67a090bdb7c4f793f5f"
+    },
+    {
+      "case": "4K-mooncake",
+      "label": "overflow",
+      "chunks": 7,
+      "frames": 91605,
+      "sha256": "4b4683e882e716d9a689bb43f8d17ddd4ee7d9ad33da9985ad1346d781936c56"
+    }
+  ],
+  "additional_base_head_samples": [
+    {
+      "case": "base-16K-two_level",
+      "label": "hot",
+      "frames": 91605,
+      "sha256": "c78acbdfb3fef6065335078ae957a7fa8662b251bf594a3bf7614ac10b85c661"
+    },
+    {
+      "case": "base-16K-two_level",
+      "label": "overflow",
+      "frames": 91605,
+      "sha256": "ef9ceaf0a923925845fc2dc3b1abda3986efc483c0419d293369354353796bc6"
+    },
+    {
+      "case": "ab-head-16K-two_level",
+      "label": "hot",
+      "frames": 91605,
+      "sha256": "c78acbdfb3fef6065335078ae957a7fa8662b251bf594a3bf7614ac10b85c661"
+    },
+    {
+      "case": "ab-head-16K-two_level",
+      "label": "overflow",
+      "frames": 91605,
+      "sha256": "ef9ceaf0a923925845fc2dc3b1abda3986efc483c0419d293369354353796bc6"
+    }
+  ],
+  "total_samples": 22
+}

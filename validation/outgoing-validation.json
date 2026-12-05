@@ -1,0 +1,128 @@
+{
+  "outgoing_head": "ef6ecf28ee2cfd0a9c22376fc02fa1c82c2bb1d9",
+  "measured_head": "fbe864bfb1406fa2a1dfb614c981b5460f2bded9",
+  "source": "/tmp/pr10491-reviewed-20261206",
+  "cpu": {
+    "passed": 440,
+    "skipped": 3,
+    "seconds": 8.13,
+    "log": "outgoing-cpu.log",
+    "junit": "outgoing-cpu-junit.xml"
+  },
+  "pre_commit": {
+    "result": "all applicable hooks passed",
+    "comparison_base": "e037700200ae2d9e45a13b06f07bd7b0313e2440",
+    "log": "outgoing-precommit.log"
+  },
+  "runtime_equivalence": {
+    "measured_head": "fbe864bfb1406fa2a1dfb614c981b5460f2bded9",
+    "outgoing_head": "ef6ecf28ee2cfd0a9c22376fc02fa1c82c2bb1d9",
+    "compared_tracked_paths": 6413,
+    "identical_blob_paths": 6399,
+    "changed_python_files": [
+      {
+        "path": "tests/core/test_prefix_cache.py",
+        "measured_blob": "1d94c7d61c4750bc98e7bac45b9964f288056203",
+        "outgoing_blob": "490c20403f3c28606bb905f39f6ecf51cc78209e",
+        "ast_sha256": "1fc3bde27e1c456fcb93c302df005649a29e3a63513f4f6eda6b7742a1f1e49f"
+      },
+      {
+        "path": "tests/core/test_prefix_cache_mrv2.py",
+        "measured_blob": "2234527b497ac8360c1212d50a0a6a13855069b1",
+        "outgoing_blob": "3b0a22dcdeab0171dc59c8374fe532622d504115",
+        "ast_sha256": "dc4dc6d33c10dc170e3b09f21e1ce9f04d593a10da0e0b308181525df50d72b6"
+      },
+      {
+        "path": "tests/distributed/test_mooncake_connector.py",
+        "measured_blob": "8cbe5685dec226bc9ae5259a21bcbce0dbe51e0c",
+        "outgoing_blob": "6d39c5a0daef48b6eecfde4b470af9819d6e07a9",
+        "ast_sha256": "26be475a22532a33df0a6d032577249b5a14eba3516859a58f8f75de7d85f3d0"
+      },
+      {
+        "path": "tests/distributed/test_mooncake_hs_store.py",
+        "measured_blob": "0cc111fe022ff6e46cb300918123f44de47e52cb",
+        "outgoing_blob": "bb005f02e2fe781ccdcca2b63c6ffcc77172b207",
+        "ast_sha256": "39be22535df4dc5b12dfb5a0bf614606b3e4155dffb7e8da6b141b7b62d19657"
+      },
+      {
+        "path": "tests/engine/test_mooncake_turn_consistency_qwen3.py",
+        "measured_blob": "1abf524e9737f66fad696fb393f6d70af73528f9",
+        "outgoing_blob": "d574c975fc3305691fbf8f4e63c9486430bcef8d",
+        "ast_sha256": "2ed826d05247500e6ed1e6a9fbdc355f8fbc0e0d35a0cc5d21eb9296e9222f66"
+      },
+      {
+        "path": "tests/worker_v2/test_prefix_cache.py",
+        "measured_blob": "8692543ed58c020c0a82f67b2a52ab3396c1bdbe",
+        "outgoing_blob": "e07b4185f4296f172d3064199368ca6d2567df96",
+        "ast_sha256": "944582ed22a9bcdbd5be14eb94b182cf2c5aa95cb6f6921c28d28269968660b5"
+      },
+      {
+        "path": "vllm_omni/core/prefix_cache/group_view.py",
+        "measured_blob": "9527d9038c0b604f0fe9b2aa81d3bf12f33c7ffe",
+        "outgoing_blob": "5c07f0a3a381eb90bd7bf0a2467a8642f078517f",
+        "ast_sha256": "094333400ce26a9489cc4fd130ecf137a579533fea111b5acd99d60d9f083da0"
+      },
+      {
+        "path": "vllm_omni/core/prefix_cache/manager.py",
+        "measured_blob": "70068394e77aa964c87f5a75c812179b7c44386b",
+        "outgoing_blob": "5a80189a0d1e2d4e136bdd09f39b80cc794e236d",
+        "ast_sha256": "02c1441834a4b698dd816d4591cd8df6e80a8b379271eb624d2be05c743347fc"
+      },
+      {
+        "path": "vllm_omni/core/sched/omni_scheduler_mixin.py",
+        "measured_blob": "8926727d0acb52d86d5cb6604361dad84f01d985",
+        "outgoing_blob": "63c62454c0f7e9087a19b669c107a672d2fccd5d",
+        "ast_sha256": "97bba95c1dd8a70cb4be7e3351d389edf3f96ec094daeb02d8a515eca75fc77e"
+      },
+      {
+        "path": "vllm_omni/distributed/kv_transfer/mooncake/connector.py",
+        "measured_blob": "a74d6b898e290c168fc640c50cf48a5c3db3c013",
+        "outgoing_blob": "0848a1e4d96a9748de5c0f409861ebbed38e9380",
+        "ast_sha256": "21ddd839c99354276ba9ca9af7de2ad5150c742d750cc27c12b60601320191f9"
+      },
+      {
+        "path": "vllm_omni/engine/arg_utils.py",
+        "measured_blob": "edf13cb81441cb0c6d864b6c155dc5fb719ac91c",
+        "outgoing_blob": "ae6e2e930923b3733cee294a08d9c4aa87a8f196",
+        "ast_sha256": "563897002d82f3d4d32d8536833e67c01347a684fef01460c387b1dd41d1857d"
+      },
+      {
+        "path": "vllm_omni/worker/gpu_ar_worker.py",
+        "measured_blob": "0417ffa9f85a7ff14244b9c013899c2e67a01113",
+        "outgoing_blob": "d5c22b0a60986892cc8c1012a953e8f875c63c55",
+        "ast_sha256": "7e1f9a9a2e6cba736ecbd5e4fb5174fbb16fe606e9505f1fedaa1134ebb6bcba"
+      },
+      {
+        "path": "vllm_omni/worker_v2/mooncake_capture.py",
+        "measured_blob": "794297836dc5289ac1cc9048f6d83da07213887b",
+        "outgoing_blob": "2a2050be1727f09b2e500ea880119f2516792b54",
+        "ast_sha256": "9b9d651c89fe7e2bff925af8e7976b73878efa2e7ebad33b0e1b8e2485b9b6fc"
+      },
+      {
+        "path": "vllm_omni/worker_v2/prefix_cache.py",
+        "measured_blob": "d0be9ef18641e577efce9e0b274af1fc0848b42c",
+        "outgoing_blob": "153621b8f9d3914a59c65f43cb433ac80dafe9bc",
+        "ast_sha256": "e32bb8283dd12601e2b0460f636a906ce29aa061f63343255b573114f0ca663e"
+      }
+    ],
+    "all_python_asts_equal": true,
+    "all_other_tracked_files_identical": true,
+    "scope": "Entire tracked source tree, including tests/config/docs. Changed Python files compared in full with AST attributes omitted; every other file verified by Git blob identity."
+  },
+  "dco": true,
+  "dependency_environment": "Shared existing uv venv with unchanged project/dependency configuration; no sync. CPU package import explicitly verified in the independent review worktree via PYTHONPATH.",
+  "gpu": {
+    "production_timed": 324,
+    "failed": 0,
+    "strict_tests": 2,
+    "strict_audio_max_difference": 0,
+    "native_store_passed": 8,
+    "extra_exact_base_head": {
+      "passed": 72,
+      "failed": 0,
+      "gpu_ids": "4,6",
+      "scope": "One16K combined deployment per revision,3x12 serial requests; exact source revisions without hooks. Separate GPU pair from the primary configuration matrix; absolute values are not mixed."
+    },
+    "all_timed_successful": 396
+  }
+}

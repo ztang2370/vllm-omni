@@ -1,0 +1,14 @@
+{
+  "mooncake_version": "0.3.14",
+  "official_tag_commit": "e1ea5d31bb5e46ff2df9f90e7c2fbaf52fcdee8c",
+  "source_files_sha256": {
+    "mooncake-v0314-client_service.cpp": "0cf6ba4eba873e72e7c95de32dc75218e781e31250570bb0b5f38dba772c4a41",
+    "mooncake-v0314-pyclient.h": "729f38f0361b305a5f729ecf216e5c038633511dfdb083555c0ff3cf7fc993d2",
+    "mooncake-v0314-real_client.cpp": "4be37b39ea19266fa1cb8daa3b95f67829b0e8b3dab186550ff6608f764b9e0d",
+    "mooncake-v0314-real_client.h": "3e974841f1daa69bc356e4b04fd2800975ec2faa843c337b251eec6a7969352c",
+    "mooncake-v0314-store_py.cpp": "8b230e536aebee9c65d73d5c1b81ab8f187bfde8007120c38de4cc01b7968c90",
+    "mooncake-v0314-transfer_task.cpp": "9b83eafd14fa6c4c49fe70e5eb82b9e48ba7b0a49c046e7c1cfb1b8aeb8889bc",
+    "mooncake-v0314-transfer_task.h": "256397ed30b8410bf43a80e1b6dec88774c210a9f442ce1ef2b54f871b2c6f78"
+  },
+  "omni_head": "3c6b9bd6fc9c75cbea236d9f1543c2169a56dc72"
+}

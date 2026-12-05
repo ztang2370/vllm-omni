@@ -1,0 +1,9 @@
+{
+  "original": "/tmp/pr10491-overflow-opt-20261205/benchmark-before-promotion-hold.py",
+  "original_sha256": "330a96082e82e81c55a222aadcbfa71e607d0358248304ab85fecf80a421d9ad",
+  "modified_sha256": "72e883b06426390d045268e14023d8e156ea266578cf03ca77a64af39934a71c",
+  "changes": [
+    "Add P100 to saved percentile outputs; same benchmark calculation and measured population",
+    "Collect two text/audio responses after all timed rounds and probes; original request sender unchanged"
+  ]
+}

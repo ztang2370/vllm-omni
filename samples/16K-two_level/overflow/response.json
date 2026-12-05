@@ -1,0 +1,36 @@
+{
+  "success": true,
+  "error": "",
+  "generated_text": "The first entry in the document is for a catalogue identifier 834680339. It contains information about the planet Mercury, which has",
+  "output_tokens": 32,
+  "ttft": 0.4028830286115408,
+  "latency": 1.0181570407003164,
+  "audio_ttfp": 0.7477800417691469,
+  "audio_duration": 3.816875,
+  "audio_frames": 91605,
+  "audio_rtf": 0.2666034581560891,
+  "stage_metrics": {},
+  "stage_durations": null,
+  "server_ttft": null,
+  "server_queue_time": null,
+  "sample_rate": 24000,
+  "channels": 1,
+  "sample_width": 2,
+  "received_audio_chunks": 7,
+  "done": true,
+  "finish_reasons": [
+    "length"
+  ],
+  "continuity": {
+    "max_underrun_s": 0.0,
+    "underrun_event_count": 0,
+    "is_continuous": true
+  },
+  "output_sha256": "5ffd0b3261b65e3c9b368447a4342df5048e8856e595306a0a5f715f0e11ea29",
+  "scope": "Untimed recorded output; excluded from benchmark timing populations. Model generated, with the same capped output budget as the timed trace.",
+  "label": "overflow",
+  "validated_lookup_hit_tokens": {
+    "local": 0.0,
+    "external": 16400.0
+  }
+}
