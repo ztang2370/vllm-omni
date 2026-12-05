@@ -1,6 +1,14 @@
 {
   "measured_head": "fbe864bfb1406fa2a1dfb614c981b5460f2bded9",
   "files": {
+    "INDEPENDENT_REVIEW.md": {
+      "bytes": 1729,
+      "sha256": "b5ee34a44d7d9c483a21dd99a161aec6215fcc72aba63da2bd604e913fde51b1"
+    },
+    "PR_DESCRIPTION.md": {
+      "bytes": 31225,
+      "sha256": "f727accd2ad2373eb8c2ce16567db8c3cd94d6e9fd5109a25ae5dfc8a6cc7169"
+    },
     "README.md": {
       "bytes": 8076,
       "sha256": "d3431cc1d93f2761f13536e5970090aa5c876696399d8c3102fa52e78d26d92e"
@@ -2895,5 +2903,7 @@
     }
   },
   "metric_filter": "Retained cache hit totals and all Mooncake operation samples verbatim; other metrics omitted. Original unfiltered files remain in the local run directory.",
-  "portable_reproducer": "benchmark.py changes only the post-timing collector path from absolute to adjacent-file lookup; benchmark_measured.py is the exact timed harness."
+  "portable_reproducer": "benchmark.py changes only the post-timing collector path from absolute to adjacent-file lookup; benchmark_measured.py is the exact timed harness.",
+  "reviewed_pr_head": "ef6ecf28ee2cfd0a9c22376fc02fa1c82c2bb1d9",
+  "immutable_measurement_evidence": "b214629818c1e67491383c09e191d6b3c6708c35"
 }
