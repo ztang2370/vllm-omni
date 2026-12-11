@@ -1,0 +1,44 @@
+{
+  "model": "/projects/user/vllm-omni/results/mooncake_qwen_model",
+  "mode": "two_level",
+  "prefix_tokens": 8192,
+  "rounds": 3,
+  "requests_per_round": 96,
+  "concurrency": [
+    1,
+    32,
+    16
+  ],
+  "block_size": 16,
+  "output_tokens": 32,
+  "url": "http://127.0.0.1:29025",
+  "store_url": "http://127.0.0.1:28174",
+  "prompt_names": [
+    "warm_short",
+    "warm_long",
+    "H",
+    "D1",
+    "D2",
+    "D3",
+    "D4",
+    "D5",
+    "D6"
+  ],
+  "prompt_sha256": {
+    "warm_short": "b972f377e2d18b08671c52b077758c2e554c9636754ba5dad0a22e31f43a8eab",
+    "warm_long": "899fa73299302bf5141b814eecdadcbac17c5ac9c8b40b7e05bbd86a01e4959f",
+    "H": "a8398ac00bc43277e435f220b79ca719b7880d26a600b79477cedb3e24144c1a",
+    "D1": "bf1d17a289026227b6453caf3952c23bb3951b9e4219e33e7b2ae6206f533110",
+    "D2": "554bc7e8e17d6e7f9fed4136d7f4ca72f08550e221af60b7b7414237ff9e2e55",
+    "D3": "6b7cd3f6991c2d893df2edd8a7e453337816771a8342bd51f73b97ca5b01bd9d",
+    "D4": "de7fa25c2cfbd742eee992485f482108c4bde2a405b2f7269b7da107bb14831f",
+    "D5": "2b12551fa884044bd0be62bd09060e41310af2bb1388070335f75f2fbdbb1c25",
+    "D6": "e3987996b4b8f81fa0d76cd02552c307c422f14f772fe476337a958493e7e693"
+  },
+  "accuracy_concurrency": [
+    16,
+    32
+  ],
+  "accuracy_text_tokens": 24,
+  "transcribe_root": null
+}

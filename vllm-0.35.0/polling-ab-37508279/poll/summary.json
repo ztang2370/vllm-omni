@@ -1,0 +1,4329 @@
+{
+  "complete": false,
+  "timing_complete": false,
+  "source_accounting_complete": false,
+  "cells": [
+    {
+      "prefix_tokens": 4096,
+      "mode": "off",
+      "max_concurrency": 1,
+      "status": "missing",
+      "timing_complete": false,
+      "source_accounting_complete": false,
+      "planned": 36,
+      "observed": 0,
+      "successful": 0,
+      "success_rate_of_observed": null,
+      "elapsed_seconds": null,
+      "requests_per_second": null,
+      "peak_in_flight": null,
+      "mean_in_flight": null,
+      "latencies": {
+        "ttft_ms": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        },
+        "e2e_ms": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        },
+        "audio_ttfp_ms": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        }
+      },
+      "by_document_class": {
+        "H": {
+          "observed": 0,
+          "successful": 0,
+          "ttft_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "e2e_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "audio_ttfp_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          }
+        },
+        "D1\u2013D6": {
+          "observed": 0,
+          "successful": 0,
+          "ttft_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "e2e_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "audio_ttfp_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          }
+        }
+      },
+      "source_valid_rounds": [],
+      "source_tokens_for_valid_rounds": null,
+      "stage0_native_restore_operations": {},
+      "stage0_preemptions": null,
+      "errors": {},
+      "rounds": [],
+      "issues": [
+        "round 1: found 0 files (expected one)",
+        "round 2: found 0 files (expected one)",
+        "round 3: found 0 files (expected one)"
+      ]
+    },
+    {
+      "prefix_tokens": 4096,
+      "mode": "off",
+      "max_concurrency": 16,
+      "status": "missing",
+      "timing_complete": false,
+      "source_accounting_complete": false,
+      "planned": 288,
+      "observed": 0,
+      "successful": 0,
+      "success_rate_of_observed": null,
+      "elapsed_seconds": null,
+      "requests_per_second": null,
+      "peak_in_flight": null,
+      "mean_in_flight": null,
+      "latencies": {
+        "ttft_ms": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        },
+        "e2e_ms": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        },
+        "audio_ttfp_ms": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        }
+      },
+      "by_document_class": {
+        "H": {
+          "observed": 0,
+          "successful": 0,
+          "ttft_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "e2e_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "audio_ttfp_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          }
+        },
+        "D1\u2013D6": {
+          "observed": 0,
+          "successful": 0,
+          "ttft_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "e2e_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "audio_ttfp_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          }
+        }
+      },
+      "source_valid_rounds": [],
+      "source_tokens_for_valid_rounds": null,
+      "stage0_native_restore_operations": {},
+      "stage0_preemptions": null,
+      "errors": {},
+      "rounds": [],
+      "issues": [
+        "round 1: found 0 files (expected one)",
+        "round 2: found 0 files (expected one)",
+        "round 3: found 0 files (expected one)"
+      ]
+    },
+    {
+      "prefix_tokens": 4096,
+      "mode": "off",
+      "max_concurrency": 32,
+      "status": "missing",
+      "timing_complete": false,
+      "source_accounting_complete": false,
+      "planned": 288,
+      "observed": 0,
+      "successful": 0,
+      "success_rate_of_observed": null,
+      "elapsed_seconds": null,
+      "requests_per_second": null,
+      "peak_in_flight": null,
+      "mean_in_flight": null,
+      "latencies": {
+        "ttft_ms": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        },
+        "e2e_ms": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        },
+        "audio_ttfp_ms": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        }
+      },
+      "by_document_class": {
+        "H": {
+          "observed": 0,
+          "successful": 0,
+          "ttft_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "e2e_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "audio_ttfp_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          }
+        },
+        "D1\u2013D6": {
+          "observed": 0,
+          "successful": 0,
+          "ttft_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "e2e_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "audio_ttfp_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          }
+        }
+      },
+      "source_valid_rounds": [],
+      "source_tokens_for_valid_rounds": null,
+      "stage0_native_restore_operations": {},
+      "stage0_preemptions": null,
+      "errors": {},
+      "rounds": [],
+      "issues": [
+        "round 1: found 0 files (expected one)",
+        "round 2: found 0 files (expected one)",
+        "round 3: found 0 files (expected one)"
+      ]
+    },
+    {
+      "prefix_tokens": 4096,
+      "mode": "local",
+      "max_concurrency": 1,
+      "status": "missing",
+      "timing_complete": false,
+      "source_accounting_complete": false,
+      "planned": 36,
+      "observed": 0,
+      "successful": 0,
+      "success_rate_of_observed": null,
+      "elapsed_seconds": null,
+      "requests_per_second": null,
+      "peak_in_flight": null,
+      "mean_in_flight": null,
+      "latencies": {
+        "ttft_ms": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        },
+        "e2e_ms": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        },
+        "audio_ttfp_ms": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        }
+      },
+      "by_document_class": {
+        "H": {
+          "observed": 0,
+          "successful": 0,
+          "ttft_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "e2e_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "audio_ttfp_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          }
+        },
+        "D1\u2013D6": {
+          "observed": 0,
+          "successful": 0,
+          "ttft_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "e2e_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "audio_ttfp_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          }
+        }
+      },
+      "source_valid_rounds": [],
+      "source_tokens_for_valid_rounds": null,
+      "stage0_native_restore_operations": {},
+      "stage0_preemptions": null,
+      "errors": {},
+      "rounds": [],
+      "issues": [
+        "round 1: found 0 files (expected one)",
+        "round 2: found 0 files (expected one)",
+        "round 3: found 0 files (expected one)"
+      ]
+    },
+    {
+      "prefix_tokens": 4096,
+      "mode": "local",
+      "max_concurrency": 16,
+      "status": "missing",
+      "timing_complete": false,
+      "source_accounting_complete": false,
+      "planned": 288,
+      "observed": 0,
+      "successful": 0,
+      "success_rate_of_observed": null,
+      "elapsed_seconds": null,
+      "requests_per_second": null,
+      "peak_in_flight": null,
+      "mean_in_flight": null,
+      "latencies": {
+        "ttft_ms": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        },
+        "e2e_ms": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        },
+        "audio_ttfp_ms": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        }
+      },
+      "by_document_class": {
+        "H": {
+          "observed": 0,
+          "successful": 0,
+          "ttft_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "e2e_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "audio_ttfp_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          }
+        },
+        "D1\u2013D6": {
+          "observed": 0,
+          "successful": 0,
+          "ttft_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "e2e_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "audio_ttfp_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          }
+        }
+      },
+      "source_valid_rounds": [],
+      "source_tokens_for_valid_rounds": null,
+      "stage0_native_restore_operations": {},
+      "stage0_preemptions": null,
+      "errors": {},
+      "rounds": [],
+      "issues": [
+        "round 1: found 0 files (expected one)",
+        "round 2: found 0 files (expected one)",
+        "round 3: found 0 files (expected one)"
+      ]
+    },
+    {
+      "prefix_tokens": 4096,
+      "mode": "local",
+      "max_concurrency": 32,
+      "status": "missing",
+      "timing_complete": false,
+      "source_accounting_complete": false,
+      "planned": 288,
+      "observed": 0,
+      "successful": 0,
+      "success_rate_of_observed": null,
+      "elapsed_seconds": null,
+      "requests_per_second": null,
+      "peak_in_flight": null,
+      "mean_in_flight": null,
+      "latencies": {
+        "ttft_ms": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        },
+        "e2e_ms": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        },
+        "audio_ttfp_ms": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        }
+      },
+      "by_document_class": {
+        "H": {
+          "observed": 0,
+          "successful": 0,
+          "ttft_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "e2e_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "audio_ttfp_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          }
+        },
+        "D1\u2013D6": {
+          "observed": 0,
+          "successful": 0,
+          "ttft_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "e2e_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "audio_ttfp_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          }
+        }
+      },
+      "source_valid_rounds": [],
+      "source_tokens_for_valid_rounds": null,
+      "stage0_native_restore_operations": {},
+      "stage0_preemptions": null,
+      "errors": {},
+      "rounds": [],
+      "issues": [
+        "round 1: found 0 files (expected one)",
+        "round 2: found 0 files (expected one)",
+        "round 3: found 0 files (expected one)"
+      ]
+    },
+    {
+      "prefix_tokens": 4096,
+      "mode": "mooncake",
+      "max_concurrency": 1,
+      "status": "missing",
+      "timing_complete": false,
+      "source_accounting_complete": false,
+      "planned": 36,
+      "observed": 0,
+      "successful": 0,
+      "success_rate_of_observed": null,
+      "elapsed_seconds": null,
+      "requests_per_second": null,
+      "peak_in_flight": null,
+      "mean_in_flight": null,
+      "latencies": {
+        "ttft_ms": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        },
+        "e2e_ms": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        },
+        "audio_ttfp_ms": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        }
+      },
+      "by_document_class": {
+        "H": {
+          "observed": 0,
+          "successful": 0,
+          "ttft_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "e2e_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "audio_ttfp_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          }
+        },
+        "D1\u2013D6": {
+          "observed": 0,
+          "successful": 0,
+          "ttft_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "e2e_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "audio_ttfp_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          }
+        }
+      },
+      "source_valid_rounds": [],
+      "source_tokens_for_valid_rounds": null,
+      "stage0_native_restore_operations": {},
+      "stage0_preemptions": null,
+      "errors": {},
+      "rounds": [],
+      "issues": [
+        "round 1: found 0 files (expected one)",
+        "round 2: found 0 files (expected one)",
+        "round 3: found 0 files (expected one)"
+      ]
+    },
+    {
+      "prefix_tokens": 4096,
+      "mode": "mooncake",
+      "max_concurrency": 16,
+      "status": "missing",
+      "timing_complete": false,
+      "source_accounting_complete": false,
+      "planned": 288,
+      "observed": 0,
+      "successful": 0,
+      "success_rate_of_observed": null,
+      "elapsed_seconds": null,
+      "requests_per_second": null,
+      "peak_in_flight": null,
+      "mean_in_flight": null,
+      "latencies": {
+        "ttft_ms": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        },
+        "e2e_ms": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        },
+        "audio_ttfp_ms": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        }
+      },
+      "by_document_class": {
+        "H": {
+          "observed": 0,
+          "successful": 0,
+          "ttft_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "e2e_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "audio_ttfp_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          }
+        },
+        "D1\u2013D6": {
+          "observed": 0,
+          "successful": 0,
+          "ttft_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "e2e_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "audio_ttfp_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          }
+        }
+      },
+      "source_valid_rounds": [],
+      "source_tokens_for_valid_rounds": null,
+      "stage0_native_restore_operations": {},
+      "stage0_preemptions": null,
+      "errors": {},
+      "rounds": [],
+      "issues": [
+        "round 1: found 0 files (expected one)",
+        "round 2: found 0 files (expected one)",
+        "round 3: found 0 files (expected one)"
+      ]
+    },
+    {
+      "prefix_tokens": 4096,
+      "mode": "mooncake",
+      "max_concurrency": 32,
+      "status": "missing",
+      "timing_complete": false,
+      "source_accounting_complete": false,
+      "planned": 288,
+      "observed": 0,
+      "successful": 0,
+      "success_rate_of_observed": null,
+      "elapsed_seconds": null,
+      "requests_per_second": null,
+      "peak_in_flight": null,
+      "mean_in_flight": null,
+      "latencies": {
+        "ttft_ms": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        },
+        "e2e_ms": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        },
+        "audio_ttfp_ms": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        }
+      },
+      "by_document_class": {
+        "H": {
+          "observed": 0,
+          "successful": 0,
+          "ttft_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "e2e_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "audio_ttfp_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          }
+        },
+        "D1\u2013D6": {
+          "observed": 0,
+          "successful": 0,
+          "ttft_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "e2e_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "audio_ttfp_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          }
+        }
+      },
+      "source_valid_rounds": [],
+      "source_tokens_for_valid_rounds": null,
+      "stage0_native_restore_operations": {},
+      "stage0_preemptions": null,
+      "errors": {},
+      "rounds": [],
+      "issues": [
+        "round 1: found 0 files (expected one)",
+        "round 2: found 0 files (expected one)",
+        "round 3: found 0 files (expected one)"
+      ]
+    },
+    {
+      "prefix_tokens": 4096,
+      "mode": "two_level",
+      "max_concurrency": 1,
+      "status": "ok",
+      "timing_complete": true,
+      "source_accounting_complete": true,
+      "planned": 36,
+      "observed": 36,
+      "successful": 36,
+      "success_rate_of_observed": 1.0,
+      "elapsed_seconds": 12.340911378036253,
+      "requests_per_second": 2.9171265311953403,
+      "peak_in_flight": 1,
+      "mean_in_flight": 0.9999827633336792,
+      "latencies": {
+        "ttft_ms": {
+          "n": 36,
+          "mean": 38.651115888367514,
+          "p50": 37.41143993102014,
+          "p95": 64.57459350349382,
+          "p99": 64.72153232316487,
+          "max": 64.76698291953653
+        },
+        "e2e_ms": {
+          "n": 36,
+          "mean": 342.7218235285384,
+          "p50": 339.3835959723219,
+          "p95": 371.0492792597506,
+          "p99": 371.4213981817011,
+          "max": 371.525133959949
+        },
+        "audio_ttfp_ms": {
+          "n": 36,
+          "mean": 107.45685494556609,
+          "p50": 104.67007401166484,
+          "p95": 135.76188730075955,
+          "p99": 135.98925265250728,
+          "max": 136.02309208363295
+        }
+      },
+      "by_document_class": {
+        "H": {
+          "observed": 18,
+          "successful": 18,
+          "ttft_ms": {
+            "n": 18,
+            "mean": 17.829059273935854,
+            "p50": 17.90904550580308,
+            "p95": 18.19633855484426,
+            "p99": 18.2115092407912,
+            "max": 18.215301912277937
+          },
+          "e2e_ms": {
+            "n": 18,
+            "mean": 321.886765169135,
+            "p50": 322.6934435660951,
+            "p95": 324.238874448929,
+            "p99": 324.58421242656186,
+            "max": 324.6705469209701
+          },
+          "audio_ttfp_ms": {
+            "n": 18,
+            "mean": 86.49996349251725,
+            "p50": 87.0361925335601,
+            "p95": 88.72842530836351,
+            "p99": 89.00805222452618,
+            "max": 89.07795895356685
+          }
+        },
+        "D1\u2013D6": {
+          "observed": 18,
+          "successful": 18,
+          "ttft_ms": {
+            "n": 18,
+            "mean": 59.473172502799166,
+            "p50": 57.6268809963949,
+            "p95": 64.65660289977677,
+            "p99": 64.74490691558458,
+            "max": 64.76698291953653
+          },
+          "e2e_ms": {
+            "n": 18,
+            "mean": 363.5568818879417,
+            "p50": 363.2287049549632,
+            "p95": 371.27320421277545,
+            "p99": 371.4747480105143,
+            "max": 371.525133959949
+          },
+          "audio_ttfp_ms": {
+            "n": 18,
+            "mean": 128.41374639861493,
+            "p50": 127.8909845277667,
+            "p95": 135.94091060804203,
+            "p99": 136.00665578851476,
+            "max": 136.02309208363295
+          }
+        }
+      },
+      "source_valid_rounds": [
+        1,
+        2,
+        3
+      ],
+      "source_tokens_for_valid_rounds": {
+        "local_cache_hit": 74016.0,
+        "external_kv_transfer": 74016.0,
+        "local_compute": 207.0
+      },
+      "stage0_native_restore_operations": {
+        "load_get": {
+          "calls": 18.0,
+          "mean_ms": 20.08638972054339
+        },
+        "hs_get": {
+          "calls": 18.0,
+          "mean_ms": 28.978278239568073
+        },
+        "joint_load": {
+          "calls": 18.0,
+          "mean_ms": 35.58612083886854
+        }
+      },
+      "stage0_preemptions": 0.0,
+      "errors": {},
+      "rounds": [
+        {
+          "round": 1,
+          "file": "4K-two_level/c1/round-1.json",
+          "requested": 12,
+          "observed": 12,
+          "successful": 12,
+          "elapsed_seconds": 4.099242761963978,
+          "peak_in_flight": 1,
+          "mean_in_flight": 0.9999823425824095,
+          "requests_per_second": 2.9273699306968366,
+          "source_tokens_valid": true
+        },
+        {
+          "round": 2,
+          "file": "4K-two_level/c1/round-2.json",
+          "requested": 12,
+          "observed": 12,
+          "successful": 12,
+          "elapsed_seconds": 4.124723558081314,
+          "peak_in_flight": 1,
+          "mean_in_flight": 0.9999832921668571,
+          "requests_per_second": 2.909285878441271,
+          "source_tokens_valid": true
+        },
+        {
+          "round": 3,
+          "file": "4K-two_level/c1/round-3.json",
+          "requested": 12,
+          "observed": 12,
+          "successful": 12,
+          "elapsed_seconds": 4.116945057990961,
+          "peak_in_flight": 1,
+          "mean_in_flight": 0.9999826524434284,
+          "requests_per_second": 2.914782643676064,
+          "source_tokens_valid": true
+        }
+      ],
+      "issues": []
+    },
+    {
+      "prefix_tokens": 4096,
+      "mode": "two_level",
+      "max_concurrency": 16,
+      "status": "ok",
+      "timing_complete": true,
+      "source_accounting_complete": true,
+      "planned": 288,
+      "observed": 288,
+      "successful": 288,
+      "success_rate_of_observed": 1.0,
+      "elapsed_seconds": 26.444535061134957,
+      "requests_per_second": 10.89071898349494,
+      "peak_in_flight": 16,
+      "mean_in_flight": 14.806946438438919,
+      "latencies": {
+        "ttft_ms": {
+          "n": 288,
+          "mean": 906.2864645865274,
+          "p50": 994.055338553153,
+          "p95": 1541.2325528857764,
+          "p99": 1684.3439647566993,
+          "max": 1757.5162620050833
+        },
+        "e2e_ms": {
+          "n": 288,
+          "mean": 1359.5117910865358,
+          "p50": 1424.0156664745882,
+          "p95": 1983.8889000355264,
+          "p99": 2111.828741133213,
+          "max": 2234.31090102531
+        },
+        "audio_ttfp_ms": {
+          "n": 288,
+          "mean": 1038.2098487587225,
+          "p50": 1090.847599960398,
+          "p95": 1678.495663049398,
+          "p99": 1792.3999200970864,
+          "max": 1894.1273930249736
+        }
+      },
+      "by_document_class": {
+        "H": {
+          "observed": 144,
+          "successful": 144,
+          "ttft_ms": {
+            "n": 144,
+            "mean": 791.0231059900575,
+            "p50": 802.938693552278,
+            "p95": 1539.2178225156385,
+            "p99": 1692.3363676073493,
+            "max": 1757.5162620050833
+          },
+          "e2e_ms": {
+            "n": 144,
+            "mean": 1289.7058412911267,
+            "p50": 1266.1069390014745,
+            "p95": 1994.0203503821974,
+            "p99": 2162.303428285522,
+            "max": 2234.31090102531
+          },
+          "audio_ttfp_ms": {
+            "n": 144,
+            "mean": 960.4136649391471,
+            "p50": 960.7921250280924,
+            "p95": 1680.9300363820512,
+            "p99": 1842.3049538349726,
+            "max": 1894.1273930249736
+          }
+        },
+        "D1\u2013D6": {
+          "observed": 144,
+          "successful": 144,
+          "ttft_ms": {
+            "n": 144,
+            "mean": 1021.5498231829972,
+            "p50": 1138.0125299911015,
+            "p95": 1558.6682460154404,
+            "p99": 1622.8615664609242,
+            "max": 1742.7403449546546
+          },
+          "e2e_ms": {
+            "n": 144,
+            "mean": 1429.317740881945,
+            "p50": 1534.8963279975578,
+            "p95": 1976.5904915635474,
+            "p99": 2025.1634274632668,
+            "max": 2136.485546012409
+          },
+          "audio_ttfp_ms": {
+            "n": 144,
+            "mean": 1116.006032578298,
+            "p50": 1224.006102012936,
+            "p95": 1635.8184719050769,
+            "p99": 1719.62447797996,
+            "max": 1817.890245001763
+          }
+        }
+      },
+      "source_valid_rounds": [
+        1,
+        2,
+        3
+      ],
+      "source_tokens_for_valid_rounds": {
+        "local_cache_hit": 579104.0,
+        "external_kv_transfer": 605152.0,
+        "local_compute": 1656.0
+      },
+      "stage0_native_restore_operations": {
+        "load_get": {
+          "calls": 166.0,
+          "mean_ms": 22.137118396854184
+        },
+        "hs_get": {
+          "calls": 166.0,
+          "mean_ms": 46.470158801453344
+        },
+        "joint_load": {
+          "calls": 166.0,
+          "mean_ms": 62.319193056403066
+        }
+      },
+      "stage0_preemptions": 2.0,
+      "errors": {},
+      "rounds": [
+        {
+          "round": 1,
+          "file": "4K-two_level/c16/round-1.json",
+          "requested": 96,
+          "observed": 96,
+          "successful": 96,
+          "elapsed_seconds": 9.131748992018402,
+          "peak_in_flight": 16,
+          "mean_in_flight": 14.664494265000723,
+          "requests_per_second": 10.512772535021355,
+          "source_tokens_valid": true
+        },
+        {
+          "round": 2,
+          "file": "4K-two_level/c16/round-2.json",
+          "requested": 96,
+          "observed": 96,
+          "successful": 96,
+          "elapsed_seconds": 8.759269413072616,
+          "peak_in_flight": 16,
+          "mean_in_flight": 14.910525853496898,
+          "requests_per_second": 10.95981816208627,
+          "source_tokens_valid": true
+        },
+        {
+          "round": 3,
+          "file": "4K-two_level/c16/round-3.json",
+          "requested": 96,
+          "observed": 96,
+          "successful": 96,
+          "elapsed_seconds": 8.55351665604394,
+          "peak_in_flight": 16,
+          "mean_in_flight": 14.852957629495135,
+          "requests_per_second": 11.22345391496562,
+          "source_tokens_valid": true
+        }
+      ],
+      "issues": []
+    },
+    {
+      "prefix_tokens": 4096,
+      "mode": "two_level",
+      "max_concurrency": 32,
+      "status": "ok",
+      "timing_complete": true,
+      "source_accounting_complete": true,
+      "planned": 288,
+      "observed": 288,
+      "successful": 288,
+      "success_rate_of_observed": 1.0,
+      "elapsed_seconds": 25.262889384059235,
+      "requests_per_second": 11.400121166731097,
+      "peak_in_flight": 32,
+      "mean_in_flight": 26.92138055069803,
+      "latencies": {
+        "ttft_ms": {
+          "n": 288,
+          "mean": 1862.7392072384182,
+          "p50": 2084.5338590443134,
+          "p95": 3047.855635633459,
+          "p99": 3271.142060280544,
+          "max": 3425.2072860253975
+        },
+        "e2e_ms": {
+          "n": 288,
+          "mean": 2361.4218943993264,
+          "p50": 2564.457977481652,
+          "p95": 3480.7278458785727,
+          "p99": 3838.4837154555134,
+          "max": 3879.4611550401896
+        },
+        "audio_ttfp_ms": {
+          "n": 288,
+          "mean": 2025.28289163739,
+          "p50": 2220.672820985783,
+          "p95": 3118.8052094425075,
+          "p99": 3461.8881317286287,
+          "max": 3541.210239054635
+        }
+      },
+      "by_document_class": {
+        "H": {
+          "observed": 144,
+          "successful": 144,
+          "ttft_ms": {
+            "n": 144,
+            "mean": 1724.4109931351786,
+            "p50": 1911.364012514241,
+            "p95": 2825.9050781314727,
+            "p99": 3076.9514242536384,
+            "max": 3411.53038199991
+          },
+          "e2e_ms": {
+            "n": 144,
+            "mean": 2285.490397804501,
+            "p50": 2383.8322435040027,
+            "p95": 3428.074901975924,
+            "p99": 3810.0831284350716,
+            "max": 3861.1899559618905
+          },
+          "audio_ttfp_ms": {
+            "n": 144,
+            "mean": 1931.7236247904173,
+            "p50": 2046.1313999840058,
+            "p95": 3039.1781495825853,
+            "p99": 3437.358503668802,
+            "max": 3541.210239054635
+          }
+        },
+        "D1\u2013D6": {
+          "observed": 144,
+          "successful": 144,
+          "ttft_ms": {
+            "n": 144,
+            "mean": 2001.0674213416578,
+            "p50": 2226.7168129910715,
+            "p95": 3083.3228151197545,
+            "p99": 3348.6549648956848,
+            "max": 3425.2072860253975
+          },
+          "e2e_ms": {
+            "n": 144,
+            "mean": 2437.353390994152,
+            "p50": 2637.126615969464,
+            "p95": 3568.7633962603286,
+            "p99": 3850.097973087104,
+            "max": 3879.4611550401896
+          },
+          "audio_ttfp_ms": {
+            "n": 144,
+            "mean": 2118.842158484363,
+            "p50": 2332.5097784399986,
+            "p95": 3234.956857282668,
+            "p99": 3482.853643355192,
+            "max": 3537.258318043314
+          }
+        }
+      },
+      "source_valid_rounds": [
+        1,
+        2,
+        3
+      ],
+      "source_tokens_for_valid_rounds": {
+        "local_cache_hit": 621232.0,
+        "external_kv_transfer": 563024.0,
+        "local_compute": 1656.0
+      },
+      "stage0_native_restore_operations": {
+        "load_get": {
+          "calls": 150.0,
+          "mean_ms": 22.371583364438266
+        },
+        "hs_get": {
+          "calls": 150.0,
+          "mean_ms": 46.92937730656316
+        },
+        "joint_load": {
+          "calls": 150.0,
+          "mean_ms": 62.067424055033676
+        }
+      },
+      "stage0_preemptions": 0.0,
+      "errors": {},
+      "rounds": [
+        {
+          "round": 1,
+          "file": "4K-two_level/c32/round-1.json",
+          "requested": 96,
+          "observed": 96,
+          "successful": 96,
+          "elapsed_seconds": 8.371982646058314,
+          "peak_in_flight": 32,
+          "mean_in_flight": 26.89362188905773,
+          "requests_per_second": 11.46681784453992,
+          "source_tokens_valid": true
+        },
+        {
+          "round": 2,
+          "file": "4K-two_level/c32/round-2.json",
+          "requested": 96,
+          "observed": 96,
+          "successful": 96,
+          "elapsed_seconds": 8.607226083055139,
+          "peak_in_flight": 32,
+          "mean_in_flight": 26.147644520312554,
+          "requests_per_second": 11.15341912407682,
+          "source_tokens_valid": true
+        },
+        {
+          "round": 3,
+          "file": "4K-two_level/c32/round-3.json",
+          "requested": 96,
+          "observed": 96,
+          "successful": 96,
+          "elapsed_seconds": 8.283680654945783,
+          "peak_in_flight": 32,
+          "mean_in_flight": 27.75339185856379,
+          "requests_per_second": 11.589051292396583,
+          "source_tokens_valid": true
+        }
+      ],
+      "issues": []
+    },
+    {
+      "prefix_tokens": 8192,
+      "mode": "off",
+      "max_concurrency": 1,
+      "status": "missing",
+      "timing_complete": false,
+      "source_accounting_complete": false,
+      "planned": 36,
+      "observed": 0,
+      "successful": 0,
+      "success_rate_of_observed": null,
+      "elapsed_seconds": null,
+      "requests_per_second": null,
+      "peak_in_flight": null,
+      "mean_in_flight": null,
+      "latencies": {
+        "ttft_ms": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        },
+        "e2e_ms": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        },
+        "audio_ttfp_ms": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        }
+      },
+      "by_document_class": {
+        "H": {
+          "observed": 0,
+          "successful": 0,
+          "ttft_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "e2e_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "audio_ttfp_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          }
+        },
+        "D1\u2013D6": {
+          "observed": 0,
+          "successful": 0,
+          "ttft_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "e2e_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "audio_ttfp_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          }
+        }
+      },
+      "source_valid_rounds": [],
+      "source_tokens_for_valid_rounds": null,
+      "stage0_native_restore_operations": {},
+      "stage0_preemptions": null,
+      "errors": {},
+      "rounds": [],
+      "issues": [
+        "round 1: found 0 files (expected one)",
+        "round 2: found 0 files (expected one)",
+        "round 3: found 0 files (expected one)"
+      ]
+    },
+    {
+      "prefix_tokens": 8192,
+      "mode": "off",
+      "max_concurrency": 16,
+      "status": "missing",
+      "timing_complete": false,
+      "source_accounting_complete": false,
+      "planned": 288,
+      "observed": 0,
+      "successful": 0,
+      "success_rate_of_observed": null,
+      "elapsed_seconds": null,
+      "requests_per_second": null,
+      "peak_in_flight": null,
+      "mean_in_flight": null,
+      "latencies": {
+        "ttft_ms": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        },
+        "e2e_ms": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        },
+        "audio_ttfp_ms": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        }
+      },
+      "by_document_class": {
+        "H": {
+          "observed": 0,
+          "successful": 0,
+          "ttft_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "e2e_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "audio_ttfp_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          }
+        },
+        "D1\u2013D6": {
+          "observed": 0,
+          "successful": 0,
+          "ttft_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "e2e_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "audio_ttfp_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          }
+        }
+      },
+      "source_valid_rounds": [],
+      "source_tokens_for_valid_rounds": null,
+      "stage0_native_restore_operations": {},
+      "stage0_preemptions": null,
+      "errors": {},
+      "rounds": [],
+      "issues": [
+        "round 1: found 0 files (expected one)",
+        "round 2: found 0 files (expected one)",
+        "round 3: found 0 files (expected one)"
+      ]
+    },
+    {
+      "prefix_tokens": 8192,
+      "mode": "off",
+      "max_concurrency": 32,
+      "status": "missing",
+      "timing_complete": false,
+      "source_accounting_complete": false,
+      "planned": 288,
+      "observed": 0,
+      "successful": 0,
+      "success_rate_of_observed": null,
+      "elapsed_seconds": null,
+      "requests_per_second": null,
+      "peak_in_flight": null,
+      "mean_in_flight": null,
+      "latencies": {
+        "ttft_ms": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        },
+        "e2e_ms": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        },
+        "audio_ttfp_ms": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        }
+      },
+      "by_document_class": {
+        "H": {
+          "observed": 0,
+          "successful": 0,
+          "ttft_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "e2e_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "audio_ttfp_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          }
+        },
+        "D1\u2013D6": {
+          "observed": 0,
+          "successful": 0,
+          "ttft_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "e2e_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "audio_ttfp_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          }
+        }
+      },
+      "source_valid_rounds": [],
+      "source_tokens_for_valid_rounds": null,
+      "stage0_native_restore_operations": {},
+      "stage0_preemptions": null,
+      "errors": {},
+      "rounds": [],
+      "issues": [
+        "round 1: found 0 files (expected one)",
+        "round 2: found 0 files (expected one)",
+        "round 3: found 0 files (expected one)"
+      ]
+    },
+    {
+      "prefix_tokens": 8192,
+      "mode": "local",
+      "max_concurrency": 1,
+      "status": "missing",
+      "timing_complete": false,
+      "source_accounting_complete": false,
+      "planned": 36,
+      "observed": 0,
+      "successful": 0,
+      "success_rate_of_observed": null,
+      "elapsed_seconds": null,
+      "requests_per_second": null,
+      "peak_in_flight": null,
+      "mean_in_flight": null,
+      "latencies": {
+        "ttft_ms": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        },
+        "e2e_ms": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        },
+        "audio_ttfp_ms": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        }
+      },
+      "by_document_class": {
+        "H": {
+          "observed": 0,
+          "successful": 0,
+          "ttft_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "e2e_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "audio_ttfp_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          }
+        },
+        "D1\u2013D6": {
+          "observed": 0,
+          "successful": 0,
+          "ttft_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "e2e_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "audio_ttfp_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          }
+        }
+      },
+      "source_valid_rounds": [],
+      "source_tokens_for_valid_rounds": null,
+      "stage0_native_restore_operations": {},
+      "stage0_preemptions": null,
+      "errors": {},
+      "rounds": [],
+      "issues": [
+        "round 1: found 0 files (expected one)",
+        "round 2: found 0 files (expected one)",
+        "round 3: found 0 files (expected one)"
+      ]
+    },
+    {
+      "prefix_tokens": 8192,
+      "mode": "local",
+      "max_concurrency": 16,
+      "status": "missing",
+      "timing_complete": false,
+      "source_accounting_complete": false,
+      "planned": 288,
+      "observed": 0,
+      "successful": 0,
+      "success_rate_of_observed": null,
+      "elapsed_seconds": null,
+      "requests_per_second": null,
+      "peak_in_flight": null,
+      "mean_in_flight": null,
+      "latencies": {
+        "ttft_ms": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        },
+        "e2e_ms": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        },
+        "audio_ttfp_ms": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        }
+      },
+      "by_document_class": {
+        "H": {
+          "observed": 0,
+          "successful": 0,
+          "ttft_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "e2e_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "audio_ttfp_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          }
+        },
+        "D1\u2013D6": {
+          "observed": 0,
+          "successful": 0,
+          "ttft_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "e2e_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "audio_ttfp_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          }
+        }
+      },
+      "source_valid_rounds": [],
+      "source_tokens_for_valid_rounds": null,
+      "stage0_native_restore_operations": {},
+      "stage0_preemptions": null,
+      "errors": {},
+      "rounds": [],
+      "issues": [
+        "round 1: found 0 files (expected one)",
+        "round 2: found 0 files (expected one)",
+        "round 3: found 0 files (expected one)"
+      ]
+    },
+    {
+      "prefix_tokens": 8192,
+      "mode": "local",
+      "max_concurrency": 32,
+      "status": "missing",
+      "timing_complete": false,
+      "source_accounting_complete": false,
+      "planned": 288,
+      "observed": 0,
+      "successful": 0,
+      "success_rate_of_observed": null,
+      "elapsed_seconds": null,
+      "requests_per_second": null,
+      "peak_in_flight": null,
+      "mean_in_flight": null,
+      "latencies": {
+        "ttft_ms": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        },
+        "e2e_ms": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        },
+        "audio_ttfp_ms": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        }
+      },
+      "by_document_class": {
+        "H": {
+          "observed": 0,
+          "successful": 0,
+          "ttft_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "e2e_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "audio_ttfp_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          }
+        },
+        "D1\u2013D6": {
+          "observed": 0,
+          "successful": 0,
+          "ttft_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "e2e_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "audio_ttfp_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          }
+        }
+      },
+      "source_valid_rounds": [],
+      "source_tokens_for_valid_rounds": null,
+      "stage0_native_restore_operations": {},
+      "stage0_preemptions": null,
+      "errors": {},
+      "rounds": [],
+      "issues": [
+        "round 1: found 0 files (expected one)",
+        "round 2: found 0 files (expected one)",
+        "round 3: found 0 files (expected one)"
+      ]
+    },
+    {
+      "prefix_tokens": 8192,
+      "mode": "mooncake",
+      "max_concurrency": 1,
+      "status": "missing",
+      "timing_complete": false,
+      "source_accounting_complete": false,
+      "planned": 36,
+      "observed": 0,
+      "successful": 0,
+      "success_rate_of_observed": null,
+      "elapsed_seconds": null,
+      "requests_per_second": null,
+      "peak_in_flight": null,
+      "mean_in_flight": null,
+      "latencies": {
+        "ttft_ms": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        },
+        "e2e_ms": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        },
+        "audio_ttfp_ms": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        }
+      },
+      "by_document_class": {
+        "H": {
+          "observed": 0,
+          "successful": 0,
+          "ttft_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "e2e_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "audio_ttfp_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          }
+        },
+        "D1\u2013D6": {
+          "observed": 0,
+          "successful": 0,
+          "ttft_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "e2e_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "audio_ttfp_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          }
+        }
+      },
+      "source_valid_rounds": [],
+      "source_tokens_for_valid_rounds": null,
+      "stage0_native_restore_operations": {},
+      "stage0_preemptions": null,
+      "errors": {},
+      "rounds": [],
+      "issues": [
+        "round 1: found 0 files (expected one)",
+        "round 2: found 0 files (expected one)",
+        "round 3: found 0 files (expected one)"
+      ]
+    },
+    {
+      "prefix_tokens": 8192,
+      "mode": "mooncake",
+      "max_concurrency": 16,
+      "status": "missing",
+      "timing_complete": false,
+      "source_accounting_complete": false,
+      "planned": 288,
+      "observed": 0,
+      "successful": 0,
+      "success_rate_of_observed": null,
+      "elapsed_seconds": null,
+      "requests_per_second": null,
+      "peak_in_flight": null,
+      "mean_in_flight": null,
+      "latencies": {
+        "ttft_ms": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        },
+        "e2e_ms": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        },
+        "audio_ttfp_ms": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        }
+      },
+      "by_document_class": {
+        "H": {
+          "observed": 0,
+          "successful": 0,
+          "ttft_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "e2e_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "audio_ttfp_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          }
+        },
+        "D1\u2013D6": {
+          "observed": 0,
+          "successful": 0,
+          "ttft_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "e2e_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "audio_ttfp_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          }
+        }
+      },
+      "source_valid_rounds": [],
+      "source_tokens_for_valid_rounds": null,
+      "stage0_native_restore_operations": {},
+      "stage0_preemptions": null,
+      "errors": {},
+      "rounds": [],
+      "issues": [
+        "round 1: found 0 files (expected one)",
+        "round 2: found 0 files (expected one)",
+        "round 3: found 0 files (expected one)"
+      ]
+    },
+    {
+      "prefix_tokens": 8192,
+      "mode": "mooncake",
+      "max_concurrency": 32,
+      "status": "missing",
+      "timing_complete": false,
+      "source_accounting_complete": false,
+      "planned": 288,
+      "observed": 0,
+      "successful": 0,
+      "success_rate_of_observed": null,
+      "elapsed_seconds": null,
+      "requests_per_second": null,
+      "peak_in_flight": null,
+      "mean_in_flight": null,
+      "latencies": {
+        "ttft_ms": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        },
+        "e2e_ms": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        },
+        "audio_ttfp_ms": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        }
+      },
+      "by_document_class": {
+        "H": {
+          "observed": 0,
+          "successful": 0,
+          "ttft_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "e2e_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "audio_ttfp_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          }
+        },
+        "D1\u2013D6": {
+          "observed": 0,
+          "successful": 0,
+          "ttft_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "e2e_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "audio_ttfp_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          }
+        }
+      },
+      "source_valid_rounds": [],
+      "source_tokens_for_valid_rounds": null,
+      "stage0_native_restore_operations": {},
+      "stage0_preemptions": null,
+      "errors": {},
+      "rounds": [],
+      "issues": [
+        "round 1: found 0 files (expected one)",
+        "round 2: found 0 files (expected one)",
+        "round 3: found 0 files (expected one)"
+      ]
+    },
+    {
+      "prefix_tokens": 8192,
+      "mode": "two_level",
+      "max_concurrency": 1,
+      "status": "missing",
+      "timing_complete": false,
+      "source_accounting_complete": false,
+      "planned": 36,
+      "observed": 0,
+      "successful": 0,
+      "success_rate_of_observed": null,
+      "elapsed_seconds": null,
+      "requests_per_second": null,
+      "peak_in_flight": null,
+      "mean_in_flight": null,
+      "latencies": {
+        "ttft_ms": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        },
+        "e2e_ms": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        },
+        "audio_ttfp_ms": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        }
+      },
+      "by_document_class": {
+        "H": {
+          "observed": 0,
+          "successful": 0,
+          "ttft_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "e2e_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "audio_ttfp_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          }
+        },
+        "D1\u2013D6": {
+          "observed": 0,
+          "successful": 0,
+          "ttft_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "e2e_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "audio_ttfp_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          }
+        }
+      },
+      "source_valid_rounds": [],
+      "source_tokens_for_valid_rounds": null,
+      "stage0_native_restore_operations": {},
+      "stage0_preemptions": null,
+      "errors": {},
+      "rounds": [],
+      "issues": [
+        "round 1: found 0 files (expected one)",
+        "round 2: found 0 files (expected one)",
+        "round 3: found 0 files (expected one)"
+      ]
+    },
+    {
+      "prefix_tokens": 8192,
+      "mode": "two_level",
+      "max_concurrency": 16,
+      "status": "missing",
+      "timing_complete": false,
+      "source_accounting_complete": false,
+      "planned": 288,
+      "observed": 0,
+      "successful": 0,
+      "success_rate_of_observed": null,
+      "elapsed_seconds": null,
+      "requests_per_second": null,
+      "peak_in_flight": null,
+      "mean_in_flight": null,
+      "latencies": {
+        "ttft_ms": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        },
+        "e2e_ms": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        },
+        "audio_ttfp_ms": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        }
+      },
+      "by_document_class": {
+        "H": {
+          "observed": 0,
+          "successful": 0,
+          "ttft_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "e2e_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "audio_ttfp_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          }
+        },
+        "D1\u2013D6": {
+          "observed": 0,
+          "successful": 0,
+          "ttft_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "e2e_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "audio_ttfp_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          }
+        }
+      },
+      "source_valid_rounds": [],
+      "source_tokens_for_valid_rounds": null,
+      "stage0_native_restore_operations": {},
+      "stage0_preemptions": null,
+      "errors": {},
+      "rounds": [],
+      "issues": [
+        "round 1: found 0 files (expected one)",
+        "round 2: found 0 files (expected one)",
+        "round 3: found 0 files (expected one)"
+      ]
+    },
+    {
+      "prefix_tokens": 8192,
+      "mode": "two_level",
+      "max_concurrency": 32,
+      "status": "missing",
+      "timing_complete": false,
+      "source_accounting_complete": false,
+      "planned": 288,
+      "observed": 0,
+      "successful": 0,
+      "success_rate_of_observed": null,
+      "elapsed_seconds": null,
+      "requests_per_second": null,
+      "peak_in_flight": null,
+      "mean_in_flight": null,
+      "latencies": {
+        "ttft_ms": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        },
+        "e2e_ms": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        },
+        "audio_ttfp_ms": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        }
+      },
+      "by_document_class": {
+        "H": {
+          "observed": 0,
+          "successful": 0,
+          "ttft_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "e2e_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "audio_ttfp_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          }
+        },
+        "D1\u2013D6": {
+          "observed": 0,
+          "successful": 0,
+          "ttft_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "e2e_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "audio_ttfp_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          }
+        }
+      },
+      "source_valid_rounds": [],
+      "source_tokens_for_valid_rounds": null,
+      "stage0_native_restore_operations": {},
+      "stage0_preemptions": null,
+      "errors": {},
+      "rounds": [],
+      "issues": [
+        "round 1: found 0 files (expected one)",
+        "round 2: found 0 files (expected one)",
+        "round 3: found 0 files (expected one)"
+      ]
+    },
+    {
+      "prefix_tokens": 16384,
+      "mode": "off",
+      "max_concurrency": 1,
+      "status": "missing",
+      "timing_complete": false,
+      "source_accounting_complete": false,
+      "planned": 36,
+      "observed": 0,
+      "successful": 0,
+      "success_rate_of_observed": null,
+      "elapsed_seconds": null,
+      "requests_per_second": null,
+      "peak_in_flight": null,
+      "mean_in_flight": null,
+      "latencies": {
+        "ttft_ms": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        },
+        "e2e_ms": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        },
+        "audio_ttfp_ms": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        }
+      },
+      "by_document_class": {
+        "H": {
+          "observed": 0,
+          "successful": 0,
+          "ttft_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "e2e_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "audio_ttfp_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          }
+        },
+        "D1\u2013D6": {
+          "observed": 0,
+          "successful": 0,
+          "ttft_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "e2e_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "audio_ttfp_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          }
+        }
+      },
+      "source_valid_rounds": [],
+      "source_tokens_for_valid_rounds": null,
+      "stage0_native_restore_operations": {},
+      "stage0_preemptions": null,
+      "errors": {},
+      "rounds": [],
+      "issues": [
+        "round 1: found 0 files (expected one)",
+        "round 2: found 0 files (expected one)",
+        "round 3: found 0 files (expected one)"
+      ]
+    },
+    {
+      "prefix_tokens": 16384,
+      "mode": "off",
+      "max_concurrency": 16,
+      "status": "missing",
+      "timing_complete": false,
+      "source_accounting_complete": false,
+      "planned": 288,
+      "observed": 0,
+      "successful": 0,
+      "success_rate_of_observed": null,
+      "elapsed_seconds": null,
+      "requests_per_second": null,
+      "peak_in_flight": null,
+      "mean_in_flight": null,
+      "latencies": {
+        "ttft_ms": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        },
+        "e2e_ms": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        },
+        "audio_ttfp_ms": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        }
+      },
+      "by_document_class": {
+        "H": {
+          "observed": 0,
+          "successful": 0,
+          "ttft_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "e2e_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "audio_ttfp_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          }
+        },
+        "D1\u2013D6": {
+          "observed": 0,
+          "successful": 0,
+          "ttft_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "e2e_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "audio_ttfp_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          }
+        }
+      },
+      "source_valid_rounds": [],
+      "source_tokens_for_valid_rounds": null,
+      "stage0_native_restore_operations": {},
+      "stage0_preemptions": null,
+      "errors": {},
+      "rounds": [],
+      "issues": [
+        "round 1: found 0 files (expected one)",
+        "round 2: found 0 files (expected one)",
+        "round 3: found 0 files (expected one)"
+      ]
+    },
+    {
+      "prefix_tokens": 16384,
+      "mode": "off",
+      "max_concurrency": 32,
+      "status": "missing",
+      "timing_complete": false,
+      "source_accounting_complete": false,
+      "planned": 288,
+      "observed": 0,
+      "successful": 0,
+      "success_rate_of_observed": null,
+      "elapsed_seconds": null,
+      "requests_per_second": null,
+      "peak_in_flight": null,
+      "mean_in_flight": null,
+      "latencies": {
+        "ttft_ms": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        },
+        "e2e_ms": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        },
+        "audio_ttfp_ms": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        }
+      },
+      "by_document_class": {
+        "H": {
+          "observed": 0,
+          "successful": 0,
+          "ttft_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "e2e_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "audio_ttfp_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          }
+        },
+        "D1\u2013D6": {
+          "observed": 0,
+          "successful": 0,
+          "ttft_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "e2e_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "audio_ttfp_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          }
+        }
+      },
+      "source_valid_rounds": [],
+      "source_tokens_for_valid_rounds": null,
+      "stage0_native_restore_operations": {},
+      "stage0_preemptions": null,
+      "errors": {},
+      "rounds": [],
+      "issues": [
+        "round 1: found 0 files (expected one)",
+        "round 2: found 0 files (expected one)",
+        "round 3: found 0 files (expected one)"
+      ]
+    },
+    {
+      "prefix_tokens": 16384,
+      "mode": "local",
+      "max_concurrency": 1,
+      "status": "missing",
+      "timing_complete": false,
+      "source_accounting_complete": false,
+      "planned": 36,
+      "observed": 0,
+      "successful": 0,
+      "success_rate_of_observed": null,
+      "elapsed_seconds": null,
+      "requests_per_second": null,
+      "peak_in_flight": null,
+      "mean_in_flight": null,
+      "latencies": {
+        "ttft_ms": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        },
+        "e2e_ms": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        },
+        "audio_ttfp_ms": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        }
+      },
+      "by_document_class": {
+        "H": {
+          "observed": 0,
+          "successful": 0,
+          "ttft_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "e2e_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "audio_ttfp_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          }
+        },
+        "D1\u2013D6": {
+          "observed": 0,
+          "successful": 0,
+          "ttft_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "e2e_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "audio_ttfp_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          }
+        }
+      },
+      "source_valid_rounds": [],
+      "source_tokens_for_valid_rounds": null,
+      "stage0_native_restore_operations": {},
+      "stage0_preemptions": null,
+      "errors": {},
+      "rounds": [],
+      "issues": [
+        "round 1: found 0 files (expected one)",
+        "round 2: found 0 files (expected one)",
+        "round 3: found 0 files (expected one)"
+      ]
+    },
+    {
+      "prefix_tokens": 16384,
+      "mode": "local",
+      "max_concurrency": 16,
+      "status": "missing",
+      "timing_complete": false,
+      "source_accounting_complete": false,
+      "planned": 288,
+      "observed": 0,
+      "successful": 0,
+      "success_rate_of_observed": null,
+      "elapsed_seconds": null,
+      "requests_per_second": null,
+      "peak_in_flight": null,
+      "mean_in_flight": null,
+      "latencies": {
+        "ttft_ms": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        },
+        "e2e_ms": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        },
+        "audio_ttfp_ms": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        }
+      },
+      "by_document_class": {
+        "H": {
+          "observed": 0,
+          "successful": 0,
+          "ttft_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "e2e_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "audio_ttfp_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          }
+        },
+        "D1\u2013D6": {
+          "observed": 0,
+          "successful": 0,
+          "ttft_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "e2e_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "audio_ttfp_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          }
+        }
+      },
+      "source_valid_rounds": [],
+      "source_tokens_for_valid_rounds": null,
+      "stage0_native_restore_operations": {},
+      "stage0_preemptions": null,
+      "errors": {},
+      "rounds": [],
+      "issues": [
+        "round 1: found 0 files (expected one)",
+        "round 2: found 0 files (expected one)",
+        "round 3: found 0 files (expected one)"
+      ]
+    },
+    {
+      "prefix_tokens": 16384,
+      "mode": "local",
+      "max_concurrency": 32,
+      "status": "missing",
+      "timing_complete": false,
+      "source_accounting_complete": false,
+      "planned": 288,
+      "observed": 0,
+      "successful": 0,
+      "success_rate_of_observed": null,
+      "elapsed_seconds": null,
+      "requests_per_second": null,
+      "peak_in_flight": null,
+      "mean_in_flight": null,
+      "latencies": {
+        "ttft_ms": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        },
+        "e2e_ms": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        },
+        "audio_ttfp_ms": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        }
+      },
+      "by_document_class": {
+        "H": {
+          "observed": 0,
+          "successful": 0,
+          "ttft_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "e2e_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "audio_ttfp_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          }
+        },
+        "D1\u2013D6": {
+          "observed": 0,
+          "successful": 0,
+          "ttft_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "e2e_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "audio_ttfp_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          }
+        }
+      },
+      "source_valid_rounds": [],
+      "source_tokens_for_valid_rounds": null,
+      "stage0_native_restore_operations": {},
+      "stage0_preemptions": null,
+      "errors": {},
+      "rounds": [],
+      "issues": [
+        "round 1: found 0 files (expected one)",
+        "round 2: found 0 files (expected one)",
+        "round 3: found 0 files (expected one)"
+      ]
+    },
+    {
+      "prefix_tokens": 16384,
+      "mode": "mooncake",
+      "max_concurrency": 1,
+      "status": "ok",
+      "timing_complete": true,
+      "source_accounting_complete": true,
+      "planned": 36,
+      "observed": 36,
+      "successful": 36,
+      "success_rate_of_observed": 1.0,
+      "elapsed_seconds": 20.213819606113248,
+      "requests_per_second": 1.7809597939180457,
+      "peak_in_flight": 1,
+      "mean_in_flight": 0.9999883656320286,
+      "latencies": {
+        "ttft_ms": {
+          "n": 36,
+          "mean": 141.774661360412,
+          "p50": 138.3854150190018,
+          "p95": 166.3235494925175,
+          "p99": 166.83845234801993,
+          "max": 167.0940559124574
+        },
+        "e2e_ms": {
+          "n": 36,
+          "mean": 561.3877327187867,
+          "p50": 557.2862439439632,
+          "p95": 586.1137642641552,
+          "p99": 587.4077792104799,
+          "max": 588.0044830264524
+        },
+        "audio_ttfp_ms": {
+          "n": 36,
+          "mean": 323.15691684359786,
+          "p50": 319.5677199983038,
+          "p95": 347.36190355033614,
+          "p99": 349.2887062311638,
+          "max": 349.8312219744548
+        }
+      },
+      "by_document_class": {
+        "H": {
+          "observed": 18,
+          "successful": 18,
+          "ttft_ms": {
+            "n": 18,
+            "mean": 139.99329621825987,
+            "p50": 137.3099334887229,
+            "p95": 164.28198830690235,
+            "p99": 166.5316423913464,
+            "max": 167.0940559124574
+          },
+          "e2e_ms": {
+            "n": 18,
+            "mean": 559.5141386729665,
+            "p50": 556.675999017898,
+            "p95": 583.490560593782,
+            "p99": 585.7378041034099,
+            "max": 586.2996149808168
+          },
+          "audio_ttfp_ms": {
+            "n": 18,
+            "mean": 321.0494009545073,
+            "p50": 318.48210451425985,
+            "p95": 344.3432052619755,
+            "p99": 347.4935826472938,
+            "max": 348.2811769936234
+          }
+        },
+        "D1\u2013D6": {
+          "observed": 18,
+          "successful": 18,
+          "ttft_ms": {
+            "n": 18,
+            "mean": 143.55602650256412,
+            "p50": 138.77516146749258,
+            "p95": 166.31818808964454,
+            "p99": 166.3546456291806,
+            "max": 166.3637600140646
+          },
+          "e2e_ms": {
+            "n": 18,
+            "mean": 563.2613267646068,
+            "p50": 558.2773640053347,
+            "p95": 586.3447143754456,
+            "p99": 587.672529296251,
+            "max": 588.0044830264524
+          },
+          "audio_ttfp_ms": {
+            "n": 18,
+            "mean": 325.2644327326885,
+            "p50": 320.2981755021028,
+            "p95": 347.47184050502256,
+            "p99": 349.35934568056837,
+            "max": 349.8312219744548
+          }
+        }
+      },
+      "source_valid_rounds": [
+        1,
+        2,
+        3
+      ],
+      "source_tokens_for_valid_rounds": {
+        "local_cache_hit": 0.0,
+        "external_kv_transfer": 590400.0,
+        "local_compute": 213.0
+      },
+      "stage0_native_restore_operations": {
+        "load_get": {
+          "calls": 36.0,
+          "mean_ms": 77.95086711282946
+        },
+        "hs_get": {
+          "calls": 36.0,
+          "mean_ms": 92.72425543491005
+        },
+        "joint_load": {
+          "calls": 36.0,
+          "mean_ms": 93.79018449625518
+        }
+      },
+      "stage0_preemptions": 0.0,
+      "errors": {},
+      "rounds": [
+        {
+          "round": 1,
+          "file": "16K-mooncake/c1/round-1.json",
+          "requested": 12,
+          "observed": 12,
+          "successful": 12,
+          "elapsed_seconds": 6.749284076038748,
+          "peak_in_flight": 1,
+          "mean_in_flight": 0.9999881783138082,
+          "requests_per_second": 1.7779663538837105,
+          "source_tokens_valid": true
+        },
+        {
+          "round": 2,
+          "file": "16K-mooncake/c1/round-2.json",
+          "requested": 12,
+          "observed": 12,
+          "successful": 12,
+          "elapsed_seconds": 6.7030234260018915,
+          "peak_in_flight": 1,
+          "mean_in_flight": 0.999988350311003,
+          "requests_per_second": 1.7902369180824362,
+          "source_tokens_valid": true
+        },
+        {
+          "round": 3,
+          "file": "16K-mooncake/c1/round-3.json",
+          "requested": 12,
+          "observed": 12,
+          "successful": 12,
+          "elapsed_seconds": 6.761512104072608,
+          "peak_in_flight": 1,
+          "mean_in_flight": 0.9999885677999838,
+          "requests_per_second": 1.774750945542512,
+          "source_tokens_valid": true
+        }
+      ],
+      "issues": []
+    },
+    {
+      "prefix_tokens": 16384,
+      "mode": "mooncake",
+      "max_concurrency": 16,
+      "status": "ok",
+      "timing_complete": true,
+      "source_accounting_complete": true,
+      "planned": 288,
+      "observed": 288,
+      "successful": 288,
+      "success_rate_of_observed": 1.0,
+      "elapsed_seconds": 66.00101231900044,
+      "requests_per_second": 4.363569434481087,
+      "peak_in_flight": 16,
+      "mean_in_flight": 14.95592166510276,
+      "latencies": {
+        "ttft_ms": {
+          "n": 288,
+          "mean": 2763.1631172379357,
+          "p50": 2935.332976456266,
+          "p95": 3158.3013831463136,
+          "p99": 3737.10983789293,
+          "max": 4058.415563078597
+        },
+        "e2e_ms": {
+          "n": 288,
+          "mean": 3427.3249404027915,
+          "p50": 3604.747644509189,
+          "p95": 3831.6508925345224,
+          "p99": 4410.9265804465385,
+          "max": 4721.284492989071
+        },
+        "audio_ttfp_ms": {
+          "n": 288,
+          "mean": 3028.2659209046365,
+          "p50": 3122.687765455339,
+          "p95": 3423.0757912446247,
+          "p99": 3993.602988513884,
+          "max": 4357.077105087228
+        }
+      },
+      "by_document_class": {
+        "H": {
+          "observed": 144,
+          "successful": 144,
+          "ttft_ms": {
+            "n": 144,
+            "mean": 2746.7450431569077,
+            "p50": 2936.360416468233,
+            "p95": 3192.1944601926944,
+            "p99": 3657.5914443586953,
+            "max": 3704.989631078206
+          },
+          "e2e_ms": {
+            "n": 144,
+            "mean": 3409.215908249381,
+            "p50": 3606.0471584787592,
+            "p95": 3862.4283196171737,
+            "p99": 4326.831851664465,
+            "max": 4378.227930050343
+          },
+          "audio_ttfp_ms": {
+            "n": 144,
+            "mean": 3013.4538364970163,
+            "p50": 3125.737210502848,
+            "p95": 3450.9639408497596,
+            "p99": 3926.8581599625754,
+            "max": 3969.9719779891893
+          }
+        },
+        "D1\u2013D6": {
+          "observed": 144,
+          "successful": 144,
+          "ttft_ms": {
+            "n": 144,
+            "mean": 2779.581191318963,
+            "p50": 2933.675159467384,
+            "p95": 3042.883332778001,
+            "p99": 3961.432898964267,
+            "max": 4058.415563078597
+          },
+          "e2e_ms": {
+            "n": 144,
+            "mean": 3445.433972556202,
+            "p50": 3601.4144746004604,
+            "p95": 3720.4927170823794,
+            "p99": 4634.478350526188,
+            "max": 4721.284492989071
+          },
+          "audio_ttfp_ms": {
+            "n": 144,
+            "mean": 3043.078005312256,
+            "p50": 3120.5889059929177,
+            "p95": 3325.3834058123175,
+            "p99": 4154.386058466043,
+            "max": 4357.077105087228
+          }
+        }
+      },
+      "source_valid_rounds": [
+        1,
+        2,
+        3
+      ],
+      "source_tokens_for_valid_rounds": {
+        "local_cache_hit": 0.0,
+        "external_kv_transfer": 4674000.0,
+        "local_compute": 50904.0
+      },
+      "stage0_native_restore_operations": {
+        "load_get": {
+          "calls": 288.0,
+          "mean_ms": 130.9439236352369
+        },
+        "hs_get": {
+          "calls": 285.0,
+          "mean_ms": 209.9917080539295
+        },
+        "joint_load": {
+          "calls": 285.0,
+          "mean_ms": 224.50208793345251
+        }
+      },
+      "stage0_preemptions": 0.0,
+      "errors": {},
+      "rounds": [
+        {
+          "round": 1,
+          "file": "16K-mooncake/c16/round-1.json",
+          "requested": 96,
+          "observed": 96,
+          "successful": 96,
+          "elapsed_seconds": 21.969361659954302,
+          "peak_in_flight": 16,
+          "mean_in_flight": 14.967119652620303,
+          "requests_per_second": 4.369721864745327,
+          "source_tokens_valid": true
+        },
+        {
+          "round": 2,
+          "file": "16K-mooncake/c16/round-2.json",
+          "requested": 96,
+          "observed": 96,
+          "successful": 96,
+          "elapsed_seconds": 22.0146433620248,
+          "peak_in_flight": 16,
+          "mean_in_flight": 14.950347475415029,
+          "requests_per_second": 4.360733827085282,
+          "source_tokens_valid": true
+        },
+        {
+          "round": 3,
+          "file": "16K-mooncake/c16/round-3.json",
+          "requested": 96,
+          "observed": 96,
+          "successful": 96,
+          "elapsed_seconds": 22.017007297021337,
+          "peak_in_flight": 16,
+          "mean_in_flight": 14.950321501648867,
+          "requests_per_second": 4.3602656212494315,
+          "source_tokens_valid": true
+        }
+      ],
+      "issues": []
+    },
+    {
+      "prefix_tokens": 16384,
+      "mode": "mooncake",
+      "max_concurrency": 32,
+      "status": "ok",
+      "timing_complete": true,
+      "source_accounting_complete": true,
+      "planned": 288,
+      "observed": 288,
+      "successful": 288,
+      "success_rate_of_observed": 1.0,
+      "elapsed_seconds": 67.151676784968,
+      "requests_per_second": 4.288798341137912,
+      "peak_in_flight": 32,
+      "mean_in_flight": 27.421197126769087,
+      "latencies": {
+        "ttft_ms": {
+          "n": 288,
+          "mean": 5737.916027547423,
+          "p50": 6348.804102046415,
+          "p95": 7145.746560260886,
+          "p99": 7414.554733864497,
+          "max": 7743.943546083756
+        },
+        "e2e_ms": {
+          "n": 288,
+          "mean": 6393.555920609086,
+          "p50": 7016.755394986831,
+          "p95": 7806.551047891844,
+          "p99": 8084.3801192357205,
+          "max": 8405.130330007523
+        },
+        "audio_ttfp_ms": {
+          "n": 288,
+          "mean": 6001.222380721528,
+          "p50": 6631.498712464236,
+          "p95": 7444.402271520812,
+          "p99": 7718.415681398474,
+          "max": 8038.176230038516
+        }
+      },
+      "by_document_class": {
+        "H": {
+          "observed": 144,
+          "successful": 144,
+          "ttft_ms": {
+            "n": 144,
+            "mean": 5720.124899033787,
+            "p50": 6365.713174978737,
+            "p95": 7141.569721780252,
+            "p99": 7400.746585117886,
+            "max": 7442.871615057811
+          },
+          "e2e_ms": {
+            "n": 144,
+            "mean": 6376.87713581464,
+            "p50": 7034.986122976989,
+            "p95": 7796.193565358408,
+            "p99": 8065.853453868767,
+            "max": 8108.873679069802
+          },
+          "audio_ttfp_ms": {
+            "n": 144,
+            "mean": 5986.038842737293,
+            "p50": 6630.7877284125425,
+            "p95": 7436.774697544752,
+            "p99": 7675.110115417046,
+            "max": 7739.674067008309
+          }
+        },
+        "D1\u2013D6": {
+          "observed": 144,
+          "successful": 144,
+          "ttft_ms": {
+            "n": 144,
+            "mean": 5755.707156061059,
+            "p50": 6346.557963988744,
+            "p95": 7145.658840826945,
+            "p99": 7428.809469861444,
+            "max": 7743.943546083756
+          },
+          "e2e_ms": {
+            "n": 144,
+            "mean": 6410.234705403531,
+            "p50": 7013.831563468557,
+            "p95": 7808.280845696572,
+            "p99": 8101.378835627111,
+            "max": 8405.130330007523
+          },
+          "audio_ttfp_ms": {
+            "n": 144,
+            "mean": 6016.405918705762,
+            "p50": 6631.638575461693,
+            "p95": 7444.189547555288,
+            "p99": 7733.012822330929,
+            "max": 8038.176230038516
+          }
+        }
+      },
+      "source_valid_rounds": [
+        1,
+        2,
+        3
+      ],
+      "source_tokens_for_valid_rounds": {
+        "local_cache_hit": 0.0,
+        "external_kv_transfer": 4657600.0,
+        "local_compute": 67304.0
+      },
+      "stage0_native_restore_operations": {
+        "load_get": {
+          "calls": 288.0,
+          "mean_ms": 129.0165558570556
+        },
+        "hs_get": {
+          "calls": 284.0,
+          "mean_ms": 225.29403852220153
+        },
+        "joint_load": {
+          "calls": 284.0,
+          "mean_ms": 235.48417203013562
+        }
+      },
+      "stage0_preemptions": 0.0,
+      "errors": {},
+      "rounds": [
+        {
+          "round": 1,
+          "file": "16K-mooncake/c32/round-1.json",
+          "requested": 96,
+          "observed": 96,
+          "successful": 96,
+          "elapsed_seconds": 22.139923251001164,
+          "peak_in_flight": 32,
+          "mean_in_flight": 27.37757189786433,
+          "requests_per_second": 4.336058391514925,
+          "source_tokens_valid": true
+        },
+        {
+          "round": 2,
+          "file": "16K-mooncake/c32/round-2.json",
+          "requested": 96,
+          "observed": 96,
+          "successful": 96,
+          "elapsed_seconds": 22.677057405002415,
+          "peak_in_flight": 32,
+          "mean_in_flight": 27.48745208022412,
+          "requests_per_second": 4.233353485219957,
+          "source_tokens_valid": true
+        },
+        {
+          "round": 3,
+          "file": "16K-mooncake/c32/round-3.json",
+          "requested": 96,
+          "observed": 96,
+          "successful": 96,
+          "elapsed_seconds": 22.334696128964424,
+          "peak_in_flight": 32,
+          "mean_in_flight": 27.397171361654195,
+          "requests_per_second": 4.298245180757298,
+          "source_tokens_valid": true
+        }
+      ],
+      "issues": []
+    },
+    {
+      "prefix_tokens": 16384,
+      "mode": "two_level",
+      "max_concurrency": 1,
+      "status": "missing",
+      "timing_complete": false,
+      "source_accounting_complete": false,
+      "planned": 36,
+      "observed": 0,
+      "successful": 0,
+      "success_rate_of_observed": null,
+      "elapsed_seconds": null,
+      "requests_per_second": null,
+      "peak_in_flight": null,
+      "mean_in_flight": null,
+      "latencies": {
+        "ttft_ms": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        },
+        "e2e_ms": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        },
+        "audio_ttfp_ms": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        }
+      },
+      "by_document_class": {
+        "H": {
+          "observed": 0,
+          "successful": 0,
+          "ttft_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "e2e_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "audio_ttfp_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          }
+        },
+        "D1\u2013D6": {
+          "observed": 0,
+          "successful": 0,
+          "ttft_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "e2e_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "audio_ttfp_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          }
+        }
+      },
+      "source_valid_rounds": [],
+      "source_tokens_for_valid_rounds": null,
+      "stage0_native_restore_operations": {},
+      "stage0_preemptions": null,
+      "errors": {},
+      "rounds": [],
+      "issues": [
+        "round 1: found 0 files (expected one)",
+        "round 2: found 0 files (expected one)",
+        "round 3: found 0 files (expected one)"
+      ]
+    },
+    {
+      "prefix_tokens": 16384,
+      "mode": "two_level",
+      "max_concurrency": 16,
+      "status": "missing",
+      "timing_complete": false,
+      "source_accounting_complete": false,
+      "planned": 288,
+      "observed": 0,
+      "successful": 0,
+      "success_rate_of_observed": null,
+      "elapsed_seconds": null,
+      "requests_per_second": null,
+      "peak_in_flight": null,
+      "mean_in_flight": null,
+      "latencies": {
+        "ttft_ms": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        },
+        "e2e_ms": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        },
+        "audio_ttfp_ms": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        }
+      },
+      "by_document_class": {
+        "H": {
+          "observed": 0,
+          "successful": 0,
+          "ttft_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "e2e_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "audio_ttfp_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          }
+        },
+        "D1\u2013D6": {
+          "observed": 0,
+          "successful": 0,
+          "ttft_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "e2e_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "audio_ttfp_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          }
+        }
+      },
+      "source_valid_rounds": [],
+      "source_tokens_for_valid_rounds": null,
+      "stage0_native_restore_operations": {},
+      "stage0_preemptions": null,
+      "errors": {},
+      "rounds": [],
+      "issues": [
+        "round 1: found 0 files (expected one)",
+        "round 2: found 0 files (expected one)",
+        "round 3: found 0 files (expected one)"
+      ]
+    },
+    {
+      "prefix_tokens": 16384,
+      "mode": "two_level",
+      "max_concurrency": 32,
+      "status": "missing",
+      "timing_complete": false,
+      "source_accounting_complete": false,
+      "planned": 288,
+      "observed": 0,
+      "successful": 0,
+      "success_rate_of_observed": null,
+      "elapsed_seconds": null,
+      "requests_per_second": null,
+      "peak_in_flight": null,
+      "mean_in_flight": null,
+      "latencies": {
+        "ttft_ms": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        },
+        "e2e_ms": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        },
+        "audio_ttfp_ms": {
+          "n": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        }
+      },
+      "by_document_class": {
+        "H": {
+          "observed": 0,
+          "successful": 0,
+          "ttft_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "e2e_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "audio_ttfp_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          }
+        },
+        "D1\u2013D6": {
+          "observed": 0,
+          "successful": 0,
+          "ttft_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "e2e_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          },
+          "audio_ttfp_ms": {
+            "n": 0,
+            "mean": null,
+            "p50": null,
+            "p95": null,
+            "p99": null,
+            "max": null
+          }
+        }
+      },
+      "source_valid_rounds": [],
+      "source_tokens_for_valid_rounds": null,
+      "stage0_native_restore_operations": {},
+      "stage0_preemptions": null,
+      "errors": {},
+      "rounds": [],
+      "issues": [
+        "round 1: found 0 files (expected one)",
+        "round 2: found 0 files (expected one)",
+        "round 3: found 0 files (expected one)"
+      ]
+    }
+  ],
+  "file_issues": [],
+  "method": "Throughput uses completed successful requests divided by total timed round wall time. P50, P95 and P99 use linear interpolation over successful individual requests pooled across rounds. E2E is the full streamed text and audio response time. H and D labels identify documents; cache-source token counts are stage-wide."
+}

@@ -1,0 +1,5715 @@
+{
+  "complete": true,
+  "timing_complete": true,
+  "source_accounting_complete": true,
+  "cells": [
+    {
+      "prefix_tokens": 4096,
+      "mode": "off",
+      "max_concurrency": 1,
+      "status": "ok",
+      "timing_complete": true,
+      "source_accounting_complete": true,
+      "planned": 36,
+      "observed": 36,
+      "successful": 36,
+      "success_rate_of_observed": 1.0,
+      "elapsed_seconds": 14.948832430935,
+      "requests_per_second": 2.4082148332535906,
+      "peak_in_flight": 1,
+      "mean_in_flight": 0.9999847671814815,
+      "latencies": {
+        "ttft_ms": {
+          "n": 36,
+          "mean": 108.74180549904446,
+          "p50": 108.60009797033854,
+          "p95": 110.01117946580052,
+          "p99": 110.0720162212383,
+          "max": 110.08848896017298
+        },
+        "e2e_ms": {
+          "n": 36,
+          "mean": 415.1348979681239,
+          "p50": 413.6062779871281,
+          "p95": 421.48554025334306,
+          "p99": 421.6956900054356,
+          "max": 421.7465450055897
+        },
+        "audio_ttfp_ms": {
+          "n": 36,
+          "mean": 178.4453689469956,
+          "p50": 177.46382896439172,
+          "p95": 183.55488100496586,
+          "p99": 184.39311875845306,
+          "max": 184.4704530085437
+        }
+      },
+      "by_document_class": {
+        "H": {
+          "observed": 18,
+          "successful": 18,
+          "ttft_ms": {
+            "n": 18,
+            "mean": 108.73379006322163,
+            "p50": 108.59416949097067,
+            "p95": 109.72593988117296,
+            "p99": 109.91319759341422,
+            "max": 109.96001202147454
+          },
+          "e2e_ms": {
+            "n": 18,
+            "mean": 414.7589786152821,
+            "p50": 412.96515401336364,
+            "p95": 421.49190795316827,
+            "p99": 421.69561759510543,
+            "max": 421.7465450055897
+          },
+          "audio_ttfp_ms": {
+            "n": 18,
+            "mean": 178.18400500174096,
+            "p50": 176.72425400814973,
+            "p95": 184.28264125832357,
+            "p99": 184.43289065849967,
+            "max": 184.4704530085437
+          }
+        },
+        "D1\u2013D6": {
+          "observed": 18,
+          "successful": 18,
+          "ttft_ms": {
+            "n": 18,
+            "mean": 108.74982093486727,
+            "p50": 108.66818646900356,
+            "p95": 110.0484837370459,
+            "p99": 110.08048791554756,
+            "max": 110.08848896017298
+          },
+          "e2e_ms": {
+            "n": 18,
+            "mean": 415.51081732096566,
+            "p50": 415.00137047842145,
+            "p95": 420.83104384946637,
+            "p99": 421.4472047740128,
+            "max": 421.6012450051494
+          },
+          "audio_ttfp_ms": {
+            "n": 18,
+            "mean": 178.70673289225022,
+            "p50": 177.89989450830035,
+            "p95": 182.31466207653284,
+            "p99": 182.686414020136,
+            "max": 182.7793520060368
+          }
+        }
+      },
+      "source_valid_rounds": [
+        1,
+        2,
+        3
+      ],
+      "source_tokens_for_valid_rounds": {
+        "local_cache_hit": 0.0,
+        "external_kv_transfer": 0.0,
+        "local_compute": 148239.0
+      },
+      "stage0_native_restore_operations": {},
+      "stage0_preemptions": 0.0,
+      "errors": {},
+      "rounds": [
+        {
+          "round": 1,
+          "file": "4K-off/c1/round-1.json",
+          "requested": 12,
+          "observed": 12,
+          "successful": 12,
+          "elapsed_seconds": 4.955909629992675,
+          "peak_in_flight": 1,
+          "mean_in_flight": 0.9999860136514234,
+          "requests_per_second": 2.4213516581047374,
+          "source_tokens_valid": true
+        },
+        {
+          "round": 2,
+          "file": "4K-off/c1/round-2.json",
+          "requested": 12,
+          "observed": 12,
+          "successful": 12,
+          "elapsed_seconds": 4.999682936992031,
+          "peak_in_flight": 1,
+          "mean_in_flight": 0.9999836643927067,
+          "requests_per_second": 2.4001521998952167,
+          "source_tokens_valid": true
+        },
+        {
+          "round": 3,
+          "file": "4K-off/c1/round-3.json",
+          "requested": 12,
+          "observed": 12,
+          "successful": 12,
+          "elapsed_seconds": 4.9932398639502935,
+          "peak_in_flight": 1,
+          "mean_in_flight": 0.9999846342421105,
+          "requests_per_second": 2.403249258389614,
+          "source_tokens_valid": true
+        }
+      ],
+      "issues": []
+    },
+    {
+      "prefix_tokens": 4096,
+      "mode": "off",
+      "max_concurrency": 16,
+      "status": "ok",
+      "timing_complete": true,
+      "source_accounting_complete": true,
+      "planned": 288,
+      "observed": 288,
+      "successful": 288,
+      "success_rate_of_observed": 1.0,
+      "elapsed_seconds": 45.44091857993044,
+      "requests_per_second": 6.337900046923762,
+      "peak_in_flight": 16,
+      "mean_in_flight": 14.966408733820982,
+      "latencies": {
+        "ttft_ms": {
+          "n": 288,
+          "mean": 1878.475819614525,
+          "p50": 1954.6370724856388,
+          "p95": 2128.352919500321,
+          "p99": 2207.7679685316966,
+          "max": 2480.225930979941
+        },
+        "e2e_ms": {
+          "n": 288,
+          "mean": 2361.3156867716802,
+          "p50": 2473.334114998579,
+          "p95": 2610.365352896042,
+          "p99": 2737.187921059084,
+          "max": 2965.460611972958
+        },
+        "audio_ttfp_ms": {
+          "n": 288,
+          "mean": 1998.901215215988,
+          "p50": 2068.870410992531,
+          "p95": 2288.6060822725995,
+          "p99": 2359.4552549469504,
+          "max": 2643.524486979004
+        }
+      },
+      "by_document_class": {
+        "H": {
+          "observed": 144,
+          "successful": 144,
+          "ttft_ms": {
+            "n": 144,
+            "mean": 1864.3495767921397,
+            "p50": 1954.5805394882336,
+            "p95": 2128.354261489585,
+            "p99": 2165.29424767592,
+            "max": 2168.098898953758
+          },
+          "e2e_ms": {
+            "n": 144,
+            "mean": 2348.5056800519587,
+            "p50": 2472.1932820102666,
+            "p95": 2610.3894660947844,
+            "p99": 2697.1400029055076,
+            "max": 2706.1025080038235
+          },
+          "audio_ttfp_ms": {
+            "n": 144,
+            "mean": 1984.6664088399848,
+            "p50": 2069.5906540204305,
+            "p95": 2288.2369482627837,
+            "p99": 2298.2427019340685,
+            "max": 2313.9545469894074
+          }
+        },
+        "D1\u2013D6": {
+          "observed": 144,
+          "successful": 144,
+          "ttft_ms": {
+            "n": 144,
+            "mean": 1892.6020624369105,
+            "p50": 1954.7864984779153,
+            "p95": 2126.4794271060964,
+            "p99": 2476.2526646244805,
+            "max": 2480.225930979941
+          },
+          "e2e_ms": {
+            "n": 144,
+            "mean": 2374.1256934914013,
+            "p50": 2473.809019487817,
+            "p95": 2605.651094019413,
+            "p99": 2948.8310344610363,
+            "max": 2965.460611972958
+          },
+          "audio_ttfp_ms": {
+            "n": 144,
+            "mean": 2013.1360215919913,
+            "p50": 2066.450829996029,
+            "p95": 2288.6619072727626,
+            "p99": 2639.6385123720393,
+            "max": 2643.524486979004
+          }
+        }
+      },
+      "source_valid_rounds": [
+        1,
+        2,
+        3
+      ],
+      "source_tokens_for_valid_rounds": {
+        "local_cache_hit": 0.0,
+        "external_kv_transfer": 0.0,
+        "local_compute": 1185912.0
+      },
+      "stage0_native_restore_operations": {},
+      "stage0_preemptions": 0.0,
+      "errors": {},
+      "rounds": [
+        {
+          "round": 1,
+          "file": "4K-off/c16/round-1.json",
+          "requested": 96,
+          "observed": 96,
+          "successful": 96,
+          "elapsed_seconds": 15.125463676988147,
+          "peak_in_flight": 16,
+          "mean_in_flight": 14.971871414575032,
+          "requests_per_second": 6.346912864962562,
+          "source_tokens_valid": true
+        },
+        {
+          "round": 2,
+          "file": "4K-off/c16/round-2.json",
+          "requested": 96,
+          "observed": 96,
+          "successful": 96,
+          "elapsed_seconds": 15.169822740950622,
+          "peak_in_flight": 16,
+          "mean_in_flight": 14.957955400081579,
+          "requests_per_second": 6.32835344481976,
+          "source_tokens_valid": true
+        },
+        {
+          "round": 3,
+          "file": "4K-off/c16/round-3.json",
+          "requested": 96,
+          "observed": 96,
+          "successful": 96,
+          "elapsed_seconds": 15.14563216199167,
+          "peak_in_flight": 16,
+          "mean_in_flight": 14.969420162765294,
+          "requests_per_second": 6.338461080608726,
+          "source_tokens_valid": true
+        }
+      ],
+      "issues": []
+    },
+    {
+      "prefix_tokens": 4096,
+      "mode": "off",
+      "max_concurrency": 32,
+      "status": "ok",
+      "timing_complete": true,
+      "source_accounting_complete": true,
+      "planned": 288,
+      "observed": 288,
+      "successful": 288,
+      "success_rate_of_observed": 1.0,
+      "elapsed_seconds": 45.53318494401174,
+      "requests_per_second": 6.32505721605306,
+      "peak_in_flight": 32,
+      "mean_in_flight": 27.326692119482118,
+      "latencies": {
+        "ttft_ms": {
+          "n": 288,
+          "mean": 3836.631950151463,
+          "p50": 4370.891079975991,
+          "p95": 4623.2409667019965,
+          "p99": 4844.68003214628,
+          "max": 4926.255971018691
+        },
+        "e2e_ms": {
+          "n": 288,
+          "mean": 4320.320224623073,
+          "p50": 4903.711837017909,
+          "p95": 5107.927800458856,
+          "p99": 5324.253303371952,
+          "max": 5376.439178013243
+        },
+        "audio_ttfp_ms": {
+          "n": 288,
+          "mean": 3957.396831926316,
+          "p50": 4452.002295496641,
+          "p95": 4787.525329660275,
+          "p99": 5004.480875721783,
+          "max": 5047.877229982987
+        }
+      },
+      "by_document_class": {
+        "H": {
+          "observed": 144,
+          "successful": 144,
+          "ttft_ms": {
+            "n": 144,
+            "mean": 3810.3015721147435,
+            "p50": 4369.059090007795,
+            "p95": 4623.4165499859955,
+            "p99": 4826.886513246573,
+            "max": 4834.013516025152
+          },
+          "e2e_ms": {
+            "n": 144,
+            "mean": 4295.875174140949,
+            "p50": 4903.004246531054,
+            "p95": 5108.4136292367475,
+            "p99": 5315.440370427095,
+            "max": 5318.589666043408
+          },
+          "audio_ttfp_ms": {
+            "n": 144,
+            "mean": 3930.949519576744,
+            "p50": 4448.94985249266,
+            "p95": 4787.545749850688,
+            "p99": 4989.349314940046,
+            "max": 4999.950076977257
+          }
+        },
+        "D1\u2013D6": {
+          "observed": 144,
+          "successful": 144,
+          "ttft_ms": {
+            "n": 144,
+            "mean": 3862.9623281881827,
+            "p50": 4371.314584015636,
+            "p95": 4620.390159910312,
+            "p99": 4919.457961500739,
+            "max": 4926.255971018691
+          },
+          "e2e_ms": {
+            "n": 144,
+            "mean": 4344.765275105197,
+            "p50": 4904.5241569692735,
+            "p95": 5102.015707813553,
+            "p99": 5366.649940859643,
+            "max": 5376.439178013243
+          },
+          "audio_ttfp_ms": {
+            "n": 144,
+            "mean": 3983.844144275887,
+            "p50": 4486.634589993628,
+            "p95": 4786.1354113993,
+            "p99": 5040.4843299341155,
+            "max": 5047.877229982987
+          }
+        }
+      },
+      "source_valid_rounds": [
+        1,
+        2,
+        3
+      ],
+      "source_tokens_for_valid_rounds": {
+        "local_cache_hit": 0.0,
+        "external_kv_transfer": 0.0,
+        "local_compute": 1185912.0
+      },
+      "stage0_native_restore_operations": {},
+      "stage0_preemptions": 0.0,
+      "errors": {},
+      "rounds": [
+        {
+          "round": 1,
+          "file": "4K-off/c32/round-1.json",
+          "requested": 96,
+          "observed": 96,
+          "successful": 96,
+          "elapsed_seconds": 15.17862103501102,
+          "peak_in_flight": 32,
+          "mean_in_flight": 27.335965476705503,
+          "requests_per_second": 6.324685212086547,
+          "source_tokens_valid": true
+        },
+        {
+          "round": 2,
+          "file": "4K-off/c32/round-2.json",
+          "requested": 96,
+          "observed": 96,
+          "successful": 96,
+          "elapsed_seconds": 15.162525896972511,
+          "peak_in_flight": 32,
+          "mean_in_flight": 27.321694208272675,
+          "requests_per_second": 6.331398914159035,
+          "source_tokens_valid": true
+        },
+        {
+          "round": 3,
+          "file": "4K-off/c32/round-3.json",
+          "requested": 96,
+          "observed": 96,
+          "successful": 96,
+          "elapsed_seconds": 15.192038012028206,
+          "peak_in_flight": 32,
+          "mean_in_flight": 27.32241515434942,
+          "requests_per_second": 6.319099512783773,
+          "source_tokens_valid": true
+        }
+      ],
+      "issues": []
+    },
+    {
+      "prefix_tokens": 4096,
+      "mode": "local",
+      "max_concurrency": 1,
+      "status": "ok",
+      "timing_complete": true,
+      "source_accounting_complete": true,
+      "planned": 36,
+      "observed": 36,
+      "successful": 36,
+      "success_rate_of_observed": 1.0,
+      "elapsed_seconds": 13.218067458015867,
+      "requests_per_second": 2.7235448838754737,
+      "peak_in_flight": 1,
+      "mean_in_flight": 0.9999846730913049,
+      "latencies": {
+        "ttft_ms": {
+          "n": 36,
+          "mean": 62.95738549508516,
+          "p50": 63.20461950963363,
+          "p95": 109.37087197089568,
+          "p99": 109.53977527969982,
+          "max": 109.5807189703919
+        },
+        "e2e_ms": {
+          "n": 36,
+          "mean": 367.0945267173617,
+          "p50": 367.4682554847095,
+          "p95": 417.3316547530703,
+          "p99": 420.78952071024105,
+          "max": 422.2503489581868
+        },
+        "audio_ttfp_ms": {
+          "n": 36,
+          "mean": 130.94718936190475,
+          "p50": 131.57527599832974,
+          "p95": 180.11774649494328,
+          "p99": 183.3655257243663,
+          "max": 184.61577297421172
+        }
+      },
+      "by_document_class": {
+        "H": {
+          "observed": 18,
+          "successful": 18,
+          "ttft_ms": {
+            "n": 18,
+            "mean": 17.210347390371478,
+            "p50": 17.035249999025837,
+            "p95": 18.148026458220556,
+            "p99": 18.435192486504093,
+            "max": 18.506983993574977
+          },
+          "e2e_ms": {
+            "n": 18,
+            "mean": 321.1751576066793,
+            "p50": 321.17673198808916,
+            "p95": 324.71240571467206,
+            "p99": 324.72109474008903,
+            "max": 324.7232669964433
+          },
+          "audio_ttfp_ms": {
+            "n": 18,
+            "mean": 85.2078337177065,
+            "p50": 85.15693250228651,
+            "p95": 87.9016607766971,
+            "p99": 88.51449854206294,
+            "max": 88.6677079834044
+          }
+        },
+        "D1\u2013D6": {
+          "observed": 18,
+          "successful": 18,
+          "ttft_ms": {
+            "n": 18,
+            "mean": 108.70442359979886,
+            "p50": 108.6668039788492,
+            "p95": 109.48128429299686,
+            "p99": 109.56083203491289,
+            "max": 109.5807189703919
+          },
+          "e2e_ms": {
+            "n": 18,
+            "mean": 413.01389582804404,
+            "p50": 411.4193714922294,
+            "p95": 418.7026232131757,
+            "p99": 421.5408038091846,
+            "max": 422.2503489581868
+          },
+          "audio_ttfp_ms": {
+            "n": 18,
+            "mean": 176.686545006103,
+            "p50": 175.53653102368116,
+            "p95": 181.57945822458714,
+            "p99": 184.0085100242868,
+            "max": 184.61577297421172
+          }
+        }
+      },
+      "source_valid_rounds": [
+        1,
+        2,
+        3
+      ],
+      "source_tokens_for_valid_rounds": {
+        "local_cache_hit": 74016.0,
+        "external_kv_transfer": 0.0,
+        "local_compute": 74223.0
+      },
+      "stage0_native_restore_operations": {},
+      "stage0_preemptions": 0.0,
+      "errors": {},
+      "rounds": [
+        {
+          "round": 1,
+          "file": "4K-local/c1/round-1.json",
+          "requested": 12,
+          "observed": 12,
+          "successful": 12,
+          "elapsed_seconds": 4.398729438020382,
+          "peak_in_flight": 1,
+          "mean_in_flight": 0.9999853118839581,
+          "requests_per_second": 2.728060493168345,
+          "source_tokens_valid": true
+        },
+        {
+          "round": 2,
+          "file": "4K-local/c1/round-2.json",
+          "requested": 12,
+          "observed": 12,
+          "successful": 12,
+          "elapsed_seconds": 4.40373467898462,
+          "peak_in_flight": 1,
+          "mean_in_flight": 0.9999851441900884,
+          "requests_per_second": 2.72495980678992,
+          "source_tokens_valid": true
+        },
+        {
+          "round": 3,
+          "file": "4K-local/c1/round-3.json",
+          "requested": 12,
+          "observed": 12,
+          "successful": 12,
+          "elapsed_seconds": 4.415603341010865,
+          "peak_in_flight": 1,
+          "mean_in_flight": 0.9999835669072294,
+          "requests_per_second": 2.7176354108955896,
+          "source_tokens_valid": true
+        }
+      ],
+      "issues": []
+    },
+    {
+      "prefix_tokens": 4096,
+      "mode": "local",
+      "max_concurrency": 16,
+      "status": "ok",
+      "timing_complete": true,
+      "source_accounting_complete": true,
+      "planned": 288,
+      "observed": 288,
+      "successful": 288,
+      "success_rate_of_observed": 1.0,
+      "elapsed_seconds": 28.893745381035842,
+      "requests_per_second": 9.967555130081069,
+      "peak_in_flight": 16,
+      "mean_in_flight": 14.998912598593487,
+      "latencies": {
+        "ttft_ms": {
+          "n": 288,
+          "mean": 1027.1497978095188,
+          "p50": 1080.9771599888336,
+          "p95": 1150.6321751046926,
+          "p99": 1371.7197095492154,
+          "max": 1424.4224110152572
+        },
+        "e2e_ms": {
+          "n": 288,
+          "mean": 1504.6824955101733,
+          "p50": 1568.2825234835036,
+          "p95": 1618.6727653257549,
+          "p99": 1849.8755718144819,
+          "max": 1951.4026709948666
+        },
+        "audio_ttfp_ms": {
+          "n": 288,
+          "mean": 1147.5667798869026,
+          "p50": 1187.4638684967067,
+          "p95": 1292.006930205389,
+          "p99": 1505.8592739806045,
+          "max": 1548.2933510211296
+        }
+      },
+      "by_document_class": {
+        "H": {
+          "observed": 144,
+          "successful": 144,
+          "ttft_ms": {
+            "n": 144,
+            "mean": 1007.7234866342527,
+            "p50": 1074.9995839723852,
+            "p95": 1146.38512924721,
+            "p99": 1356.603933700826,
+            "max": 1365.5984969809651
+          },
+          "e2e_ms": {
+            "n": 144,
+            "mean": 1485.396043160209,
+            "p50": 1561.3827319757547,
+            "p95": 1607.990717201028,
+            "p99": 1784.1265820892295,
+            "max": 1841.48316597566
+          },
+          "audio_ttfp_ms": {
+            "n": 144,
+            "mean": 1127.683112350092,
+            "p50": 1175.662088993704,
+            "p95": 1286.2450718006585,
+            "p99": 1490.3950136021012,
+            "max": 1505.851130001247
+          }
+        },
+        "D1\u2013D6": {
+          "observed": 144,
+          "successful": 144,
+          "ttft_ms": {
+            "n": 144,
+            "mean": 1046.576108984785,
+            "p50": 1086.856550507946,
+            "p95": 1151.6589888487943,
+            "p99": 1416.4071124809561,
+            "max": 1424.4224110152572
+          },
+          "e2e_ms": {
+            "n": 144,
+            "mean": 1523.9689478601374,
+            "p50": 1574.575905018719,
+            "p95": 1623.1277754384791,
+            "p99": 1908.9791389193852,
+            "max": 1951.4026709948666
+          },
+          "audio_ttfp_ms": {
+            "n": 144,
+            "mean": 1167.4504474237135,
+            "p50": 1194.9264715076424,
+            "p95": 1296.3507185486378,
+            "p99": 1509.229734474211,
+            "max": 1548.2933510211296
+          }
+        }
+      },
+      "source_valid_rounds": [
+        1,
+        2,
+        3
+      ],
+      "source_tokens_for_valid_rounds": {
+        "local_cache_hit": 592128.0,
+        "external_kv_transfer": 0.0,
+        "local_compute": 593784.0
+      },
+      "stage0_native_restore_operations": {},
+      "stage0_preemptions": 0.0,
+      "errors": {},
+      "rounds": [
+        {
+          "round": 1,
+          "file": "4K-local/c16/round-1.json",
+          "requested": 96,
+          "observed": 96,
+          "successful": 96,
+          "elapsed_seconds": 9.631419482990168,
+          "peak_in_flight": 16,
+          "mean_in_flight": 14.992820626605509,
+          "requests_per_second": 9.96737813876173,
+          "source_tokens_valid": true
+        },
+        {
+          "round": 2,
+          "file": "4K-local/c16/round-2.json",
+          "requested": 96,
+          "observed": 96,
+          "successful": 96,
+          "elapsed_seconds": 9.625927712011617,
+          "peak_in_flight": 16,
+          "mean_in_flight": 14.989660226939531,
+          "requests_per_second": 9.973064713565984,
+          "source_tokens_valid": true
+        },
+        {
+          "round": 3,
+          "file": "4K-local/c16/round-3.json",
+          "requested": 96,
+          "observed": 96,
+          "successful": 96,
+          "elapsed_seconds": 9.636398186034057,
+          "peak_in_flight": 16,
+          "mean_in_flight": 15.0142437415733,
+          "requests_per_second": 9.962228432935857,
+          "source_tokens_valid": true
+        }
+      ],
+      "issues": []
+    },
+    {
+      "prefix_tokens": 4096,
+      "mode": "local",
+      "max_concurrency": 32,
+      "status": "ok",
+      "timing_complete": true,
+      "source_accounting_complete": true,
+      "planned": 288,
+      "observed": 288,
+      "successful": 288,
+      "success_rate_of_observed": 1.0,
+      "elapsed_seconds": 28.91619473998435,
+      "requests_per_second": 9.95981672518491,
+      "peak_in_flight": 32,
+      "mean_in_flight": 27.418356227449877,
+      "latencies": {
+        "ttft_ms": {
+          "n": 288,
+          "mean": 2271.211323161171,
+          "p50": 2637.9622140084393,
+          "p95": 2716.6819045087323,
+          "p99": 2946.565998898586,
+          "max": 2997.7072770125233
+        },
+        "e2e_ms": {
+          "n": 288,
+          "mean": 2752.8188474714425,
+          "p50": 3133.0334290105384,
+          "p95": 3188.818370256922,
+          "p99": 3424.0735228219996,
+          "max": 3507.7051440021023
+        },
+        "audio_ttfp_ms": {
+          "n": 288,
+          "mean": 2394.3912351725075,
+          "p50": 2747.8437125100754,
+          "p95": 2862.739016173873,
+          "p99": 3089.8243999376427,
+          "max": 3112.154564994853
+        }
+      },
+      "by_document_class": {
+        "H": {
+          "observed": 144,
+          "successful": 144,
+          "ttft_ms": {
+            "n": 144,
+            "mean": 2235.982299505445,
+            "p50": 2631.6310609981883,
+            "p95": 2712.7149006410036,
+            "p99": 2936.6227754199645,
+            "max": 2939.2683019977994
+          },
+          "e2e_ms": {
+            "n": 144,
+            "mean": 2716.3270989642315,
+            "p50": 3123.1133574910928,
+            "p95": 3175.968251383165,
+            "p99": 3372.267318139784,
+            "max": 3406.664278008975
+          },
+          "audio_ttfp_ms": {
+            "n": 144,
+            "mean": 2357.052517187387,
+            "p50": 2733.837728475919,
+            "p95": 2852.2516835306305,
+            "p99": 3077.018228973029,
+            "max": 3080.2743150270544
+          }
+        },
+        "D1\u2013D6": {
+          "observed": 144,
+          "successful": 144,
+          "ttft_ms": {
+            "n": 144,
+            "mean": 2306.4403468168975,
+            "p50": 2641.712799493689,
+            "p95": 2719.2837870767107,
+            "p99": 2995.832213559188,
+            "max": 2997.7072770125233
+          },
+          "e2e_ms": {
+            "n": 144,
+            "mean": 2789.310595978653,
+            "p50": 3143.733289471129,
+            "p95": 3190.5342153651873,
+            "p99": 3491.143785454333,
+            "max": 3507.7051440021023
+          },
+          "audio_ttfp_ms": {
+            "n": 144,
+            "mean": 2431.729953157628,
+            "p50": 2754.4739080185536,
+            "p95": 2869.192831192049,
+            "p99": 3096.68046599254,
+            "max": 3112.154564994853
+          }
+        }
+      },
+      "source_valid_rounds": [
+        1,
+        2,
+        3
+      ],
+      "source_tokens_for_valid_rounds": {
+        "local_cache_hit": 592128.0,
+        "external_kv_transfer": 0.0,
+        "local_compute": 593784.0
+      },
+      "stage0_native_restore_operations": {},
+      "stage0_preemptions": 0.0,
+      "errors": {},
+      "rounds": [
+        {
+          "round": 1,
+          "file": "4K-local/c32/round-1.json",
+          "requested": 96,
+          "observed": 96,
+          "successful": 96,
+          "elapsed_seconds": 9.624042021983769,
+          "peak_in_flight": 32,
+          "mean_in_flight": 27.433255631699744,
+          "requests_per_second": 9.975018789476552,
+          "source_tokens_valid": true
+        },
+        {
+          "round": 2,
+          "file": "4K-local/c32/round-2.json",
+          "requested": 96,
+          "observed": 96,
+          "successful": 96,
+          "elapsed_seconds": 9.64873452403117,
+          "peak_in_flight": 32,
+          "mean_in_flight": 27.40031933103922,
+          "requests_per_second": 9.949491278975714,
+          "source_tokens_valid": true
+        },
+        {
+          "round": 3,
+          "file": "4K-local/c32/round-3.json",
+          "requested": 96,
+          "observed": 96,
+          "successful": 96,
+          "elapsed_seconds": 9.64341819396941,
+          "peak_in_flight": 32,
+          "mean_in_flight": 27.421533600025064,
+          "requests_per_second": 9.954976344387344,
+          "source_tokens_valid": true
+        }
+      ],
+      "issues": []
+    },
+    {
+      "prefix_tokens": 4096,
+      "mode": "mooncake",
+      "max_concurrency": 1,
+      "status": "ok",
+      "timing_complete": true,
+      "source_accounting_complete": true,
+      "planned": 36,
+      "observed": 36,
+      "successful": 36,
+      "success_rate_of_observed": 1.0,
+      "elapsed_seconds": 12.990370635001455,
+      "requests_per_second": 2.7712835154218807,
+      "peak_in_flight": 1,
+      "mean_in_flight": 0.9999818535378724,
+      "latencies": {
+        "ttft_ms": {
+          "n": 36,
+          "mean": 58.09124216708975,
+          "p50": 59.3680355232209,
+          "p95": 61.71270526829176,
+          "p99": 63.34382726345211,
+          "max": 64.17199794668704
+        },
+        "e2e_ms": {
+          "n": 36,
+          "mean": 360.73166113864215,
+          "p50": 361.39732602168806,
+          "p95": 366.1646432155976,
+          "p99": 369.04510050662793,
+          "max": 370.41517795296386
+        },
+        "audio_ttfp_ms": {
+          "n": 36,
+          "mean": 124.43524817030669,
+          "p50": 125.49909352674149,
+          "p95": 129.11322950094473,
+          "p99": 132.32321210671216,
+          "max": 133.6061210022308
+        }
+      },
+      "by_document_class": {
+        "H": {
+          "observed": 18,
+          "successful": 18,
+          "ttft_ms": {
+            "n": 18,
+            "mean": 58.21214027431173,
+            "p50": 59.41215151688084,
+            "p95": 62.16072628740221,
+            "p99": 63.76974361483007,
+            "max": 64.17199794668704
+          },
+          "e2e_ms": {
+            "n": 18,
+            "mean": 361.2567068840791,
+            "p50": 361.0625740257092,
+            "p95": 367.0878470118623,
+            "p99": 369.74971176474355,
+            "max": 370.41517795296386
+          },
+          "audio_ttfp_ms": {
+            "n": 18,
+            "mean": 124.90394827586391,
+            "p50": 125.40768249891698,
+            "p95": 130.49048511311412,
+            "p99": 132.98299382440746,
+            "max": 133.6061210022308
+          }
+        },
+        "D1\u2013D6": {
+          "observed": 18,
+          "successful": 18,
+          "ttft_ms": {
+            "n": 18,
+            "mean": 57.970344059867784,
+            "p50": 59.356700017815456,
+            "p95": 60.28659682488069,
+            "p99": 60.305867332499474,
+            "max": 60.31068495940417
+          },
+          "e2e_ms": {
+            "n": 18,
+            "mean": 360.20661539320525,
+            "p50": 361.671964492416,
+            "p95": 365.35075622959994,
+            "p99": 365.4341024614405,
+            "max": 365.4549390194006
+          },
+          "audio_ttfp_ms": {
+            "n": 18,
+            "mean": 123.96654806474947,
+            "p50": 125.65001202165149,
+            "p95": 128.2190177385928,
+            "p99": 128.68661158310715,
+            "max": 128.80351004423574
+          }
+        }
+      },
+      "source_valid_rounds": [
+        1,
+        2,
+        3
+      ],
+      "source_tokens_for_valid_rounds": {
+        "local_cache_hit": 0.0,
+        "external_kv_transfer": 148032.0,
+        "local_compute": 207.0
+      },
+      "stage0_native_restore_operations": {
+        "load_get": {
+          "calls": 36.0,
+          "mean_ms": 20.496407910185454
+        },
+        "hs_get": {
+          "calls": 36.0,
+          "mean_ms": 32.381315055924155
+        },
+        "joint_load": {
+          "calls": 36.0,
+          "mean_ms": 33.16358991853323
+        }
+      },
+      "stage0_preemptions": 0.0,
+      "errors": {},
+      "rounds": [
+        {
+          "round": 1,
+          "file": "4K-mooncake/c1/round-1.json",
+          "requested": 12,
+          "observed": 12,
+          "successful": 12,
+          "elapsed_seconds": 4.336450900998898,
+          "peak_in_flight": 1,
+          "mean_in_flight": 0.9999807621133392,
+          "requests_per_second": 2.767239909769487,
+          "source_tokens_valid": true
+        },
+        {
+          "round": 2,
+          "file": "4K-mooncake/c1/round-2.json",
+          "requested": 12,
+          "observed": 12,
+          "successful": 12,
+          "elapsed_seconds": 4.317863647011109,
+          "peak_in_flight": 1,
+          "mean_in_flight": 0.999981522797866,
+          "requests_per_second": 2.7791521411998694,
+          "source_tokens_valid": true
+        },
+        {
+          "round": 3,
+          "file": "4K-mooncake/c1/round-3.json",
+          "requested": 12,
+          "observed": 12,
+          "successful": 12,
+          "elapsed_seconds": 4.336056086991448,
+          "peak_in_flight": 1,
+          "mean_in_flight": 0.999983274414131,
+          "requests_per_second": 2.7674918772386414,
+          "source_tokens_valid": true
+        }
+      ],
+      "issues": []
+    },
+    {
+      "prefix_tokens": 4096,
+      "mode": "mooncake",
+      "max_concurrency": 16,
+      "status": "ok",
+      "timing_complete": true,
+      "source_accounting_complete": true,
+      "planned": 288,
+      "observed": 288,
+      "successful": 288,
+      "success_rate_of_observed": 1.0,
+      "elapsed_seconds": 35.68853483104613,
+      "requests_per_second": 8.06981853873876,
+      "peak_in_flight": 16,
+      "mean_in_flight": 14.979885747030657,
+      "latencies": {
+        "ttft_ms": {
+          "n": 288,
+          "mean": 1425.9833880464107,
+          "p50": 1473.909039516002,
+          "p95": 1735.2946536877425,
+          "p99": 1773.253702321089,
+          "max": 1949.9982349807397
+        },
+        "e2e_ms": {
+          "n": 288,
+          "mean": 1856.178513915438,
+          "p50": 1891.2954020197503,
+          "p95": 2195.5354253354017,
+          "p99": 2247.9570108634643,
+          "max": 2414.6999679505825
+        },
+        "audio_ttfp_ms": {
+          "n": 288,
+          "mean": 1533.7015287643428,
+          "p50": 1570.163196476642,
+          "p95": 1876.8330908380449,
+          "p99": 1927.7941299241495,
+          "max": 2090.040498995222
+        }
+      },
+      "by_document_class": {
+        "H": {
+          "observed": 144,
+          "successful": 144,
+          "ttft_ms": {
+            "n": 144,
+            "mean": 1415.3727825210403,
+            "p50": 1472.3337279865518,
+            "p95": 1732.5047284452012,
+            "p99": 1744.624709111522,
+            "max": 1745.2664399752393
+          },
+          "e2e_ms": {
+            "n": 144,
+            "mean": 1845.9995403540638,
+            "p50": 1891.621386515908,
+            "p95": 2188.422577251913,
+            "p99": 2201.6906408494106,
+            "max": 2219.934251974337
+          },
+          "audio_ttfp_ms": {
+            "n": 144,
+            "mean": 1522.9058208048325,
+            "p50": 1570.3871104924474,
+            "p95": 1862.1842693770304,
+            "p99": 1883.432017751038,
+            "max": 1887.0152570307255
+          }
+        },
+        "D1\u2013D6": {
+          "observed": 144,
+          "successful": 144,
+          "ttft_ms": {
+            "n": 144,
+            "mean": 1436.5939935717809,
+            "p50": 1474.966306501301,
+            "p95": 1737.1646992658498,
+            "p99": 1935.8032073854702,
+            "max": 1949.9982349807397
+          },
+          "e2e_ms": {
+            "n": 144,
+            "mean": 1866.3574874768124,
+            "p50": 1890.8800840144977,
+            "p95": 2198.6762105778325,
+            "p99": 2404.76175697695,
+            "max": 2414.6999679505825
+          },
+          "audio_ttfp_ms": {
+            "n": 144,
+            "mean": 1544.4972367238531,
+            "p50": 1570.0709189695772,
+            "p95": 1882.9191764787538,
+            "p99": 2071.931814767304,
+            "max": 2090.040498995222
+          }
+        }
+      },
+      "source_valid_rounds": [
+        1,
+        2,
+        3
+      ],
+      "source_tokens_for_valid_rounds": {
+        "local_cache_hit": 0.0,
+        "external_kv_transfer": 830624.0,
+        "local_compute": 355288.0
+      },
+      "stage0_native_restore_operations": {
+        "load_get": {
+          "calls": 288.0,
+          "mean_ms": 26.136498393397133
+        },
+        "hs_get": {
+          "calls": 202.0,
+          "mean_ms": 53.69895201068058
+        },
+        "joint_load": {
+          "calls": 202.0,
+          "mean_ms": 59.88984435997295
+        }
+      },
+      "stage0_preemptions": 0.0,
+      "errors": {},
+      "rounds": [
+        {
+          "round": 1,
+          "file": "4K-mooncake/c16/round-1.json",
+          "requested": 96,
+          "observed": 96,
+          "successful": 96,
+          "elapsed_seconds": 11.730755836993922,
+          "peak_in_flight": 16,
+          "mean_in_flight": 15.00561417422033,
+          "requests_per_second": 8.18361590113878,
+          "source_tokens_valid": true
+        },
+        {
+          "round": 2,
+          "file": "4K-mooncake/c16/round-2.json",
+          "requested": 96,
+          "observed": 96,
+          "successful": 96,
+          "elapsed_seconds": 12.107039656024426,
+          "peak_in_flight": 16,
+          "mean_in_flight": 14.930198229113179,
+          "requests_per_second": 7.929271128820553,
+          "source_tokens_valid": true
+        },
+        {
+          "round": 3,
+          "file": "4K-mooncake/c16/round-3.json",
+          "requested": 96,
+          "observed": 96,
+          "successful": 96,
+          "elapsed_seconds": 11.850739338027779,
+          "peak_in_flight": 16,
+          "mean_in_flight": 15.005179937026256,
+          "requests_per_second": 8.10076040504461,
+          "source_tokens_valid": true
+        }
+      ],
+      "issues": []
+    },
+    {
+      "prefix_tokens": 4096,
+      "mode": "mooncake",
+      "max_concurrency": 32,
+      "status": "ok",
+      "timing_complete": true,
+      "source_accounting_complete": true,
+      "planned": 288,
+      "observed": 288,
+      "successful": 288,
+      "success_rate_of_observed": 1.0,
+      "elapsed_seconds": 36.16992171405582,
+      "requests_per_second": 7.962417012588714,
+      "peak_in_flight": 32,
+      "mean_in_flight": 27.342787163845255,
+      "latencies": {
+        "ttft_ms": {
+          "n": 288,
+          "mean": 3007.158269185917,
+          "p50": 3402.4238674901426,
+          "p95": 3716.6806996625382,
+          "p99": 3820.0069275835995,
+          "max": 3942.1564519871026
+        },
+        "e2e_ms": {
+          "n": 288,
+          "mean": 3433.885852173868,
+          "p50": 3814.8078540107235,
+          "p95": 4125.785011291737,
+          "p99": 4279.962337709148,
+          "max": 4329.437711974606
+        },
+        "audio_ttfp_ms": {
+          "n": 288,
+          "mean": 3118.8455301964696,
+          "p50": 3508.0098689941224,
+          "p95": 3830.044526234269,
+          "p99": 3949.791108762147,
+          "max": 4061.4322669571266
+        }
+      },
+      "by_document_class": {
+        "H": {
+          "observed": 144,
+          "successful": 144,
+          "ttft_ms": {
+            "n": 144,
+            "mean": 2988.569317596557,
+            "p50": 3394.745472003706,
+            "p95": 3713.063510833308,
+            "p99": 3817.167403128114,
+            "max": 3942.1564519871026
+          },
+          "e2e_ms": {
+            "n": 144,
+            "mean": 3415.3470560033584,
+            "p50": 3802.7060455060564,
+            "p95": 4122.859644351411,
+            "p99": 4261.326418920071,
+            "max": 4320.692376000807
+          },
+          "audio_ttfp_ms": {
+            "n": 144,
+            "mean": 3100.0403085644293,
+            "p50": 3481.9350324978586,
+            "p95": 3827.0128588279476,
+            "p99": 3931.694459127611,
+            "max": 4054.1338759940118
+          }
+        },
+        "D1\u2013D6": {
+          "observed": 144,
+          "successful": 144,
+          "ttft_ms": {
+            "n": 144,
+            "mean": 3025.7472207752776,
+            "p50": 3405.3957689902745,
+            "p95": 3711.908199964091,
+            "p99": 3814.119446874247,
+            "max": 3942.1346319722943
+          },
+          "e2e_ms": {
+            "n": 144,
+            "mean": 3452.4246483443776,
+            "p50": 3858.779638510896,
+            "p95": 4126.9644385931315,
+            "p99": 4274.06452509691,
+            "max": 4329.437711974606
+          },
+          "audio_ttfp_ms": {
+            "n": 144,
+            "mean": 3137.6507518285102,
+            "p50": 3522.6850354811177,
+            "p95": 3825.9450153738726,
+            "p99": 3942.773652038304,
+            "max": 4061.4322669571266
+          }
+        }
+      },
+      "source_valid_rounds": [
+        1,
+        2,
+        3
+      ],
+      "source_tokens_for_valid_rounds": {
+        "local_cache_hit": 0.0,
+        "external_kv_transfer": 801840.0,
+        "local_compute": 384072.0
+      },
+      "stage0_native_restore_operations": {
+        "load_get": {
+          "calls": 288.0,
+          "mean_ms": 24.397100971934076
+        },
+        "hs_get": {
+          "calls": 195.0,
+          "mean_ms": 60.22546247411997
+        },
+        "joint_load": {
+          "calls": 195.0,
+          "mean_ms": 67.81339163217359
+        }
+      },
+      "stage0_preemptions": 0.0,
+      "errors": {},
+      "rounds": [
+        {
+          "round": 1,
+          "file": "4K-mooncake/c32/round-1.json",
+          "requested": 96,
+          "observed": 96,
+          "successful": 96,
+          "elapsed_seconds": 12.080903793976177,
+          "peak_in_flight": 32,
+          "mean_in_flight": 27.309843162197865,
+          "requests_per_second": 7.946425336808647,
+          "source_tokens_valid": true
+        },
+        {
+          "round": 2,
+          "file": "4K-mooncake/c32/round-2.json",
+          "requested": 96,
+          "observed": 96,
+          "successful": 96,
+          "elapsed_seconds": 12.057869670039508,
+          "peak_in_flight": 32,
+          "mean_in_flight": 27.37499033799167,
+          "requests_per_second": 7.961605376987413,
+          "source_tokens_valid": true
+        },
+        {
+          "round": 3,
+          "file": "4K-mooncake/c32/round-3.json",
+          "requested": 96,
+          "observed": 96,
+          "successful": 96,
+          "elapsed_seconds": 12.031148250040133,
+          "peak_in_flight": 32,
+          "mean_in_flight": 27.343592709373436,
+          "requests_per_second": 7.979288261174886,
+          "source_tokens_valid": true
+        }
+      ],
+      "issues": []
+    },
+    {
+      "prefix_tokens": 4096,
+      "mode": "two_level",
+      "max_concurrency": 1,
+      "status": "ok",
+      "timing_complete": true,
+      "source_accounting_complete": true,
+      "planned": 36,
+      "observed": 36,
+      "successful": 36,
+      "success_rate_of_observed": 1.0,
+      "elapsed_seconds": 12.301523931964766,
+      "requests_per_second": 2.9264666881195245,
+      "peak_in_flight": 1,
+      "mean_in_flight": 0.9999804792425603,
+      "latencies": {
+        "ttft_ms": {
+          "n": 36,
+          "mean": 39.683951621150804,
+          "p50": 38.390114525100216,
+          "p95": 65.3806670306949,
+          "p99": 66.31114950287156,
+          "max": 66.70953700086102
+        },
+        "e2e_ms": {
+          "n": 36,
+          "mean": 341.59035542203736,
+          "p50": 341.58767049666494,
+          "p95": 367.88347028777935,
+          "p99": 369.23335347964894,
+          "max": 369.9264339520596
+        },
+        "audio_ttfp_ms": {
+          "n": 36,
+          "mean": 106.08695937036019,
+          "p50": 105.39071253151633,
+          "p95": 133.38858076895121,
+          "p99": 135.0535569974454,
+          "max": 135.47012000344694
+        }
+      },
+      "by_document_class": {
+        "H": {
+          "observed": 18,
+          "successful": 18,
+          "ttft_ms": {
+            "n": 18,
+            "mean": 18.72640000914948,
+            "p50": 18.740445491857827,
+            "p95": 19.71197312232107,
+            "p99": 19.80280344840139,
+            "max": 19.825511029921472
+          },
+          "e2e_ms": {
+            "n": 18,
+            "mean": 320.1803278417275,
+            "p50": 321.22044201241806,
+            "p95": 323.5305163136218,
+            "p99": 324.73547765170224,
+            "max": 325.03671798622236
+          },
+          "audio_ttfp_ms": {
+            "n": 18,
+            "mean": 84.41142245687337,
+            "p50": 85.86571502382867,
+            "p95": 87.34756407793611,
+            "p99": 87.91304324287921,
+            "max": 88.05441303411499
+          }
+        },
+        "D1\u2013D6": {
+          "observed": 18,
+          "successful": 18,
+          "ttft_ms": {
+            "n": 18,
+            "mean": 60.64150323315213,
+            "p50": 59.23480150522664,
+            "p95": 65.74202450574376,
+            "p99": 66.51603450183757,
+            "max": 66.70953700086102
+          },
+          "e2e_ms": {
+            "n": 18,
+            "mean": 363.00038300234723,
+            "p50": 362.1000194980297,
+            "p95": 368.2432385190623,
+            "p99": 369.58979486546014,
+            "max": 369.9264339520596
+          },
+          "audio_ttfp_ms": {
+            "n": 18,
+            "mean": 127.76249628384701,
+            "p50": 126.77067250479013,
+            "p95": 134.4584669888718,
+            "p99": 135.2677894005319,
+            "max": 135.47012000344694
+          }
+        }
+      },
+      "source_valid_rounds": [
+        1,
+        2,
+        3
+      ],
+      "source_tokens_for_valid_rounds": {
+        "local_cache_hit": 74016.0,
+        "external_kv_transfer": 74016.0,
+        "local_compute": 207.0
+      },
+      "stage0_native_restore_operations": {
+        "load_get": {
+          "calls": 18.0,
+          "mean_ms": 19.956848939828987
+        },
+        "hs_get": {
+          "calls": 18.0,
+          "mean_ms": 29.02610049608888
+        },
+        "joint_load": {
+          "calls": 18.0,
+          "mean_ms": 35.61822572050409
+        }
+      },
+      "stage0_preemptions": 0.0,
+      "errors": {},
+      "rounds": [
+        {
+          "round": 1,
+          "file": "4K-two_level/c1/round-1.json",
+          "requested": 12,
+          "observed": 12,
+          "successful": 12,
+          "elapsed_seconds": 4.102124224998988,
+          "peak_in_flight": 1,
+          "mean_in_flight": 0.9999799615766043,
+          "requests_per_second": 2.925313652587632,
+          "source_tokens_valid": true
+        },
+        {
+          "round": 2,
+          "file": "4K-two_level/c1/round-2.json",
+          "requested": 12,
+          "observed": 12,
+          "successful": 12,
+          "elapsed_seconds": 4.103995314973872,
+          "peak_in_flight": 1,
+          "mean_in_flight": 0.9999818540530246,
+          "requests_per_second": 2.9239799461312,
+          "source_tokens_valid": true
+        },
+        {
+          "round": 3,
+          "file": "4K-two_level/c1/round-3.json",
+          "requested": 12,
+          "observed": 12,
+          "successful": 12,
+          "elapsed_seconds": 4.095404391991906,
+          "peak_in_flight": 1,
+          "mean_in_flight": 0.9999796200635126,
+          "requests_per_second": 2.930113574001294,
+          "source_tokens_valid": true
+        }
+      ],
+      "issues": []
+    },
+    {
+      "prefix_tokens": 4096,
+      "mode": "two_level",
+      "max_concurrency": 16,
+      "status": "ok",
+      "timing_complete": true,
+      "source_accounting_complete": true,
+      "planned": 288,
+      "observed": 288,
+      "successful": 288,
+      "success_rate_of_observed": 1.0,
+      "elapsed_seconds": 20.864608599978965,
+      "requests_per_second": 13.803278341885136,
+      "peak_in_flight": 16,
+      "mean_in_flight": 14.955083769332212,
+      "latencies": {
+        "ttft_ms": {
+          "n": 288,
+          "mean": 532.1705147133697,
+          "p50": 539.6447039966006,
+          "p95": 1028.6314124823546,
+          "p99": 1208.1760507088618,
+          "max": 1302.384079026524
+        },
+        "e2e_ms": {
+          "n": 288,
+          "mean": 1083.3659738711706,
+          "p50": 1068.1818804878276,
+          "p95": 1616.8746561190344,
+          "p99": 1731.0135224746773,
+          "max": 1855.1302300184034
+        },
+        "audio_ttfp_ms": {
+          "n": 288,
+          "mean": 681.4934090990492,
+          "p50": 687.961509975139,
+          "p95": 1199.4120958232088,
+          "p99": 1351.6914527514016,
+          "max": 1414.5361530245282
+        }
+      },
+      "by_document_class": {
+        "H": {
+          "observed": 144,
+          "successful": 144,
+          "ttft_ms": {
+            "n": 144,
+            "mean": 446.3859976664632,
+            "p50": 418.4975744865369,
+            "p95": 964.7255918942392,
+            "p99": 1017.3554082796907,
+            "max": 1199.5213109767064
+          },
+          "e2e_ms": {
+            "n": 144,
+            "mean": 1029.7349959000712,
+            "p50": 972.5356615090277,
+            "p95": 1588.8600615784524,
+            "p99": 1640.5461206828477,
+            "max": 1640.7847410300747
+          },
+          "audio_ttfp_ms": {
+            "n": 144,
+            "mean": 623.3966203997422,
+            "p50": 607.8624195070006,
+            "p95": 1119.2331782425754,
+            "p99": 1230.7142686058066,
+            "max": 1302.9312329599634
+          }
+        },
+        "D1\u2013D6": {
+          "observed": 144,
+          "successful": 144,
+          "ttft_ms": {
+            "n": 144,
+            "mean": 617.9550317602763,
+            "p50": 652.8949969797395,
+            "p95": 1088.805423528538,
+            "p99": 1274.6079262829153,
+            "max": 1302.384079026524
+          },
+          "e2e_ms": {
+            "n": 144,
+            "mean": 1136.99695184227,
+            "p50": 1141.5597800223622,
+            "p95": 1646.1943315807728,
+            "p99": 1750.01902838354,
+            "max": 1855.1302300184034
+          },
+          "audio_ttfp_ms": {
+            "n": 144,
+            "mean": 739.5901977983563,
+            "p50": 765.4257735121064,
+            "p95": 1258.899034949718,
+            "p99": 1393.8063161144962,
+            "max": 1414.5361530245282
+          }
+        }
+      },
+      "source_valid_rounds": [
+        1,
+        2,
+        3
+      ],
+      "source_tokens_for_valid_rounds": {
+        "local_cache_hit": 649296.0,
+        "external_kv_transfer": 485616.0,
+        "local_compute": 51000.0
+      },
+      "stage0_native_restore_operations": {
+        "load_get": {
+          "calls": 143.0,
+          "mean_ms": 28.759175742621423
+        },
+        "hs_get": {
+          "calls": 131.0,
+          "mean_ms": 54.367582944669685
+        },
+        "joint_load": {
+          "calls": 131.0,
+          "mean_ms": 71.12489625027773
+        }
+      },
+      "stage0_preemptions": 0.0,
+      "errors": {},
+      "rounds": [
+        {
+          "round": 1,
+          "file": "4K-two_level/c16/round-1.json",
+          "requested": 96,
+          "observed": 96,
+          "successful": 96,
+          "elapsed_seconds": 6.515948996995576,
+          "peak_in_flight": 16,
+          "mean_in_flight": 15.183037394175297,
+          "requests_per_second": 14.73308033016594,
+          "source_tokens_valid": true
+        },
+        {
+          "round": 2,
+          "file": "4K-two_level/c16/round-2.json",
+          "requested": 96,
+          "observed": 96,
+          "successful": 96,
+          "elapsed_seconds": 7.040284349990543,
+          "peak_in_flight": 16,
+          "mean_in_flight": 14.962036306254419,
+          "requests_per_second": 13.635812877377454,
+          "source_tokens_valid": true
+        },
+        {
+          "round": 3,
+          "file": "4K-two_level/c16/round-3.json",
+          "requested": 96,
+          "observed": 96,
+          "successful": 96,
+          "elapsed_seconds": 7.308375252992846,
+          "peak_in_flight": 16,
+          "mean_in_flight": 14.74514900586811,
+          "requests_per_second": 13.135614507572956,
+          "source_tokens_valid": true
+        }
+      ],
+      "issues": []
+    },
+    {
+      "prefix_tokens": 4096,
+      "mode": "two_level",
+      "max_concurrency": 32,
+      "status": "ok",
+      "timing_complete": true,
+      "source_accounting_complete": true,
+      "planned": 288,
+      "observed": 288,
+      "successful": 288,
+      "success_rate_of_observed": 1.0,
+      "elapsed_seconds": 19.309916858037468,
+      "requests_per_second": 14.914616262582417,
+      "peak_in_flight": 32,
+      "mean_in_flight": 27.52834095647537,
+      "latencies": {
+        "ttft_ms": {
+          "n": 288,
+          "mean": 1255.0682981452862,
+          "p50": 1430.8396135165822,
+          "p95": 1975.784225389361,
+          "p99": 2208.0070662585786,
+          "max": 2234.348383033648
+        },
+        "e2e_ms": {
+          "n": 288,
+          "mean": 1845.6502710095165,
+          "p50": 2019.8008454754017,
+          "p95": 2622.18735787901,
+          "p99": 2803.1290347583126,
+          "max": 2947.0514219719917
+        },
+        "audio_ttfp_ms": {
+          "n": 288,
+          "mean": 1425.0210577178627,
+          "p50": 1582.3882300173864,
+          "p95": 2096.7259138531513,
+          "p99": 2325.6983102764934,
+          "max": 2455.3222389658913
+        }
+      },
+      "by_document_class": {
+        "H": {
+          "observed": 144,
+          "successful": 144,
+          "ttft_ms": {
+            "n": 144,
+            "mean": 1133.7733282638915,
+            "p50": 1319.8637065070216,
+            "p95": 1831.352283959859,
+            "p99": 2015.0161637796552,
+            "max": 2067.952247976791
+          },
+          "e2e_ms": {
+            "n": 144,
+            "mean": 1771.8833910055562,
+            "p50": 1934.7464090096764,
+            "p95": 2407.110048920731,
+            "p99": 2741.4217942079986,
+            "max": 2805.0218589487486
+          },
+          "audio_ttfp_ms": {
+            "n": 144,
+            "mean": 1349.03490788444,
+            "p50": 1524.1704850341193,
+            "p95": 2013.4916731039993,
+            "p99": 2217.577355718821,
+            "max": 2364.238801994361
+          }
+        },
+        "D1\u2013D6": {
+          "observed": 144,
+          "successful": 144,
+          "ttft_ms": {
+            "n": 144,
+            "mean": 1376.363268026681,
+            "p50": 1516.7070714815054,
+            "p95": 2157.2360022313655,
+            "p99": 2224.6058265178,
+            "max": 2234.348383033648
+          },
+          "e2e_ms": {
+            "n": 144,
+            "mean": 1919.4171510134765,
+            "p50": 2051.8668220029213,
+            "p95": 2724.8561212676577,
+            "p99": 2811.818558149389,
+            "max": 2947.0514219719917
+          },
+          "audio_ttfp_ms": {
+            "n": 144,
+            "mean": 1501.0072075512855,
+            "p50": 1630.6006610102486,
+            "p95": 2260.005678568268,
+            "p99": 2327.0915509201586,
+            "max": 2455.3222389658913
+          }
+        }
+      },
+      "source_valid_rounds": [
+        1,
+        2,
+        3
+      ],
+      "source_tokens_for_valid_rounds": {
+        "local_cache_hit": 707248.0,
+        "external_kv_transfer": 460560.0,
+        "local_compute": 18104.0
+      },
+      "stage0_native_restore_operations": {
+        "load_get": {
+          "calls": 133.0,
+          "mean_ms": 28.804359855165327
+        },
+        "hs_get": {
+          "calls": 128.0,
+          "mean_ms": 55.7686194388225
+        },
+        "joint_load": {
+          "calls": 128.0,
+          "mean_ms": 72.07382754631908
+        }
+      },
+      "stage0_preemptions": 0.0,
+      "errors": {},
+      "rounds": [
+        {
+          "round": 1,
+          "file": "4K-two_level/c32/round-1.json",
+          "requested": 96,
+          "observed": 96,
+          "successful": 96,
+          "elapsed_seconds": 6.611764458997641,
+          "peak_in_flight": 32,
+          "mean_in_flight": 28.772410403495854,
+          "requests_per_second": 14.519573495900643,
+          "source_tokens_valid": true
+        },
+        {
+          "round": 2,
+          "file": "4K-two_level/c32/round-2.json",
+          "requested": 96,
+          "observed": 96,
+          "successful": 96,
+          "elapsed_seconds": 6.366897093015723,
+          "peak_in_flight": 32,
+          "mean_in_flight": 26.395180670717963,
+          "requests_per_second": 15.07798831950792,
+          "source_tokens_valid": true
+        },
+        {
+          "round": 3,
+          "file": "4K-two_level/c32/round-3.json",
+          "requested": 96,
+          "observed": 96,
+          "successful": 96,
+          "elapsed_seconds": 6.331255306024104,
+          "peak_in_flight": 32,
+          "mean_in_flight": 27.368691854335477,
+          "requests_per_second": 15.162869819616544,
+          "source_tokens_valid": true
+        }
+      ],
+      "issues": []
+    },
+    {
+      "prefix_tokens": 8192,
+      "mode": "off",
+      "max_concurrency": 1,
+      "status": "ok",
+      "timing_complete": true,
+      "source_accounting_complete": true,
+      "planned": 36,
+      "observed": 36,
+      "successful": 36,
+      "success_rate_of_observed": 1.0,
+      "elapsed_seconds": 20.319071474019438,
+      "requests_per_second": 1.7717345030273977,
+      "peak_in_flight": 1,
+      "mean_in_flight": 0.9999913833169932,
+      "latencies": {
+        "ttft_ms": {
+          "n": 36,
+          "mean": 223.37094172123923,
+          "p50": 223.46026802551933,
+          "p95": 225.4962344741216,
+          "p99": 225.81167660537176,
+          "max": 225.92946700751781
+        },
+        "e2e_ms": {
+          "n": 36,
+          "mean": 564.3533318879134,
+          "p50": 564.3919825088233,
+          "p95": 566.0678380227182,
+          "p99": 566.7175799026154,
+          "max": 567.0135419932194
+        },
+        "audio_ttfp_ms": {
+          "n": 36,
+          "mean": 327.062395803902,
+          "p50": 327.0719574938994,
+          "p95": 328.6216662672814,
+          "p99": 329.41841065476183,
+          "max": 329.71299899509177
+        }
+      },
+      "by_document_class": {
+        "H": {
+          "observed": 18,
+          "successful": 18,
+          "ttft_ms": {
+            "n": 18,
+            "mean": 223.26670716089816,
+            "p50": 223.46026802551933,
+            "p95": 224.86231062503066,
+            "p99": 225.4468005261151,
+            "max": 225.59292300138623
+          },
+          "e2e_ms": {
+            "n": 18,
+            "mean": 564.425673047986,
+            "p50": 564.4355374970473,
+            "p95": 565.7991384883644,
+            "p99": 566.7706612922484,
+            "max": 567.0135419932194
+          },
+          "audio_ttfp_ms": {
+            "n": 18,
+            "mean": 327.2242042746964,
+            "p50": 327.258579491172,
+            "p95": 328.6598923325073,
+            "p99": 329.5023776625749,
+            "max": 329.71299899509177
+          }
+        },
+        "D1\u2013D6": {
+          "observed": 18,
+          "successful": 18,
+          "ttft_ms": {
+            "n": 18,
+            "mean": 223.47517628158027,
+            "p50": 223.47443798207678,
+            "p95": 225.53382427140605,
+            "p99": 225.85033846029546,
+            "max": 225.92946700751781
+          },
+          "e2e_ms": {
+            "n": 18,
+            "mean": 564.2809907278408,
+            "p50": 564.3296615162399,
+            "p95": 566.054491623072,
+            "p99": 566.1452471406665,
+            "max": 566.1679360200651
+          },
+          "audio_ttfp_ms": {
+            "n": 18,
+            "mean": 326.9005873331076,
+            "p50": 326.46381852100603,
+            "p95": 328.5883793665562,
+            "p99": 328.81473029148765,
+            "max": 328.8713180227205
+          }
+        }
+      },
+      "source_valid_rounds": [
+        1,
+        2,
+        3
+      ],
+      "source_tokens_for_valid_rounds": {
+        "local_cache_hit": 0.0,
+        "external_kv_transfer": 0.0,
+        "local_compute": 295695.0
+      },
+      "stage0_native_restore_operations": {},
+      "stage0_preemptions": 0.0,
+      "errors": {},
+      "rounds": [
+        {
+          "round": 1,
+          "file": "8K-off/c1/round-1.json",
+          "requested": 12,
+          "observed": 12,
+          "successful": 12,
+          "elapsed_seconds": 6.764676866994705,
+          "peak_in_flight": 1,
+          "mean_in_flight": 0.9999920575574276,
+          "requests_per_second": 1.773920652226387,
+          "source_tokens_valid": true
+        },
+        {
+          "round": 2,
+          "file": "8K-off/c1/round-2.json",
+          "requested": 12,
+          "observed": 12,
+          "successful": 12,
+          "elapsed_seconds": 6.782380214019213,
+          "peak_in_flight": 1,
+          "mean_in_flight": 0.9999917648501018,
+          "requests_per_second": 1.769290370244349,
+          "source_tokens_valid": true
+        },
+        {
+          "round": 3,
+          "file": "8K-off/c1/round-3.json",
+          "requested": 12,
+          "observed": 12,
+          "successful": 12,
+          "elapsed_seconds": 6.77201439300552,
+          "peak_in_flight": 1,
+          "mean_in_flight": 0.9999903276899875,
+          "requests_per_second": 1.7719985965171912,
+          "source_tokens_valid": true
+        }
+      ],
+      "issues": []
+    },
+    {
+      "prefix_tokens": 8192,
+      "mode": "off",
+      "max_concurrency": 16,
+      "status": "ok",
+      "timing_complete": true,
+      "source_accounting_complete": true,
+      "planned": 288,
+      "observed": 288,
+      "successful": 288,
+      "success_rate_of_observed": 1.0,
+      "elapsed_seconds": 77.95384457806358,
+      "requests_per_second": 3.6944938579853437,
+      "peak_in_flight": 16,
+      "mean_in_flight": 14.97611923157619,
+      "latencies": {
+        "ttft_ms": {
+          "n": 288,
+          "mean": 3370.0782954662523,
+          "p50": 3548.3724959776737,
+          "p95": 3748.7593025754904,
+          "p99": 3921.426197947001,
+          "max": 4283.5858360049315
+        },
+        "e2e_ms": {
+          "n": 288,
+          "mean": 4053.5362483796134,
+          "p50": 4254.573848971631,
+          "p95": 4451.01793629583,
+          "p99": 4633.7443607021105,
+          "max": 4984.073141997214
+        },
+        "audio_ttfp_ms": {
+          "n": 288,
+          "mean": 3526.565215119667,
+          "p50": 3702.877969510155,
+          "p95": 3932.7282153768465,
+          "p99": 4037.98861349758,
+          "max": 4468.905786983669
+        }
+      },
+      "by_document_class": {
+        "H": {
+          "observed": 144,
+          "successful": 144,
+          "ttft_ms": {
+            "n": 144,
+            "mean": 3345.9381044033053,
+            "p50": 3541.954457992688,
+            "p95": 3746.1948979092995,
+            "p99": 3864.002539823996,
+            "max": 3868.407942005433
+          },
+          "e2e_ms": {
+            "n": 144,
+            "mean": 4031.9090038897734,
+            "p50": 4246.980721014552,
+            "p95": 4448.789285795647,
+            "p99": 4567.809384706197,
+            "max": 4582.55991700571
+          },
+          "audio_ttfp_ms": {
+            "n": 144,
+            "mean": 3502.383164445847,
+            "p50": 3703.281947004143,
+            "p95": 3931.8159643822582,
+            "p99": 3970.141346033197,
+            "max": 3975.1584340119734
+          }
+        },
+        "D1\u2013D6": {
+          "observed": 144,
+          "successful": 144,
+          "ttft_ms": {
+            "n": 144,
+            "mean": 3394.2184865291993,
+            "p50": 3553.5164319735486,
+            "p95": 3749.231720282114,
+            "p99": 4278.838165443158,
+            "max": 4283.5858360049315
+          },
+          "e2e_ms": {
+            "n": 144,
+            "mean": 4075.163492869453,
+            "p50": 4258.520088973455,
+            "p95": 4453.5699941247,
+            "p99": 4980.664981117006,
+            "max": 4984.073141997214
+          },
+          "audio_ttfp_ms": {
+            "n": 144,
+            "mean": 3550.747265793487,
+            "p50": 3702.8381595155224,
+            "p95": 3933.0689975089626,
+            "p99": 4463.6772557062795,
+            "max": 4468.905786983669
+          }
+        }
+      },
+      "source_valid_rounds": [
+        1,
+        2,
+        3
+      ],
+      "source_tokens_for_valid_rounds": {
+        "local_cache_hit": 0.0,
+        "external_kv_transfer": 0.0,
+        "local_compute": 2365560.0
+      },
+      "stage0_native_restore_operations": {},
+      "stage0_preemptions": 0.0,
+      "errors": {},
+      "rounds": [
+        {
+          "round": 1,
+          "file": "8K-off/c16/round-1.json",
+          "requested": 96,
+          "observed": 96,
+          "successful": 96,
+          "elapsed_seconds": 25.98040966503322,
+          "peak_in_flight": 16,
+          "mean_in_flight": 14.977149115358566,
+          "requests_per_second": 3.695091849502491,
+          "source_tokens_valid": true
+        },
+        {
+          "round": 2,
+          "file": "8K-off/c16/round-2.json",
+          "requested": 96,
+          "observed": 96,
+          "successful": 96,
+          "elapsed_seconds": 26.005234520009253,
+          "peak_in_flight": 16,
+          "mean_in_flight": 14.978275753817439,
+          "requests_per_second": 3.6915644781489876,
+          "source_tokens_valid": true
+        },
+        {
+          "round": 3,
+          "file": "8K-off/c16/round-3.json",
+          "requested": 96,
+          "observed": 96,
+          "successful": 96,
+          "elapsed_seconds": 25.968200393021107,
+          "peak_in_flight": 16,
+          "mean_in_flight": 14.972929265850762,
+          "requests_per_second": 3.6968291428388613,
+          "source_tokens_valid": true
+        }
+      ],
+      "issues": []
+    },
+    {
+      "prefix_tokens": 8192,
+      "mode": "off",
+      "max_concurrency": 32,
+      "status": "ok",
+      "timing_complete": true,
+      "source_accounting_complete": true,
+      "planned": 288,
+      "observed": 288,
+      "successful": 288,
+      "success_rate_of_observed": 1.0,
+      "elapsed_seconds": 77.855694975995,
+      "requests_per_second": 3.699151360588306,
+      "peak_in_flight": 32,
+      "mean_in_flight": 27.320198417875677,
+      "latencies": {
+        "ttft_ms": {
+          "n": 288,
+          "mean": 6703.167224030241,
+          "p50": 7767.879355524201,
+          "p95": 8028.006392245879,
+          "p99": 8327.99245357979,
+          "max": 8518.110395001713
+        },
+        "e2e_ms": {
+          "n": 288,
+          "mean": 7385.438569014393,
+          "p50": 8476.256887981435,
+          "p95": 8735.189615990384,
+          "p99": 9026.321690938785,
+          "max": 9175.046186952386
+        },
+        "audio_ttfp_ms": {
+          "n": 288,
+          "mean": 6860.185962126707,
+          "p50": 7875.425943522714,
+          "p95": 8214.014414569829,
+          "p99": 8516.282122776029,
+          "max": 8695.287830021698
+        }
+      },
+      "by_document_class": {
+        "H": {
+          "observed": 144,
+          "successful": 144,
+          "ttft_ms": {
+            "n": 144,
+            "mean": 6658.855147339233,
+            "p50": 7764.418553968426,
+            "p95": 8027.570187172387,
+            "p99": 8271.188695858582,
+            "max": 8307.616526959464
+          },
+          "e2e_ms": {
+            "n": 144,
+            "mean": 7343.240558780963,
+            "p50": 8473.64222901524,
+            "p95": 8732.614713400835,
+            "p99": 8975.05177739542,
+            "max": 9014.304940996226
+          },
+          "audio_ttfp_ms": {
+            "n": 144,
+            "mean": 6816.035239024738,
+            "p50": 7874.994123500073,
+            "p95": 8212.959315936314,
+            "p99": 8454.345644022105,
+            "max": 8497.335722960997
+          }
+        },
+        "D1\u2013D6": {
+          "observed": 144,
+          "successful": 144,
+          "ttft_ms": {
+            "n": 144,
+            "mean": 6747.479300721251,
+            "p50": 7769.44032200845,
+            "p95": 8027.89090469596,
+            "p99": 8478.23269678338,
+            "max": 8518.110395001713
+          },
+          "e2e_ms": {
+            "n": 144,
+            "mean": 7427.636579247822,
+            "p50": 8483.742382988567,
+            "p95": 8735.243223977159,
+            "p99": 9139.235122448881,
+            "max": 9175.046186952386
+          },
+          "audio_ttfp_ms": {
+            "n": 144,
+            "mean": 6904.336685228675,
+            "p50": 7875.425943522714,
+            "p95": 8214.32121937396,
+            "p99": 8656.969139822759,
+            "max": 8695.287830021698
+          }
+        }
+      },
+      "source_valid_rounds": [
+        1,
+        2,
+        3
+      ],
+      "source_tokens_for_valid_rounds": {
+        "local_cache_hit": 0.0,
+        "external_kv_transfer": 0.0,
+        "local_compute": 2365560.0
+      },
+      "stage0_native_restore_operations": {},
+      "stage0_preemptions": 0.0,
+      "errors": {},
+      "rounds": [
+        {
+          "round": 1,
+          "file": "8K-off/c32/round-1.json",
+          "requested": 96,
+          "observed": 96,
+          "successful": 96,
+          "elapsed_seconds": 25.83604723098688,
+          "peak_in_flight": 32,
+          "mean_in_flight": 27.315079121189317,
+          "requests_per_second": 3.715738678665243,
+          "source_tokens_valid": true
+        },
+        {
+          "round": 2,
+          "file": "8K-off/c32/round-2.json",
+          "requested": 96,
+          "observed": 96,
+          "successful": 96,
+          "elapsed_seconds": 25.96070352802053,
+          "peak_in_flight": 32,
+          "mean_in_flight": 27.315814978379834,
+          "requests_per_second": 3.6978967036229573,
+          "source_tokens_valid": true
+        },
+        {
+          "round": 3,
+          "file": "8K-off/c32/round-3.json",
+          "requested": 96,
+          "observed": 96,
+          "successful": 96,
+          "elapsed_seconds": 26.058944216987584,
+          "peak_in_flight": 32,
+          "mean_in_flight": 27.32964084048935,
+          "requests_per_second": 3.6839558502688106,
+          "source_tokens_valid": true
+        }
+      ],
+      "issues": []
+    },
+    {
+      "prefix_tokens": 8192,
+      "mode": "local",
+      "max_concurrency": 1,
+      "status": "ok",
+      "timing_complete": true,
+      "source_accounting_complete": true,
+      "planned": 36,
+      "observed": 36,
+      "successful": 36,
+      "success_rate_of_observed": 1.0,
+      "elapsed_seconds": 16.85264359798748,
+      "requests_per_second": 2.1361633734602368,
+      "peak_in_flight": 1,
+      "mean_in_flight": 0.999985972413461,
+      "latencies": {
+        "ttft_ms": {
+          "n": 36,
+          "mean": 127.10962705508184,
+          "p50": 127.40500198560767,
+          "p95": 225.41155725775752,
+          "p99": 226.22703589731827,
+          "max": 226.6322469804436
+        },
+        "e2e_ms": {
+          "n": 36,
+          "mean": 468.00969191180127,
+          "p50": 469.31254348601215,
+          "p95": 570.5400770093547,
+          "p99": 571.3042615767336,
+          "max": 571.643041970674
+        },
+        "audio_ttfp_ms": {
+          "n": 36,
+          "mean": 229.35905174462175,
+          "p50": 228.5189334943425,
+          "p95": 332.79711221985053,
+          "p99": 334.65526163054164,
+          "max": 335.1635389844887
+        }
+      },
+      "by_document_class": {
+        "H": {
+          "observed": 18,
+          "successful": 18,
+          "ttft_ms": {
+            "n": 18,
+            "mean": 29.87432622143792,
+            "p50": 29.780406010104343,
+            "p95": 31.358775665285066,
+            "p99": 31.81271031149663,
+            "max": 31.92619397304952
+          },
+          "e2e_ms": {
+            "n": 18,
+            "mean": 367.0872071072356,
+            "p50": 366.7824200238101,
+            "p95": 369.9628677422879,
+            "p99": 372.2094823460793,
+            "max": 372.77113599702716
+          },
+          "audio_ttfp_ms": {
+            "n": 18,
+            "mean": 128.43806977293247,
+            "p50": 128.7204000109341,
+            "p95": 129.87512116960716,
+            "p99": 129.96243862377014,
+            "max": 129.9842679873109
+          }
+        },
+        "D1\u2013D6": {
+          "observed": 18,
+          "successful": 18,
+          "ttft_ms": {
+            "n": 18,
+            "mean": 224.34492788872578,
+            "p50": 224.41592151881196,
+            "p95": 225.64816292142496,
+            "p99": 226.43543016863987,
+            "max": 226.6322469804436
+          },
+          "e2e_ms": {
+            "n": 18,
+            "mean": 568.9321767163669,
+            "p50": 569.0501325007062,
+            "p95": 570.8202895853901,
+            "p99": 571.4784914936172,
+            "max": 571.643041970674
+          },
+          "audio_ttfp_ms": {
+            "n": 18,
+            "mean": 330.28003371631104,
+            "p50": 329.73558199591935,
+            "p95": 333.929151124903,
+            "p99": 334.91666141257156,
+            "max": 335.1635389844887
+          }
+        }
+      },
+      "source_valid_rounds": [
+        1,
+        2,
+        3
+      ],
+      "source_tokens_for_valid_rounds": {
+        "local_cache_hit": 147744.0,
+        "external_kv_transfer": 0.0,
+        "local_compute": 147951.0
+      },
+      "stage0_native_restore_operations": {},
+      "stage0_preemptions": 0.0,
+      "errors": {},
+      "rounds": [
+        {
+          "round": 1,
+          "file": "8K-local/c1/round-1.json",
+          "requested": 12,
+          "observed": 12,
+          "successful": 12,
+          "elapsed_seconds": 5.626222171005793,
+          "peak_in_flight": 1,
+          "mean_in_flight": 0.9999860551083796,
+          "requests_per_second": 2.1328699143522756,
+          "source_tokens_valid": true
+        },
+        {
+          "round": 2,
+          "file": "8K-local/c1/round-2.json",
+          "requested": 12,
+          "observed": 12,
+          "successful": 12,
+          "elapsed_seconds": 5.6041560909943655,
+          "peak_in_flight": 1,
+          "mean_in_flight": 0.9999865649679234,
+          "requests_per_second": 2.1412679813261226,
+          "source_tokens_valid": true
+        },
+        {
+          "round": 3,
+          "file": "8K-local/c1/round-3.json",
+          "requested": 12,
+          "observed": 12,
+          "successful": 12,
+          "elapsed_seconds": 5.622265335987322,
+          "peak_in_flight": 1,
+          "mean_in_flight": 0.9999852990144915,
+          "requests_per_second": 2.1343709844481555,
+          "source_tokens_valid": true
+        }
+      ],
+      "issues": []
+    },
+    {
+      "prefix_tokens": 8192,
+      "mode": "local",
+      "max_concurrency": 16,
+      "status": "ok",
+      "timing_complete": true,
+      "source_accounting_complete": true,
+      "planned": 288,
+      "observed": 288,
+      "successful": 288,
+      "success_rate_of_observed": 1.0,
+      "elapsed_seconds": 47.05658165301429,
+      "requests_per_second": 6.120291569915845,
+      "peak_in_flight": 16,
+      "mean_in_flight": 14.97468297821053,
+      "latencies": {
+        "ttft_ms": {
+          "n": 288,
+          "mean": 1837.8754621474702,
+          "p50": 1955.1796634914353,
+          "p95": 2004.6814053086564,
+          "p99": 2263.8691647408987,
+          "max": 2419.9183320160955
+        },
+        "e2e_ms": {
+          "n": 288,
+          "mean": 2446.636452961078,
+          "p50": 2576.5150475199334,
+          "p95": 2605.0850179890404,
+          "p99": 2864.191156544838,
+          "max": 3065.5573760159314
+        },
+        "audio_ttfp_ms": {
+          "n": 288,
+          "mean": 2016.8445463289875,
+          "p50": 2111.42663701321,
+          "p95": 2218.4594955440843,
+          "p99": 2469.026371236541,
+          "max": 2576.6737760277465
+        }
+      },
+      "by_document_class": {
+        "H": {
+          "observed": 144,
+          "successful": 144,
+          "ttft_ms": {
+            "n": 144,
+            "mean": 1806.976280791989,
+            "p50": 1949.4824149878696,
+            "p95": 2002.9018556087976,
+            "p99": 2230.1468041620683,
+            "max": 2243.733570969198
+          },
+          "e2e_ms": {
+            "n": 144,
+            "mean": 2417.024925566592,
+            "p50": 2570.5866390198935,
+            "p95": 2591.9611809542403,
+            "p99": 2811.896414370276,
+            "max": 2826.4424489461817
+          },
+          "audio_ttfp_ms": {
+            "n": 144,
+            "mean": 1980.4234804457035,
+            "p50": 2097.100346494699,
+            "p95": 2214.1472219809657,
+            "p99": 2414.7750883665867,
+            "max": 2449.306185997557
+          }
+        },
+        "D1\u2013D6": {
+          "observed": 144,
+          "successful": 144,
+          "ttft_ms": {
+            "n": 144,
+            "mean": 1868.7746435029517,
+            "p50": 1958.2382350054104,
+            "p95": 2006.5118049271405,
+            "p99": 2405.6565852701897,
+            "max": 2419.9183320160955
+          },
+          "e2e_ms": {
+            "n": 144,
+            "mean": 2476.2479803555634,
+            "p50": 2582.3799575155135,
+            "p95": 2611.4844471449032,
+            "p99": 3053.9964468649123,
+            "max": 3065.5573760159314
+          },
+          "audio_ttfp_ms": {
+            "n": 144,
+            "mean": 2053.2656122122717,
+            "p50": 2116.978486010339,
+            "p95": 2220.0664914766094,
+            "p99": 2563.8724765193183,
+            "max": 2576.6737760277465
+          }
+        }
+      },
+      "source_valid_rounds": [
+        1,
+        2,
+        3
+      ],
+      "source_tokens_for_valid_rounds": {
+        "local_cache_hit": 1181952.0,
+        "external_kv_transfer": 0.0,
+        "local_compute": 1183608.0
+      },
+      "stage0_native_restore_operations": {},
+      "stage0_preemptions": 0.0,
+      "errors": {},
+      "rounds": [
+        {
+          "round": 1,
+          "file": "8K-local/c16/round-1.json",
+          "requested": 96,
+          "observed": 96,
+          "successful": 96,
+          "elapsed_seconds": 15.643316459027119,
+          "peak_in_flight": 16,
+          "mean_in_flight": 14.973432800024431,
+          "requests_per_second": 6.136806108311024,
+          "source_tokens_valid": true
+        },
+        {
+          "round": 2,
+          "file": "8K-local/c16/round-2.json",
+          "requested": 96,
+          "observed": 96,
+          "successful": 96,
+          "elapsed_seconds": 15.692939840024337,
+          "peak_in_flight": 16,
+          "mean_in_flight": 14.976940663469678,
+          "requests_per_second": 6.117400625927023,
+          "source_tokens_valid": true
+        },
+        {
+          "round": 3,
+          "file": "8K-local/c16/round-3.json",
+          "requested": 96,
+          "observed": 96,
+          "successful": 96,
+          "elapsed_seconds": 15.720325353962835,
+          "peak_in_flight": 16,
+          "mean_in_flight": 14.97367327989979,
+          "requests_per_second": 6.106743838848092,
+          "source_tokens_valid": true
+        }
+      ],
+      "issues": []
+    },
+    {
+      "prefix_tokens": 8192,
+      "mode": "local",
+      "max_concurrency": 32,
+      "status": "ok",
+      "timing_complete": true,
+      "source_accounting_complete": true,
+      "planned": 288,
+      "observed": 288,
+      "successful": 288,
+      "success_rate_of_observed": 1.0,
+      "elapsed_seconds": 46.9262170609436,
+      "requests_per_second": 6.137294204345754,
+      "peak_in_flight": 32,
+      "mean_in_flight": 27.326006192246755,
+      "latencies": {
+        "ttft_ms": {
+          "n": 288,
+          "mean": 3847.0057730569856,
+          "p50": 4510.695781500544,
+          "p95": 4565.958713827422,
+          "p99": 4829.48230477923,
+          "max": 4983.528638025746
+        },
+        "e2e_ms": {
+          "n": 288,
+          "mean": 4452.374891295727,
+          "p50": 5133.559221489122,
+          "p95": 5158.935459819622,
+          "p99": 5420.1328010845455,
+          "max": 5618.694873992354
+        },
+        "audio_ttfp_ms": {
+          "n": 288,
+          "mean": 4027.63055792578,
+          "p50": 4663.741281518014,
+          "p95": 4777.61634864728,
+          "p99": 5038.637522115604,
+          "max": 5147.685897012707
+        }
+      },
+      "by_document_class": {
+        "H": {
+          "observed": 144,
+          "successful": 144,
+          "ttft_ms": {
+            "n": 144,
+            "mean": 3790.2807005019795,
+            "p50": 4505.395123997005,
+            "p95": 4563.875253169681,
+            "p99": 4801.840863598627,
+            "max": 4808.304030972067
+          },
+          "e2e_ms": {
+            "n": 144,
+            "mean": 4397.773313703106,
+            "p50": 5128.831899521174,
+            "p95": 5148.572770354804,
+            "p99": 5378.50372321147,
+            "max": 5389.915026025847
+          },
+          "audio_ttfp_ms": {
+            "n": 144,
+            "mean": 3966.8156429098517,
+            "p50": 4653.209637501277,
+            "p95": 4774.510593977175,
+            "p99": 5015.375696816482,
+            "max": 5025.020910019521
+          }
+        },
+        "D1\u2013D6": {
+          "observed": 144,
+          "successful": 144,
+          "ttft_ms": {
+            "n": 144,
+            "mean": 3903.7308456119918,
+            "p50": 4514.110444026301,
+            "p95": 4568.37569969648,
+            "p99": 4975.6633726658765,
+            "max": 4983.528638025746
+          },
+          "e2e_ms": {
+            "n": 144,
+            "mean": 4506.976468888348,
+            "p50": 5137.982935004402,
+            "p95": 5164.177963510156,
+            "p99": 5606.212037852383,
+            "max": 5618.694873992354
+          },
+          "audio_ttfp_ms": {
+            "n": 144,
+            "mean": 4088.445472941708,
+            "p50": 4672.576276527252,
+            "p95": 4778.4386776475,
+            "p99": 5137.159913775977,
+            "max": 5147.685897012707
+          }
+        }
+      },
+      "source_valid_rounds": [
+        1,
+        2,
+        3
+      ],
+      "source_tokens_for_valid_rounds": {
+        "local_cache_hit": 1181952.0,
+        "external_kv_transfer": 0.0,
+        "local_compute": 1183608.0
+      },
+      "stage0_native_restore_operations": {},
+      "stage0_preemptions": 0.0,
+      "errors": {},
+      "rounds": [
+        {
+          "round": 1,
+          "file": "8K-local/c32/round-1.json",
+          "requested": 96,
+          "observed": 96,
+          "successful": 96,
+          "elapsed_seconds": 15.642561066953931,
+          "peak_in_flight": 32,
+          "mean_in_flight": 27.315925158285648,
+          "requests_per_second": 6.137102459699333,
+          "source_tokens_valid": true
+        },
+        {
+          "round": 2,
+          "file": "8K-local/c32/round-2.json",
+          "requested": 96,
+          "observed": 96,
+          "successful": 96,
+          "elapsed_seconds": 15.633715422998648,
+          "peak_in_flight": 32,
+          "mean_in_flight": 27.32376727246979,
+          "requests_per_second": 6.140574866725224,
+          "source_tokens_valid": true
+        },
+        {
+          "round": 3,
+          "file": "8K-local/c32/round-3.json",
+          "requested": 96,
+          "observed": 96,
+          "successful": 96,
+          "elapsed_seconds": 15.64994057099102,
+          "peak_in_flight": 32,
+          "mean_in_flight": 27.33831907120809,
+          "requests_per_second": 6.134208597440116,
+          "source_tokens_valid": true
+        }
+      ],
+      "issues": []
+    },
+    {
+      "prefix_tokens": 8192,
+      "mode": "mooncake",
+      "max_concurrency": 1,
+      "status": "ok",
+      "timing_complete": true,
+      "source_accounting_complete": true,
+      "planned": 36,
+      "observed": 36,
+      "successful": 36,
+      "success_rate_of_observed": 1.0,
+      "elapsed_seconds": 15.18891018803697,
+      "requests_per_second": 2.3701502974422866,
+      "peak_in_flight": 1,
+      "mean_in_flight": 0.9999861454677451,
+      "latencies": {
+        "ttft_ms": {
+          "n": 36,
+          "mean": 89.31817811551608,
+          "p50": 86.00722849951126,
+          "p95": 97.99408224353101,
+          "p99": 98.17358657892328,
+          "max": 98.26674504438415
+        },
+        "e2e_ms": {
+          "n": 36,
+          "mean": 421.8370141429154,
+          "p50": 418.06930050370283,
+          "p95": 431.08043298707344,
+          "p99": 431.5710307273548,
+          "max": 431.74754799110815
+        },
+        "audio_ttfp_ms": {
+          "n": 36,
+          "mean": 184.83727474975038,
+          "p50": 180.88233849266544,
+          "p95": 195.88201273290906,
+          "p99": 196.36158322973642,
+          "max": 196.41605898505077
+        }
+      },
+      "by_document_class": {
+        "H": {
+          "observed": 18,
+          "successful": 18,
+          "ttft_ms": {
+            "n": 18,
+            "mean": 88.86302422292323,
+            "p50": 84.4704800110776,
+            "p95": 97.85230704001151,
+            "p99": 97.96399500104599,
+            "max": 97.9919169913046
+          },
+          "e2e_ms": {
+            "n": 18,
+            "mean": 421.4265203303916,
+            "p50": 416.7139669880271,
+            "p95": 431.3188632077072,
+            "p99": 431.66181103442796,
+            "max": 431.74754799110815
+          },
+          "audio_ttfp_ms": {
+            "n": 18,
+            "mean": 184.4856044917833,
+            "p50": 179.72226400161162,
+            "p95": 196.2837607221445,
+            "p99": 196.38959933246952,
+            "max": 196.41605898505077
+          }
+        },
+        "D1\u2013D6": {
+          "observed": 18,
+          "successful": 18,
+          "ttft_ms": {
+            "n": 18,
+            "mean": 89.77333200810891,
+            "p50": 89.19501851778477,
+            "p95": 98.04050305683631,
+            "p99": 98.22149664687458,
+            "max": 98.26674504438415
+          },
+          "e2e_ms": {
+            "n": 18,
+            "mean": 422.2475079554392,
+            "p50": 422.3822264757473,
+            "p95": 430.6936578650493,
+            "p99": 430.83689236664213,
+            "max": 430.87270099204034
+          },
+          "audio_ttfp_ms": {
+            "n": 18,
+            "mean": 185.18894500771745,
+            "p50": 185.17749500460923,
+            "p95": 194.20459758257493,
+            "p99": 195.44562270632014,
+            "max": 195.75587898725644
+          }
+        }
+      },
+      "source_valid_rounds": [
+        1,
+        2,
+        3
+      ],
+      "source_tokens_for_valid_rounds": {
+        "local_cache_hit": 0.0,
+        "external_kv_transfer": 295488.0,
+        "local_compute": 207.0
+      },
+      "stage0_native_restore_operations": {
+        "load_get": {
+          "calls": 36.0,
+          "mean_ms": 39.74773766498806
+        },
+        "hs_get": {
+          "calls": 36.0,
+          "mean_ms": 55.64632477600955
+        },
+        "joint_load": {
+          "calls": 36.0,
+          "mean_ms": 56.40310067004369
+        }
+      },
+      "stage0_preemptions": 0.0,
+      "errors": {},
+      "rounds": [
+        {
+          "round": 1,
+          "file": "8K-mooncake/c1/round-1.json",
+          "requested": 12,
+          "observed": 12,
+          "successful": 12,
+          "elapsed_seconds": 5.076965628017206,
+          "peak_in_flight": 1,
+          "mean_in_flight": 0.9999862655933089,
+          "requests_per_second": 2.3636165535133955,
+          "source_tokens_valid": true
+        },
+        {
+          "round": 2,
+          "file": "8K-mooncake/c1/round-2.json",
+          "requested": 12,
+          "observed": 12,
+          "successful": 12,
+          "elapsed_seconds": 5.029596242005937,
+          "peak_in_flight": 1,
+          "mean_in_flight": 0.9999857564951097,
+          "requests_per_second": 2.385877399020419,
+          "source_tokens_valid": true
+        },
+        {
+          "round": 3,
+          "file": "8K-mooncake/c1/round-3.json",
+          "requested": 12,
+          "observed": 12,
+          "successful": 12,
+          "elapsed_seconds": 5.082348318013828,
+          "peak_in_flight": 1,
+          "mean_in_flight": 0.9999864104047116,
+          "requests_per_second": 2.3611132588979213,
+          "source_tokens_valid": true
+        }
+      ],
+      "issues": []
+    },
+    {
+      "prefix_tokens": 8192,
+      "mode": "mooncake",
+      "max_concurrency": 16,
+      "status": "ok",
+      "timing_complete": true,
+      "source_accounting_complete": true,
+      "planned": 288,
+      "observed": 288,
+      "successful": 288,
+      "success_rate_of_observed": 1.0,
+      "elapsed_seconds": 51.53609900298761,
+      "requests_per_second": 5.588315871236282,
+      "peak_in_flight": 16,
+      "mean_in_flight": 14.951018324228134,
+      "latencies": {
+        "ttft_ms": {
+          "n": 288,
+          "mean": 2127.5978773832726,
+          "p50": 2298.1626715045422,
+          "p95": 2735.942233123933,
+          "p99": 2821.132436525658,
+          "max": 3065.3388029895723
+        },
+        "e2e_ms": {
+          "n": 288,
+          "mean": 2675.2893403406943,
+          "p50": 2845.1336674916092,
+          "p95": 3330.835556911188,
+          "p99": 3395.608476865454,
+          "max": 3654.902823967859
+        },
+        "audio_ttfp_ms": {
+          "n": 288,
+          "mean": 2274.1341159069434,
+          "p50": 2448.885535966838,
+          "p95": 2907.589761994313,
+          "p99": 2999.614400737336,
+          "max": 3222.3464109702036
+        }
+      },
+      "by_document_class": {
+        "H": {
+          "observed": 144,
+          "successful": 144,
+          "ttft_ms": {
+            "n": 144,
+            "mean": 2111.9780966716157,
+            "p50": 2298.1626715045422,
+            "p95": 2739.5136025210377,
+            "p99": 2766.30118020752,
+            "max": 2788.8141630101018
+          },
+          "e2e_ms": {
+            "n": 144,
+            "mean": 2660.75794933325,
+            "p50": 2832.1741554827895,
+            "p95": 3327.1572873403784,
+            "p99": 3362.0202574820723,
+            "max": 3365.4566390323453
+          },
+          "audio_ttfp_ms": {
+            "n": 144,
+            "mean": 2258.750844070164,
+            "p50": 2449.3366529932246,
+            "p95": 2914.8530223115813,
+            "p99": 2934.70675879973,
+            "max": 2974.843532021623
+          }
+        },
+        "D1\u2013D6": {
+          "observed": 144,
+          "successful": 144,
+          "ttft_ms": {
+            "n": 144,
+            "mean": 2143.217658094929,
+            "p50": 2301.741821487667,
+            "p95": 2717.8097808995517,
+            "p99": 3047.066578445374,
+            "max": 3065.3388029895723
+          },
+          "e2e_ms": {
+            "n": 144,
+            "mean": 2689.820731348138,
+            "p50": 2849.476904986659,
+            "p95": 3331.3947461167118,
+            "p99": 3587.550969211733,
+            "max": 3654.902823967859
+          },
+          "audio_ttfp_ms": {
+            "n": 144,
+            "mean": 2289.5173877437223,
+            "p50": 2447.4857009772677,
+            "p95": 2893.9023907470983,
+            "p99": 3189.412532096612,
+            "max": 3222.3464109702036
+          }
+        }
+      },
+      "source_valid_rounds": [
+        1,
+        2,
+        3
+      ],
+      "source_tokens_for_valid_rounds": {
+        "local_cache_hit": 0.0,
+        "external_kv_transfer": 1797552.0,
+        "local_compute": 568008.0
+      },
+      "stage0_native_restore_operations": {
+        "load_get": {
+          "calls": 288.0,
+          "mean_ms": 56.11639643575472
+        },
+        "hs_get": {
+          "calls": 219.0,
+          "mean_ms": 109.80469483369748
+        },
+        "joint_load": {
+          "calls": 219.0,
+          "mean_ms": 117.73974355894936
+        }
+      },
+      "stage0_preemptions": 0.0,
+      "errors": {},
+      "rounds": [
+        {
+          "round": 1,
+          "file": "8K-mooncake/c16/round-1.json",
+          "requested": 96,
+          "observed": 96,
+          "successful": 96,
+          "elapsed_seconds": 15.870944903988857,
+          "peak_in_flight": 16,
+          "mean_in_flight": 14.767503125729977,
+          "requests_per_second": 6.048789191869241,
+          "source_tokens_valid": true
+        },
+        {
+          "round": 2,
+          "file": "8K-mooncake/c16/round-2.json",
+          "requested": 96,
+          "observed": 96,
+          "successful": 96,
+          "elapsed_seconds": 16.991065435984638,
+          "peak_in_flight": 16,
+          "mean_in_flight": 15.146894000202973,
+          "requests_per_second": 5.650028267014132,
+          "source_tokens_valid": true
+        },
+        {
+          "round": 3,
+          "file": "8K-mooncake/c16/round-3.json",
+          "requested": 96,
+          "observed": 96,
+          "successful": 96,
+          "elapsed_seconds": 18.674088663014118,
+          "peak_in_flight": 16,
+          "mean_in_flight": 14.92876412854037,
+          "requests_per_second": 5.140813119846513,
+          "source_tokens_valid": true
+        }
+      ],
+      "issues": []
+    },
+    {
+      "prefix_tokens": 8192,
+      "mode": "mooncake",
+      "max_concurrency": 32,
+      "status": "ok",
+      "timing_complete": true,
+      "source_accounting_complete": true,
+      "planned": 288,
+      "observed": 288,
+      "successful": 288,
+      "success_rate_of_observed": 1.0,
+      "elapsed_seconds": 55.474124843021855,
+      "requests_per_second": 5.191609616464779,
+      "peak_in_flight": 32,
+      "mean_in_flight": 27.372599148841534,
+      "latencies": {
+        "ttft_ms": {
+          "n": 288,
+          "mean": 4736.536259215023,
+          "p50": 5435.992990009254,
+          "p95": 5804.838369824574,
+          "p99": 5981.994182530907,
+          "max": 6053.722401033156
+        },
+        "e2e_ms": {
+          "n": 288,
+          "mean": 5272.363728525508,
+          "p50": 5959.69039449119,
+          "p95": 6378.049887769157,
+          "p99": 6549.82177925529,
+          "max": 6572.284635039978
+        },
+        "audio_ttfp_ms": {
+          "n": 288,
+          "mean": 4896.1414055383,
+          "p50": 5582.851946994197,
+          "p95": 6005.471281168866,
+          "p99": 6169.628504067659,
+          "max": 6226.625242969021
+        }
+      },
+      "by_document_class": {
+        "H": {
+          "observed": 144,
+          "successful": 144,
+          "ttft_ms": {
+            "n": 144,
+            "mean": 4705.559877930176,
+            "p50": 5414.253278489923,
+            "p95": 5801.903582928935,
+            "p99": 5995.990457794396,
+            "max": 6014.180627011228
+          },
+          "e2e_ms": {
+            "n": 144,
+            "mean": 5244.390679034647,
+            "p50": 5950.5553454800975,
+            "p95": 6384.111850312911,
+            "p99": 6549.925498238299,
+            "max": 6555.753204971552
+          },
+          "audio_ttfp_ms": {
+            "n": 144,
+            "mean": 4868.10840269997,
+            "p50": 5576.515556022059,
+            "p95": 6007.190649351105,
+            "p99": 6187.607915546978,
+            "max": 6226.625242969021
+          }
+        },
+        "D1\u2013D6": {
+          "observed": 144,
+          "successful": 144,
+          "ttft_ms": {
+            "n": 144,
+            "mean": 4767.512640499869,
+            "p50": 5451.882766472409,
+            "p95": 5803.817882624571,
+            "p99": 5966.397894543479,
+            "max": 6053.722401033156
+          },
+          "e2e_ms": {
+            "n": 144,
+            "mean": 5300.33677801637,
+            "p50": 5975.135863001924,
+            "p95": 6373.163336812286,
+            "p99": 6524.7526619862765,
+            "max": 6572.284635039978
+          },
+          "audio_ttfp_ms": {
+            "n": 144,
+            "mean": 4924.174408376631,
+            "p50": 5591.279290500097,
+            "p95": 5995.356983030797,
+            "p99": 6138.476601036964,
+            "max": 6211.754652031232
+          }
+        }
+      },
+      "source_valid_rounds": [
+        1,
+        2,
+        3
+      ],
+      "source_tokens_for_valid_rounds": {
+        "local_cache_hit": 0.0,
+        "external_kv_transfer": 1600560.0,
+        "local_compute": 765000.0
+      },
+      "stage0_native_restore_operations": {
+        "load_get": {
+          "calls": 288.0,
+          "mean_ms": 50.36694329666918
+        },
+        "hs_get": {
+          "calls": 195.0,
+          "mean_ms": 119.68836742005526
+        },
+        "joint_load": {
+          "calls": 195.0,
+          "mean_ms": 129.7828323679427
+        }
+      },
+      "stage0_preemptions": 0.0,
+      "errors": {},
+      "rounds": [
+        {
+          "round": 1,
+          "file": "8K-mooncake/c32/round-1.json",
+          "requested": 96,
+          "observed": 96,
+          "successful": 96,
+          "elapsed_seconds": 18.40142063901294,
+          "peak_in_flight": 32,
+          "mean_in_flight": 27.196803643497415,
+          "requests_per_second": 5.2169885077497735,
+          "source_tokens_valid": true
+        },
+        {
+          "round": 2,
+          "file": "8K-mooncake/c32/round-2.json",
+          "requested": 96,
+          "observed": 96,
+          "successful": 96,
+          "elapsed_seconds": 18.477527784009,
+          "peak_in_flight": 32,
+          "mean_in_flight": 27.466009520466873,
+          "requests_per_second": 5.1955002380286635,
+          "source_tokens_valid": true
+        },
+        {
+          "round": 3,
+          "file": "8K-mooncake/c32/round-3.json",
+          "requested": 96,
+          "observed": 96,
+          "successful": 96,
+          "elapsed_seconds": 18.595176419999916,
+          "peak_in_flight": 32,
+          "mean_in_flight": 27.453743541838,
+          "requests_per_second": 5.1626291588579845,
+          "source_tokens_valid": true
+        }
+      ],
+      "issues": []
+    },
+    {
+      "prefix_tokens": 8192,
+      "mode": "two_level",
+      "max_concurrency": 1,
+      "status": "ok",
+      "timing_complete": true,
+      "source_accounting_complete": true,
+      "planned": 36,
+      "observed": 36,
+      "successful": 36,
+      "success_rate_of_observed": 1.0,
+      "elapsed_seconds": 14.198228926979937,
+      "requests_per_second": 2.5355275073492884,
+      "peak_in_flight": 1,
+      "mean_in_flight": 0.9999829864800575,
+      "latencies": {
+        "ttft_ms": {
+          "n": 36,
+          "mean": 59.59703275099552,
+          "p50": 55.825689021730796,
+          "p95": 105.13815352169331,
+          "p99": 107.39394882693887,
+          "max": 107.86176304100081
+        },
+        "e2e_ms": {
+          "n": 36,
+          "mean": 394.2764645277445,
+          "p50": 390.28212148696184,
+          "p95": 439.53111878363416,
+          "p99": 441.8451251287479,
+          "max": 442.9708910174668
+        },
+        "audio_ttfp_ms": {
+          "n": 36,
+          "mean": 157.37471214055807,
+          "p50": 154.1326945007313,
+          "p95": 203.90013954602182,
+          "p99": 206.57363427162636,
+          "max": 207.81648601405323
+        }
+      },
+      "by_document_class": {
+        "H": {
+          "observed": 18,
+          "successful": 18,
+          "ttft_ms": {
+            "n": 18,
+            "mean": 24.413089824116064,
+            "p50": 24.454509490169585,
+            "p95": 25.613126243115403,
+            "p99": 25.921162849408574,
+            "max": 25.998172000981867
+          },
+          "e2e_ms": {
+            "n": 18,
+            "mean": 359.5358383285606,
+            "p50": 359.39158947439864,
+            "p95": 361.5652967535425,
+            "p99": 361.58243612968363,
+            "max": 361.5867209737189
+          },
+          "audio_ttfp_ms": {
+            "n": 18,
+            "mean": 122.48266938452919,
+            "p50": 122.76622100034729,
+            "p95": 124.04038097593002,
+            "p99": 124.09450899227522,
+            "max": 124.10804099636152
+          }
+        },
+        "D1\u2013D6": {
+          "observed": 18,
+          "successful": 18,
+          "ttft_ms": {
+            "n": 18,
+            "mean": 94.78097567787498,
+            "p50": 92.56568498676643,
+            "p95": 106.72564280685037,
+            "p99": 107.63453899417073,
+            "max": 107.86176304100081
+          },
+          "e2e_ms": {
+            "n": 18,
+            "mean": 429.01709072692836,
+            "p50": 426.92497951793484,
+            "p95": 440.23688814486377,
+            "p99": 442.4240904429462,
+            "max": 442.9708910174668
+          },
+          "audio_ttfp_ms": {
+            "n": 18,
+            "mean": 192.26675489658697,
+            "p50": 190.0984439998865,
+            "p95": 204.79813178244513,
+            "p99": 207.2128151677316,
+            "max": 207.81648601405323
+          }
+        }
+      },
+      "source_valid_rounds": [
+        1,
+        2,
+        3
+      ],
+      "source_tokens_for_valid_rounds": {
+        "local_cache_hit": 147744.0,
+        "external_kv_transfer": 147744.0,
+        "local_compute": 207.0
+      },
+      "stage0_native_restore_operations": {
+        "load_get": {
+          "calls": 18.0,
+          "mean_ms": 39.2867125531969
+        },
+        "hs_get": {
+          "calls": 18.0,
+          "mean_ms": 51.37380850242658
+        },
+        "joint_load": {
+          "calls": 18.0,
+          "mean_ms": 62.63412200496532
+        }
+      },
+      "stage0_preemptions": 0.0,
+      "errors": {},
+      "rounds": [
+        {
+          "round": 1,
+          "file": "8K-two_level/c1/round-1.json",
+          "requested": 12,
+          "observed": 12,
+          "successful": 12,
+          "elapsed_seconds": 4.730638924986124,
+          "peak_in_flight": 1,
+          "mean_in_flight": 0.999981926575256,
+          "requests_per_second": 2.536655236276609,
+          "source_tokens_valid": true
+        },
+        {
+          "round": 2,
+          "file": "8K-two_level/c1/round-2.json",
+          "requested": 12,
+          "observed": 12,
+          "successful": 12,
+          "elapsed_seconds": 4.729176198015921,
+          "peak_in_flight": 1,
+          "mean_in_flight": 0.9999838354646171,
+          "requests_per_second": 2.537439819864289,
+          "source_tokens_valid": true
+        },
+        {
+          "round": 3,
+          "file": "8K-two_level/c1/round-3.json",
+          "requested": 12,
+          "observed": 12,
+          "successful": 12,
+          "elapsed_seconds": 4.738413803977892,
+          "peak_in_flight": 1,
+          "mean_in_flight": 0.9999831973162949,
+          "requests_per_second": 2.5324930443867135,
+          "source_tokens_valid": true
+        }
+      ],
+      "issues": []
+    },
+    {
+      "prefix_tokens": 8192,
+      "mode": "two_level",
+      "max_concurrency": 16,
+      "status": "ok",
+      "timing_complete": true,
+      "source_accounting_complete": true,
+      "planned": 288,
+      "observed": 288,
+      "successful": 288,
+      "success_rate_of_observed": 1.0,
+      "elapsed_seconds": 29.71786070498638,
+      "requests_per_second": 9.691141729851244,
+      "peak_in_flight": 16,
+      "mean_in_flight": 15.078618183260794,
+      "latencies": {
+        "ttft_ms": {
+          "n": 288,
+          "mean": 837.7350798378352,
+          "p50": 873.0098785308655,
+          "p95": 1444.9535092688163,
+          "p99": 1580.99589371297,
+          "max": 1816.756388056092
+        },
+        "e2e_ms": {
+          "n": 288,
+          "mean": 1555.8208402069592,
+          "p50": 1583.6612610146403,
+          "p95": 2136.982781047118,
+          "p99": 2426.379005565541,
+          "max": 2457.663611974567
+        },
+        "audio_ttfp_ms": {
+          "n": 288,
+          "mean": 1089.3036266210806,
+          "p50": 1101.1414009844884,
+          "p95": 1663.731645606458,
+          "p99": 1992.972166224499,
+          "max": 2050.9470839751884
+        }
+      },
+      "by_document_class": {
+        "H": {
+          "observed": 144,
+          "successful": 144,
+          "ttft_ms": {
+            "n": 144,
+            "mean": 676.2104507850179,
+            "p50": 653.6820269830059,
+            "p95": 1354.5948476676126,
+            "p99": 1461.85562130413,
+            "max": 1481.5387099515647
+          },
+          "e2e_ms": {
+            "n": 144,
+            "mean": 1449.3587334097053,
+            "p50": 1394.2490690096747,
+            "p95": 2101.597784331534,
+            "p99": 2317.3232288722634,
+            "max": 2426.7293849843554
+          },
+          "audio_ttfp_ms": {
+            "n": 144,
+            "mean": 991.8901351197242,
+            "p50": 962.4083070084453,
+            "p95": 1637.0118482154794,
+            "p99": 1886.7657489195683,
+            "max": 2043.0101309902966
+          }
+        },
+        "D1\u2013D6": {
+          "observed": 144,
+          "successful": 144,
+          "ttft_ms": {
+            "n": 144,
+            "mean": 999.2597088906526,
+            "p50": 1057.3059475282207,
+            "p95": 1510.6255127553595,
+            "p99": 1695.7841885840753,
+            "max": 1816.756388056092
+          },
+          "e2e_ms": {
+            "n": 144,
+            "mean": 1662.2829470042134,
+            "p50": 1693.8549744954798,
+            "p95": 2220.107367035234,
+            "p99": 2436.05858378869,
+            "max": 2457.663611974567
+          },
+          "audio_ttfp_ms": {
+            "n": 144,
+            "mean": 1186.7171181224371,
+            "p50": 1228.9576495240908,
+            "p95": 1676.7450951214414,
+            "p99": 2015.7369268982434,
+            "max": 2050.9470839751884
+          }
+        }
+      },
+      "source_valid_rounds": [
+        1,
+        2,
+        3
+      ],
+      "source_tokens_for_valid_rounds": {
+        "local_cache_hit": 1139792.0,
+        "external_kv_transfer": 1158448.0,
+        "local_compute": 67320.0
+      },
+      "stage0_native_restore_operations": {
+        "load_get": {
+          "calls": 158.0,
+          "mean_ms": 56.07117784078398
+        },
+        "hs_get": {
+          "calls": 148.0,
+          "mean_ms": 98.28771223043519
+        },
+        "joint_load": {
+          "calls": 148.0,
+          "mean_ms": 121.17563003620661
+        }
+      },
+      "stage0_preemptions": 0.0,
+      "errors": {},
+      "rounds": [
+        {
+          "round": 1,
+          "file": "8K-two_level/c16/round-1.json",
+          "requested": 96,
+          "observed": 96,
+          "successful": 96,
+          "elapsed_seconds": 9.97822566900868,
+          "peak_in_flight": 16,
+          "mean_in_flight": 15.256156597557052,
+          "requests_per_second": 9.6209489727383,
+          "source_tokens_valid": true
+        },
+        {
+          "round": 2,
+          "file": "8K-two_level/c16/round-2.json",
+          "requested": 96,
+          "observed": 96,
+          "successful": 96,
+          "elapsed_seconds": 9.908699357009027,
+          "peak_in_flight": 16,
+          "mean_in_flight": 15.057326929131735,
+          "requests_per_second": 9.688456228323584,
+          "source_tokens_valid": true
+        },
+        {
+          "round": 3,
+          "file": "8K-two_level/c16/round-3.json",
+          "requested": 96,
+          "observed": 96,
+          "successful": 96,
+          "elapsed_seconds": 9.830935678968672,
+          "peak_in_flight": 16,
+          "mean_in_flight": 14.919879505923502,
+          "requests_per_second": 9.765092879752318,
+          "source_tokens_valid": true
+        }
+      ],
+      "issues": []
+    },
+    {
+      "prefix_tokens": 8192,
+      "mode": "two_level",
+      "max_concurrency": 32,
+      "status": "ok",
+      "timing_complete": true,
+      "source_accounting_complete": true,
+      "planned": 288,
+      "observed": 288,
+      "successful": 288,
+      "success_rate_of_observed": 1.0,
+      "elapsed_seconds": 27.38312562694773,
+      "requests_per_second": 10.517426093848806,
+      "peak_in_flight": 32,
+      "mean_in_flight": 27.439745067457935,
+      "latencies": {
+        "ttft_ms": {
+          "n": 288,
+          "mean": 1697.8940901857034,
+          "p50": 1733.8223555125296,
+          "p95": 3253.848194365855,
+          "p99": 3670.0000781624112,
+          "max": 3760.844038974028
+        },
+        "e2e_ms": {
+          "n": 288,
+          "mean": 2608.897111288267,
+          "p50": 2485.7624004944228,
+          "p95": 4107.805355836171,
+          "p99": 4303.29313619528,
+          "max": 4389.244791993406
+        },
+        "audio_ttfp_ms": {
+          "n": 288,
+          "mean": 2090.008199633707,
+          "p50": 1961.1809130001348,
+          "p95": 3554.2271860438627,
+          "p99": 3884.4760243664496,
+          "max": 3909.5669960370287
+        }
+      },
+      "by_document_class": {
+        "H": {
+          "observed": 144,
+          "successful": 144,
+          "ttft_ms": {
+            "n": 144,
+            "mean": 1435.833850107479,
+            "p50": 1422.2149084962439,
+            "p95": 2881.6577983874595,
+            "p99": 3214.0821330412286,
+            "max": 3350.7547710323706
+          },
+          "e2e_ms": {
+            "n": 144,
+            "mean": 2502.2098497093893,
+            "p50": 2366.100438986905,
+            "p95": 3939.8734034621157,
+            "p99": 4213.570905597298,
+            "max": 4234.36955397483
+          },
+          "audio_ttfp_ms": {
+            "n": 144,
+            "mean": 1955.600408254314,
+            "p50": 1841.2457349768374,
+            "p95": 3401.7403814475983,
+            "p99": 3705.024905291502,
+            "max": 3748.9925600239076
+          }
+        },
+        "D1\u2013D6": {
+          "observed": 144,
+          "successful": 144,
+          "ttft_ms": {
+            "n": 144,
+            "mean": 1959.9543302639277,
+            "p50": 2018.068861507345,
+            "p95": 3418.849238113034,
+            "p99": 3692.568148682476,
+            "max": 3760.844038974028
+          },
+          "e2e_ms": {
+            "n": 144,
+            "mean": 2715.5843728671443,
+            "p50": 2794.4877895060927,
+            "p95": 4185.7188914495055,
+            "p99": 4366.964264042326,
+            "max": 4389.244791993406
+          },
+          "audio_ttfp_ms": {
+            "n": 144,
+            "mean": 2224.4159910131,
+            "p50": 2225.199231499573,
+            "p95": 3682.4118066346264,
+            "p99": 3891.516963795875,
+            "max": 3909.5669960370287
+          }
+        }
+      },
+      "source_valid_rounds": [
+        1,
+        2,
+        3
+      ],
+      "source_tokens_for_valid_rounds": {
+        "local_cache_hit": 1385472.0,
+        "external_kv_transfer": 871728.0,
+        "local_compute": 108360.0
+      },
+      "stage0_native_restore_operations": {
+        "load_get": {
+          "calls": 130.0,
+          "mean_ms": 51.49848412346238
+        },
+        "hs_get": {
+          "calls": 114.0,
+          "mean_ms": 103.51794794826817
+        },
+        "joint_load": {
+          "calls": 114.0,
+          "mean_ms": 129.57886212531952
+        }
+      },
+      "stage0_preemptions": 0.0,
+      "errors": {},
+      "rounds": [
+        {
+          "round": 1,
+          "file": "8K-two_level/c32/round-1.json",
+          "requested": 96,
+          "observed": 96,
+          "successful": 96,
+          "elapsed_seconds": 8.98488386097597,
+          "peak_in_flight": 32,
+          "mean_in_flight": 26.861124633831597,
+          "requests_per_second": 10.684612231545545,
+          "source_tokens_valid": true
+        },
+        {
+          "round": 2,
+          "file": "8K-two_level/c32/round-2.json",
+          "requested": 96,
+          "observed": 96,
+          "successful": 96,
+          "elapsed_seconds": 8.089296360965818,
+          "peak_in_flight": 32,
+          "mean_in_flight": 27.27495522383186,
+          "requests_per_second": 11.86753404946807,
+          "source_tokens_valid": true
+        },
+        {
+          "round": 3,
+          "file": "8K-two_level/c32/round-3.json",
+          "requested": 96,
+          "observed": 96,
+          "successful": 96,
+          "elapsed_seconds": 10.308945405005943,
+          "peak_in_flight": 32,
+          "mean_in_flight": 28.073357044384,
+          "requests_per_second": 9.312300747405564,
+          "source_tokens_valid": true
+        }
+      ],
+      "issues": []
+    },
+    {
+      "prefix_tokens": 16384,
+      "mode": "off",
+      "max_concurrency": 1,
+      "status": "ok",
+      "timing_complete": true,
+      "source_accounting_complete": true,
+      "planned": 36,
+      "observed": 36,
+      "successful": 36,
+      "success_rate_of_observed": 1.0,
+      "elapsed_seconds": 34.301566908019595,
+      "requests_per_second": 1.0495147378116805,
+      "peak_in_flight": 1,
+      "mean_in_flight": 0.9999932089933339,
+      "latencies": {
+        "ttft_ms": {
+          "n": 36,
+          "mean": 527.4381908352048,
+          "p50": 527.5285434909165,
+          "p95": 530.9793532796903,
+          "p99": 531.9130360265262,
+          "max": 531.9611540180631
+        },
+        "e2e_ms": {
+          "n": 36,
+          "mean": 952.7233365887595,
+          "p50": 952.536835509818,
+          "p95": 956.4198934967862,
+          "p99": 958.1082109769341,
+          "max": 958.7614870397374
+        },
+        "audio_ttfp_ms": {
+          "n": 36,
+          "mean": 710.9857982561355,
+          "p50": 711.3130319921765,
+          "p95": 714.705299003981,
+          "p99": 716.4714873069897,
+          "max": 716.7791380197741
+        }
+      },
+      "by_document_class": {
+        "H": {
+          "observed": 18,
+          "successful": 18,
+          "ttft_ms": {
+            "n": 18,
+            "mean": 527.5277298286609,
+            "p50": 528.0988544982392,
+            "p95": 530.2361760026542,
+            "p99": 530.6055656209355,
+            "max": 530.6979130255058
+          },
+          "e2e_ms": {
+            "n": 18,
+            "mean": 953.0924344985074,
+            "p50": 953.2851719995961,
+            "p95": 956.3565480959369,
+            "p99": 956.7872968217125,
+            "max": 956.8949840031564
+          },
+          "audio_ttfp_ms": {
+            "n": 18,
+            "mean": 711.3057981672076,
+            "p50": 711.6967760084663,
+            "p95": 714.3837113748305,
+            "p99": 715.5968510615639,
+            "max": 715.9001359832473
+          }
+        },
+        "D1\u2013D6": {
+          "observed": 18,
+          "successful": 18,
+          "ttft_ms": {
+            "n": 18,
+            "mean": 527.3486518417485,
+            "p50": 526.8796790041961,
+            "p95": 531.8442960386164,
+            "p99": 531.9377824221738,
+            "max": 531.9611540180631
+          },
+          "e2e_ms": {
+            "n": 18,
+            "mean": 952.3542386790117,
+            "p50": 951.664588006679,
+            "p95": 956.4813212258741,
+            "p99": 958.3054538769647,
+            "max": 958.7614870397374
+          },
+          "audio_ttfp_ms": {
+            "n": 18,
+            "mean": 710.6657983450633,
+            "p50": 710.0981429975946,
+            "p95": 714.6778377122246,
+            "p99": 716.3588779582642,
+            "max": 716.7791380197741
+          }
+        }
+      },
+      "source_valid_rounds": [
+        1,
+        2,
+        3
+      ],
+      "source_tokens_for_valid_rounds": {
+        "local_cache_hit": 0.0,
+        "external_kv_transfer": 0.0,
+        "local_compute": 590613.0
+      },
+      "stage0_native_restore_operations": {},
+      "stage0_preemptions": 0.0,
+      "errors": {},
+      "rounds": [
+        {
+          "round": 1,
+          "file": "16K-off/c1/round-1.json",
+          "requested": 12,
+          "observed": 12,
+          "successful": 12,
+          "elapsed_seconds": 11.418424626986962,
+          "peak_in_flight": 1,
+          "mean_in_flight": 0.99999279207664,
+          "requests_per_second": 1.0509330658135194,
+          "source_tokens_valid": true
+        },
+        {
+          "round": 2,
+          "file": "16K-off/c1/round-2.json",
+          "requested": 12,
+          "observed": 12,
+          "successful": 12,
+          "elapsed_seconds": 11.426050017995294,
+          "peak_in_flight": 1,
+          "mean_in_flight": 0.9999933218489125,
+          "requests_per_second": 1.0502317057163912,
+          "source_tokens_valid": true
+        },
+        {
+          "round": 3,
+          "file": "16K-off/c1/round-3.json",
+          "requested": 12,
+          "observed": 12,
+          "successful": 12,
+          "elapsed_seconds": 11.457092263037339,
+          "peak_in_flight": 1,
+          "mean_in_flight": 0.9999935119531317,
+          "requests_per_second": 1.0473861713337318,
+          "source_tokens_valid": true
+        }
+      ],
+      "issues": []
+    },
+    {
+      "prefix_tokens": 16384,
+      "mode": "off",
+      "max_concurrency": 16,
+      "status": "ok",
+      "timing_complete": true,
+      "source_accounting_complete": true,
+      "planned": 288,
+      "observed": 288,
+      "successful": 288,
+      "success_rate_of_observed": 1.0,
+      "elapsed_seconds": 164.68924048403278,
+      "requests_per_second": 1.7487481219389232,
+      "peak_in_flight": 16,
+      "mean_in_flight": 14.995378804610018,
+      "latencies": {
+        "ttft_ms": {
+          "n": 288,
+          "mean": 7296.783700923091,
+          "p50": 7773.416399519192,
+          "p95": 7964.807531377301,
+          "p99": 8476.99920850631,
+          "max": 9096.840889018495
+        },
+        "e2e_ms": {
+          "n": 288,
+          "mean": 8574.813118477121,
+          "p50": 9040.433387999656,
+          "p95": 9326.447840913897,
+          "p99": 9766.030746620378,
+          "max": 10458.620021992829
+        },
+        "audio_ttfp_ms": {
+          "n": 288,
+          "mean": 7528.927480058175,
+          "p50": 7970.1119835081045,
+          "p95": 8215.241947141476,
+          "p99": 8684.380395123731,
+          "max": 9350.503830006346
+        }
+      },
+      "by_document_class": {
+        "H": {
+          "observed": 144,
+          "successful": 144,
+          "ttft_ms": {
+            "n": 144,
+            "mean": 7247.6627279514405,
+            "p50": 7769.182737509254,
+            "p95": 7964.605640247464,
+            "p99": 8369.731746346806,
+            "max": 8393.756741017569
+          },
+          "e2e_ms": {
+            "n": 144,
+            "mean": 8530.422178971801,
+            "p50": 9039.459298510337,
+            "p95": 9324.293739226414,
+            "p99": 9635.145160500542,
+            "max": 9672.825973015279
+          },
+          "audio_ttfp_ms": {
+            "n": 144,
+            "mean": 7479.714297377844,
+            "p50": 7963.588569022249,
+            "p95": 8213.911100986297,
+            "p99": 8569.253021219629,
+            "max": 8594.91273801541
+          }
+        },
+        "D1\u2013D6": {
+          "observed": 144,
+          "successful": 144,
+          "ttft_ms": {
+            "n": 144,
+            "mean": 7345.904673894741,
+            "p50": 7774.687608500244,
+            "p95": 7966.188174163108,
+            "p99": 9063.119431716623,
+            "max": 9096.840889018495
+          },
+          "e2e_ms": {
+            "n": 144,
+            "mean": 8619.20405798244,
+            "p50": 9040.714430506341,
+            "p95": 9327.110622194596,
+            "p99": 10419.035570202977,
+            "max": 10458.620021992829
+          },
+          "audio_ttfp_ms": {
+            "n": 144,
+            "mean": 7578.140662738507,
+            "p50": 7972.224816010566,
+            "p95": 8217.031805441366,
+            "p99": 9314.693279708736,
+            "max": 9350.503830006346
+          }
+        }
+      },
+      "source_valid_rounds": [
+        1,
+        2,
+        3
+      ],
+      "source_tokens_for_valid_rounds": {
+        "local_cache_hit": 0.0,
+        "external_kv_transfer": 0.0,
+        "local_compute": 4724904.0
+      },
+      "stage0_native_restore_operations": {},
+      "stage0_preemptions": 0.0,
+      "errors": {},
+      "rounds": [
+        {
+          "round": 1,
+          "file": "16K-off/c16/round-1.json",
+          "requested": 96,
+          "observed": 96,
+          "successful": 96,
+          "elapsed_seconds": 54.812299976008944,
+          "peak_in_flight": 16,
+          "mean_in_flight": 14.994564702264144,
+          "requests_per_second": 1.7514317049643728,
+          "source_tokens_valid": true
+        },
+        {
+          "round": 2,
+          "file": "16K-off/c16/round-2.json",
+          "requested": 96,
+          "observed": 96,
+          "successful": 96,
+          "elapsed_seconds": 54.92910207301611,
+          "peak_in_flight": 16,
+          "mean_in_flight": 14.99549217063436,
+          "requests_per_second": 1.7477074333454277,
+          "source_tokens_valid": true
+        },
+        {
+          "round": 3,
+          "file": "16K-off/c16/round-3.json",
+          "requested": 96,
+          "observed": 96,
+          "successful": 96,
+          "elapsed_seconds": 54.947838435007725,
+          "peak_in_flight": 16,
+          "mean_in_flight": 14.996077571461711,
+          "requests_per_second": 1.7471114921754156,
+          "source_tokens_valid": true
+        }
+      ],
+      "issues": []
+    },
+    {
+      "prefix_tokens": 16384,
+      "mode": "off",
+      "max_concurrency": 32,
+      "status": "ok",
+      "timing_complete": true,
+      "source_accounting_complete": true,
+      "planned": 288,
+      "observed": 288,
+      "successful": 288,
+      "success_rate_of_observed": 1.0,
+      "elapsed_seconds": 164.65786018705694,
+      "requests_per_second": 1.7490813962529466,
+      "peak_in_flight": 32,
+      "mean_in_flight": 27.360221078592943,
+      "latencies": {
+        "ttft_ms": {
+          "n": 288,
+          "mean": 14363.958798606189,
+          "p50": 16712.395486974856,
+          "p95": 17012.68795726355,
+          "p99": 17680.991875240576,
+          "max": 18141.78508601617
+        },
+        "e2e_ms": {
+          "n": 288,
+          "mean": 15642.524191250533,
+          "p50": 17982.35632752767,
+          "p95": 18368.32713611948,
+          "p99": 19025.280059602228,
+          "max": 19387.216305010952
+        },
+        "audio_ttfp_ms": {
+          "n": 288,
+          "mean": 14595.82642904368,
+          "p50": 16912.745442503365,
+          "p95": 17261.676276489743,
+          "p99": 17930.23174311907,
+          "max": 18393.0897260434
+        }
+      },
+      "by_document_class": {
+        "H": {
+          "observed": 144,
+          "successful": 144,
+          "ttft_ms": {
+            "n": 144,
+            "mean": 14270.097274496948,
+            "p50": 16712.395486974856,
+            "p95": 17012.531272979686,
+            "p99": 17582.46684550366,
+            "max": 17622.544677986298
+          },
+          "e2e_ms": {
+            "n": 144,
+            "mean": 15552.991839992805,
+            "p50": 17981.045966007514,
+            "p95": 18367.93400561728,
+            "p99": 18936.932739451295,
+            "max": 18981.841849978082
+          },
+          "audio_ttfp_ms": {
+            "n": 144,
+            "mean": 14502.042561979275,
+            "p50": 16912.23491349956,
+            "p95": 17261.762039383757,
+            "p99": 17832.180999388802,
+            "max": 17871.30736396648
+          }
+        },
+        "D1\u2013D6": {
+          "observed": 144,
+          "successful": 144,
+          "ttft_ms": {
+            "n": 144,
+            "mean": 14457.820322715432,
+            "p50": 16712.976277485723,
+            "p95": 17012.875536008505,
+            "p99": 18097.43950398406,
+            "max": 18141.78508601617
+          },
+          "e2e_ms": {
+            "n": 144,
+            "mean": 15732.056542508266,
+            "p50": 17982.87747098948,
+            "p95": 18368.9091975044,
+            "p99": 19342.406569985324,
+            "max": 19387.216305010952
+          },
+          "audio_ttfp_ms": {
+            "n": 144,
+            "mean": 14689.610296108083,
+            "p50": 16913.1435015006,
+            "p95": 17261.25812466489,
+            "p99": 18350.080803287565,
+            "max": 18393.0897260434
+          }
+        }
+      },
+      "source_valid_rounds": [
+        1,
+        2,
+        3
+      ],
+      "source_tokens_for_valid_rounds": {
+        "local_cache_hit": 0.0,
+        "external_kv_transfer": 0.0,
+        "local_compute": 4724904.0
+      },
+      "stage0_native_restore_operations": {},
+      "stage0_preemptions": 0.0,
+      "errors": {},
+      "rounds": [
+        {
+          "round": 1,
+          "file": "16K-off/c32/round-1.json",
+          "requested": 96,
+          "observed": 96,
+          "successful": 96,
+          "elapsed_seconds": 54.824552407022566,
+          "peak_in_flight": 32,
+          "mean_in_flight": 27.357542588707062,
+          "requests_per_second": 1.7510402873385467,
+          "source_tokens_valid": true
+        },
+        {
+          "round": 2,
+          "file": "16K-off/c32/round-2.json",
+          "requested": 96,
+          "observed": 96,
+          "successful": 96,
+          "elapsed_seconds": 54.89708262501517,
+          "peak_in_flight": 32,
+          "mean_in_flight": 27.362330540651,
+          "requests_per_second": 1.748726806773067,
+          "source_tokens_valid": true
+        },
+        {
+          "round": 3,
+          "file": "16K-off/c32/round-3.json",
+          "requested": 96,
+          "observed": 96,
+          "successful": 96,
+          "elapsed_seconds": 54.9362251550192,
+          "peak_in_flight": 32,
+          "mean_in_flight": 27.360786164674792,
+          "requests_per_second": 1.7474808239755628,
+          "source_tokens_valid": true
+        }
+      ],
+      "issues": []
+    },
+    {
+      "prefix_tokens": 16384,
+      "mode": "local",
+      "max_concurrency": 1,
+      "status": "ok",
+      "timing_complete": true,
+      "source_accounting_complete": true,
+      "planned": 36,
+      "observed": 36,
+      "successful": 36,
+      "success_rate_of_observed": 1.0,
+      "elapsed_seconds": 25.59552196599543,
+      "requests_per_second": 1.4064960287907897,
+      "peak_in_flight": 1,
+      "mean_in_flight": 0.9999907437356722,
+      "latencies": {
+        "ttft_ms": {
+          "n": 36,
+          "mean": 290.1465697521214,
+          "p50": 289.9448175157886,
+          "p95": 529.197170981206,
+          "p99": 530.9438503638376,
+          "max": 531.0113919549622
+        },
+        "e2e_ms": {
+          "n": 36,
+          "mean": 710.858647498147,
+          "p50": 710.0102500116918,
+          "p95": 957.3422637040494,
+          "p99": 959.0808547887718,
+          "max": 959.2058300040662
+        },
+        "audio_ttfp_ms": {
+          "n": 36,
+          "mean": 470.1884113035501,
+          "p50": 469.08111998345703,
+          "p95": 715.1630732114427,
+          "p99": 718.1279458396602,
+          "max": 718.6049779993482
+        }
+      },
+      "by_document_class": {
+        "H": {
+          "observed": 18,
+          "successful": 18,
+          "ttft_ms": {
+            "n": 18,
+            "mean": 52.69450850836519,
+            "p50": 52.484160027233884,
+            "p95": 54.44329301244579,
+            "p99": 54.779253805754706,
+            "max": 54.863244004081935
+          },
+          "e2e_ms": {
+            "n": 18,
+            "mean": 467.7801413927227,
+            "p50": 467.84365898929536,
+            "p95": 469.7759368660627,
+            "p99": 470.4841745685553,
+            "max": 470.6612339941785
+          },
+          "audio_ttfp_ms": {
+            "n": 18,
+            "mean": 228.0330167268403,
+            "p50": 228.03943950566463,
+            "p95": 229.32121930643916,
+            "p99": 230.02711502835155,
+            "max": 230.20358895882964
+          }
+        },
+        "D1\u2013D6": {
+          "observed": 18,
+          "successful": 18,
+          "ttft_ms": {
+            "n": 18,
+            "mean": 527.5986309958777,
+            "p50": 527.2161650063936,
+            "p95": 530.8473623765167,
+            "p99": 530.9785860392731,
+            "max": 531.0113919549622
+          },
+          "e2e_ms": {
+            "n": 18,
+            "mean": 953.9371536035711,
+            "p50": 953.6316054873168,
+            "p95": 958.9023187669227,
+            "p99": 959.1451277566375,
+            "max": 959.2058300040662
+          },
+          "audio_ttfp_ms": {
+            "n": 18,
+            "mean": 712.3438058802599,
+            "p50": 712.0268444996327,
+            "p95": 717.4464713258203,
+            "p99": 718.3732766646426,
+            "max": 718.6049779993482
+          }
+        }
+      },
+      "source_valid_rounds": [
+        1,
+        2,
+        3
+      ],
+      "source_tokens_for_valid_rounds": {
+        "local_cache_hit": 295200.0,
+        "external_kv_transfer": 0.0,
+        "local_compute": 295413.0
+      },
+      "stage0_native_restore_operations": {},
+      "stage0_preemptions": 0.0,
+      "errors": {},
+      "rounds": [
+        {
+          "round": 1,
+          "file": "16K-local/c1/round-1.json",
+          "requested": 12,
+          "observed": 12,
+          "successful": 12,
+          "elapsed_seconds": 8.525085045024753,
+          "peak_in_flight": 1,
+          "mean_in_flight": 0.9999903102588173,
+          "requests_per_second": 1.4076105911697867,
+          "source_tokens_valid": true
+        },
+        {
+          "round": 2,
+          "file": "16K-local/c1/round-2.json",
+          "requested": 12,
+          "observed": 12,
+          "successful": 12,
+          "elapsed_seconds": 8.52289721899433,
+          "peak_in_flight": 1,
+          "mean_in_flight": 0.9999911587622929,
+          "requests_per_second": 1.407971924530137,
+          "source_tokens_valid": true
+        },
+        {
+          "round": 3,
+          "file": "16K-local/c1/round-3.json",
+          "requested": 12,
+          "observed": 12,
+          "successful": 12,
+          "elapsed_seconds": 8.547539701976348,
+          "peak_in_flight": 1,
+          "mean_in_flight": 0.999990762243667,
+          "requests_per_second": 1.4039127536576848,
+          "source_tokens_valid": true
+        }
+      ],
+      "issues": []
+    },
+    {
+      "prefix_tokens": 16384,
+      "mode": "local",
+      "max_concurrency": 16,
+      "status": "ok",
+      "timing_complete": true,
+      "source_accounting_complete": true,
+      "planned": 288,
+      "observed": 288,
+      "successful": 288,
+      "success_rate_of_observed": 1.0,
+      "elapsed_seconds": 92.4617798809777,
+      "requests_per_second": 3.1148005194225195,
+      "peak_in_flight": 16,
+      "mean_in_flight": 14.959723165339282,
+      "latencies": {
+        "ttft_ms": {
+          "n": 288,
+          "mean": 3837.734497713528,
+          "p50": 4094.9149715015665,
+          "p95": 4203.1050239893375,
+          "p99": 4527.775288024566,
+          "max": 4952.064943034202
+        },
+        "e2e_ms": {
+          "n": 288,
+          "mean": 4802.679831494566,
+          "p50": 5079.877740499796,
+          "p95": 5174.531142451451,
+          "p99": 5522.30767051922,
+          "max": 5917.260120040737
+        },
+        "audio_ttfp_ms": {
+          "n": 288,
+          "mean": 4142.558930890421,
+          "p50": 4399.020104989177,
+          "p95": 4530.218128772685,
+          "p99": 4843.78558240074,
+          "max": 5280.056882009376
+        }
+      },
+      "by_document_class": {
+        "H": {
+          "observed": 144,
+          "successful": 144,
+          "ttft_ms": {
+            "n": 144,
+            "mean": 3768.5817952579882,
+            "p50": 4087.3970819811802,
+            "p95": 4186.811418729485,
+            "p99": 4442.229126024176,
+            "max": 4469.401112000924
+          },
+          "e2e_ms": {
+            "n": 144,
+            "mean": 4733.2064385106305,
+            "p50": 5056.876470509451,
+            "p95": 5103.86699763767,
+            "p99": 5436.64040667878,
+            "max": 5469.145408947952
+          },
+          "audio_ttfp_ms": {
+            "n": 144,
+            "mean": 4059.5217567105365,
+            "p50": 4377.717172028497,
+            "p95": 4480.320111807669,
+            "p99": 4749.858326850808,
+            "max": 4782.783941947855
+          }
+        },
+        "D1\u2013D6": {
+          "observed": 144,
+          "successful": 144,
+          "ttft_ms": {
+            "n": 144,
+            "mean": 3906.887200169068,
+            "p50": 4106.277696031611,
+            "p95": 4206.571689486736,
+            "p99": 4921.463077411754,
+            "max": 4952.064943034202
+          },
+          "e2e_ms": {
+            "n": 144,
+            "mean": 4872.153224478501,
+            "p50": 5096.533862495562,
+            "p95": 5209.898121102015,
+            "p99": 5885.029491844471,
+            "max": 5917.260120040737
+          },
+          "audio_ttfp_ms": {
+            "n": 144,
+            "mean": 4225.596105070306,
+            "p50": 4415.262316499138,
+            "p95": 4536.143596374313,
+            "p99": 5252.037181898486,
+            "max": 5280.056882009376
+          }
+        }
+      },
+      "source_valid_rounds": [
+        1,
+        2,
+        3
+      ],
+      "source_tokens_for_valid_rounds": {
+        "local_cache_hit": 2361600.0,
+        "external_kv_transfer": 0.0,
+        "local_compute": 2363304.0
+      },
+      "stage0_native_restore_operations": {},
+      "stage0_preemptions": 0.0,
+      "errors": {},
+      "rounds": [
+        {
+          "round": 1,
+          "file": "16K-local/c16/round-1.json",
+          "requested": 96,
+          "observed": 96,
+          "successful": 96,
+          "elapsed_seconds": 30.708194890990853,
+          "peak_in_flight": 16,
+          "mean_in_flight": 14.962665019869045,
+          "requests_per_second": 3.1262013394399943,
+          "source_tokens_valid": true
+        },
+        {
+          "round": 2,
+          "file": "16K-local/c16/round-2.json",
+          "requested": 96,
+          "observed": 96,
+          "successful": 96,
+          "elapsed_seconds": 30.870880939997733,
+          "peak_in_flight": 16,
+          "mean_in_flight": 14.960072646996622,
+          "requests_per_second": 3.109726612162142,
+          "source_tokens_valid": true
+        },
+        {
+          "round": 3,
+          "file": "16K-local/c16/round-3.json",
+          "requested": 96,
+          "observed": 96,
+          "successful": 96,
+          "elapsed_seconds": 30.882704049989115,
+          "peak_in_flight": 16,
+          "mean_in_flight": 14.95644858650993,
+          "requests_per_second": 3.108536086885625,
+          "source_tokens_valid": true
+        }
+      ],
+      "issues": []
+    },
+    {
+      "prefix_tokens": 16384,
+      "mode": "local",
+      "max_concurrency": 32,
+      "status": "ok",
+      "timing_complete": true,
+      "source_accounting_complete": true,
+      "planned": 288,
+      "observed": 288,
+      "successful": 288,
+      "success_rate_of_observed": 1.0,
+      "elapsed_seconds": 92.20180265797535,
+      "requests_per_second": 3.1235831805625587,
+      "peak_in_flight": 32,
+      "mean_in_flight": 27.29201331118131,
+      "latencies": {
+        "ttft_ms": {
+          "n": 288,
+          "mean": 7775.151559539154,
+          "p50": 9139.865370525513,
+          "p95": 9256.264870701125,
+          "p99": 9567.174013420006,
+          "max": 9987.223387986887
+        },
+        "e2e_ms": {
+          "n": 288,
+          "mean": 8737.311561278855,
+          "p50": 10125.826085510198,
+          "p95": 10228.751865192316,
+          "p99": 10556.581554950679,
+          "max": 10993.478529970162
+        },
+        "audio_ttfp_ms": {
+          "n": 288,
+          "mean": 8082.198419633238,
+          "p50": 9446.578945993679,
+          "p95": 9588.68237317074,
+          "p99": 9882.462979040572,
+          "max": 10318.74932901701
+        }
+      },
+      "by_document_class": {
+        "H": {
+          "observed": 144,
+          "successful": 144,
+          "ttft_ms": {
+            "n": 144,
+            "mean": 7656.001733597401,
+            "p50": 9134.938673494617,
+            "p95": 9250.744153436972,
+            "p99": 9493.03519230627,
+            "max": 9507.648316037375
+          },
+          "e2e_ms": {
+            "n": 144,
+            "mean": 8618.369338317683,
+            "p50": 10095.175244990969,
+            "p95": 10156.78310043586,
+            "p99": 10485.85888994101,
+            "max": 10504.097550001461
+          },
+          "audio_ttfp_ms": {
+            "n": 144,
+            "mean": 7950.98411071457,
+            "p50": 9430.430709006032,
+            "p95": 9547.813093455625,
+            "p99": 9785.201461468241,
+            "max": 9801.19512899546
+          }
+        },
+        "D1\u2013D6": {
+          "observed": 144,
+          "successful": 144,
+          "ttft_ms": {
+            "n": 144,
+            "mean": 7894.301385480907,
+            "p50": 9145.490890485235,
+            "p95": 9261.981910120812,
+            "p99": 9971.387448868481,
+            "max": 9987.223387986887
+          },
+          "e2e_ms": {
+            "n": 144,
+            "mean": 8856.253784240027,
+            "p50": 10139.59503249498,
+            "p95": 10241.039985659881,
+            "p99": 10896.914861965342,
+            "max": 10993.478529970162
+          },
+          "audio_ttfp_ms": {
+            "n": 144,
+            "mean": 8213.412728551904,
+            "p50": 9455.698993522674,
+            "p95": 9593.381272332044,
+            "p99": 10300.350454163272,
+            "max": 10318.74932901701
+          }
+        }
+      },
+      "source_valid_rounds": [
+        1,
+        2,
+        3
+      ],
+      "source_tokens_for_valid_rounds": {
+        "local_cache_hit": 2361600.0,
+        "external_kv_transfer": 0.0,
+        "local_compute": 2363304.0
+      },
+      "stage0_native_restore_operations": {},
+      "stage0_preemptions": 0.0,
+      "errors": {},
+      "rounds": [
+        {
+          "round": 1,
+          "file": "16K-local/c32/round-1.json",
+          "requested": 96,
+          "observed": 96,
+          "successful": 96,
+          "elapsed_seconds": 30.72077612596331,
+          "peak_in_flight": 32,
+          "mean_in_flight": 27.291292186657653,
+          "requests_per_second": 3.12492105037889,
+          "source_tokens_valid": true
+        },
+        {
+          "round": 2,
+          "file": "16K-local/c32/round-2.json",
+          "requested": 96,
+          "observed": 96,
+          "successful": 96,
+          "elapsed_seconds": 30.7698482570122,
+          "peak_in_flight": 32,
+          "mean_in_flight": 27.29198376666373,
+          "requests_per_second": 3.1199373879954826,
+          "source_tokens_valid": true
+        },
+        {
+          "round": 3,
+          "file": "16K-local/c32/round-3.json",
+          "requested": 96,
+          "observed": 96,
+          "successful": 96,
+          "elapsed_seconds": 30.71117827499984,
+          "peak_in_flight": 32,
+          "mean_in_flight": 27.292764262029458,
+          "requests_per_second": 3.125897650047115,
+          "source_tokens_valid": true
+        }
+      ],
+      "issues": []
+    },
+    {
+      "prefix_tokens": 16384,
+      "mode": "mooncake",
+      "max_concurrency": 1,
+      "status": "ok",
+      "timing_complete": true,
+      "source_accounting_complete": true,
+      "planned": 36,
+      "observed": 36,
+      "successful": 36,
+      "success_rate_of_observed": 1.0,
+      "elapsed_seconds": 20.43232691299636,
+      "requests_per_second": 1.7619138609759388,
+      "peak_in_flight": 1,
+      "mean_in_flight": 0.9999882738794191,
+      "latencies": {
+        "ttft_ms": {
+          "n": 36,
+          "mean": 153.7890767293801,
+          "p50": 148.3530690020416,
+          "p95": 173.0777495104121,
+          "p99": 174.36063777422532,
+          "max": 174.91716996300966
+        },
+        "e2e_ms": {
+          "n": 36,
+          "mean": 567.4406558423975,
+          "p50": 562.0124200067949,
+          "p95": 588.01062303246,
+          "p99": 589.2107037623646,
+          "max": 589.590298011899
+        },
+        "audio_ttfp_ms": {
+          "n": 36,
+          "mean": 327.9824101482518,
+          "p50": 322.4810025130864,
+          "p95": 348.69689974584617,
+          "p99": 349.7284395096358,
+          "max": 350.15763400588185
+        }
+      },
+      "by_document_class": {
+        "H": {
+          "observed": 18,
+          "successful": 18,
+          "ttft_ms": {
+            "n": 18,
+            "mean": 152.8927340081686,
+            "p50": 148.3530690020416,
+            "p95": 172.58424175379332,
+            "p99": 173.1785107468022,
+            "max": 173.32707799505442
+          },
+          "e2e_ms": {
+            "n": 18,
+            "mean": 566.7636143981427,
+            "p50": 562.1060440025758,
+            "p95": 587.9446070350241,
+            "p99": 588.3935158175882,
+            "max": 588.5057430132292
+          },
+          "audio_ttfp_ms": {
+            "n": 18,
+            "mean": 327.3822137303392,
+            "p50": 322.59632099885494,
+            "p95": 348.665637843078,
+            "p99": 348.8782187819015,
+            "max": 348.9313640166074
+          }
+        },
+        "D1\u2013D6": {
+          "observed": 18,
+          "successful": 18,
+          "ttft_ms": {
+            "n": 18,
+            "mean": 154.68541945059164,
+            "p50": 148.4745215275325,
+            "p95": 173.28301950765308,
+            "p99": 174.59033987193834,
+            "max": 174.91716996300966
+          },
+          "e2e_ms": {
+            "n": 18,
+            "mean": 568.1176972866524,
+            "p50": 561.8953735101968,
+            "p95": 587.1046846936224,
+            "p99": 589.0931753482437,
+            "max": 589.590298011899
+          },
+          "audio_ttfp_ms": {
+            "n": 18,
+            "mean": 328.58260656616443,
+            "p50": 322.3111030238215,
+            "p95": 347.7037885662867,
+            "p99": 349.6668649179628,
+            "max": 350.15763400588185
+          }
+        }
+      },
+      "source_valid_rounds": [
+        1,
+        2,
+        3
+      ],
+      "source_tokens_for_valid_rounds": {
+        "local_cache_hit": 0.0,
+        "external_kv_transfer": 590400.0,
+        "local_compute": 213.0
+      },
+      "stage0_native_restore_operations": {
+        "load_get": {
+          "calls": 36.0,
+          "mean_ms": 78.2512237185276
+        },
+        "hs_get": {
+          "calls": 36.0,
+          "mean_ms": 99.15490341437463
+        },
+        "joint_load": {
+          "calls": 36.0,
+          "mean_ms": 100.04209896821219
+        }
+      },
+      "stage0_preemptions": 0.0,
+      "errors": {},
+      "rounds": [
+        {
+          "round": 1,
+          "file": "16K-mooncake/c1/round-1.json",
+          "requested": 12,
+          "observed": 12,
+          "successful": 12,
+          "elapsed_seconds": 6.813214235997293,
+          "peak_in_flight": 1,
+          "mean_in_flight": 0.9999876934693823,
+          "requests_per_second": 1.7612832334845088,
+          "source_tokens_valid": true
+        },
+        {
+          "round": 2,
+          "file": "16K-mooncake/c1/round-2.json",
+          "requested": 12,
+          "observed": 12,
+          "successful": 12,
+          "elapsed_seconds": 6.815906922973227,
+          "peak_in_flight": 1,
+          "mean_in_flight": 0.9999886828107353,
+          "requests_per_second": 1.7605874222773825,
+          "source_tokens_valid": true
+        },
+        {
+          "round": 3,
+          "file": "16K-mooncake/c1/round-3.json",
+          "requested": 12,
+          "observed": 12,
+          "successful": 12,
+          "elapsed_seconds": 6.803205754025839,
+          "peak_in_flight": 1,
+          "mean_in_flight": 0.9999884454485556,
+          "requests_per_second": 1.7638743312884408,
+          "source_tokens_valid": true
+        }
+      ],
+      "issues": []
+    },
+    {
+      "prefix_tokens": 16384,
+      "mode": "mooncake",
+      "max_concurrency": 16,
+      "status": "ok",
+      "timing_complete": true,
+      "source_accounting_complete": true,
+      "planned": 288,
+      "observed": 288,
+      "successful": 288,
+      "success_rate_of_observed": 1.0,
+      "elapsed_seconds": 90.4347350189928,
+      "requests_per_second": 3.184617060463717,
+      "peak_in_flight": 16,
+      "mean_in_flight": 14.904295075811929,
+      "latencies": {
+        "ttft_ms": {
+          "n": 288,
+          "mean": 3838.924035520702,
+          "p50": 4260.294007515768,
+          "p95": 4995.1045897527365,
+          "p99": 5113.448360858019,
+          "max": 5590.851011977065
+        },
+        "e2e_ms": {
+          "n": 288,
+          "mean": 4679.965944974659,
+          "p50": 5059.631804004312,
+          "p95": 5960.117040851037,
+          "p99": 6093.500448644045,
+          "max": 6541.871057997923
+        },
+        "audio_ttfp_ms": {
+          "n": 288,
+          "mean": 4078.5144469314723,
+          "p50": 4482.686172501417,
+          "p95": 5257.39182815596,
+          "p99": 5386.855185176246,
+          "max": 5838.430726027582
+        }
+      },
+      "by_document_class": {
+        "H": {
+          "observed": 144,
+          "successful": 144,
+          "ttft_ms": {
+            "n": 144,
+            "mean": 3810.4359431531016,
+            "p50": 4257.409556012135,
+            "p95": 4997.34596136841,
+            "p99": 5096.570142146666,
+            "max": 5111.020548967645
+          },
+          "e2e_ms": {
+            "n": 144,
+            "mean": 4654.5093850044295,
+            "p50": 5053.350850503193,
+            "p95": 5958.180599138723,
+            "p99": 6074.911172731081,
+            "max": 6113.334037014283
+          },
+          "audio_ttfp_ms": {
+            "n": 144,
+            "mean": 4051.1128303494643,
+            "p50": 4482.692907011369,
+            "p95": 5243.076989534893,
+            "p99": 5348.105809025001,
+            "max": 5375.342293002177
+          }
+        },
+        "D1\u2013D6": {
+          "observed": 144,
+          "successful": 144,
+          "ttft_ms": {
+            "n": 144,
+            "mean": 3867.412127888302,
+            "p50": 4262.67565600574,
+            "p95": 4980.279416780104,
+            "p99": 5289.507779419653,
+            "max": 5590.851011977065
+          },
+          "e2e_ms": {
+            "n": 144,
+            "mean": 4705.422504944889,
+            "p50": 5109.554227004992,
+            "p95": 5964.465828918037,
+            "p99": 6297.770194502079,
+            "max": 6541.871057997923
+          },
+          "audio_ttfp_ms": {
+            "n": 144,
+            "mean": 4105.91606351348,
+            "p50": 4482.686172501417,
+            "p95": 5258.988585756742,
+            "p99": 5574.809308194671,
+            "max": 5838.430726027582
+          }
+        }
+      },
+      "source_valid_rounds": [
+        1,
+        2,
+        3
+      ],
+      "source_tokens_for_valid_rounds": {
+        "local_cache_hit": 0.0,
+        "external_kv_transfer": 3542400.0,
+        "local_compute": 1182504.0
+      },
+      "stage0_native_restore_operations": {
+        "load_get": {
+          "calls": 288.0,
+          "mean_ms": 113.70380365123209
+        },
+        "hs_get": {
+          "calls": 216.0,
+          "mean_ms": 211.65559837741225
+        },
+        "joint_load": {
+          "calls": 216.0,
+          "mean_ms": 224.71442635583958
+        }
+      },
+      "stage0_preemptions": 0.0,
+      "errors": {},
+      "rounds": [
+        {
+          "round": 1,
+          "file": "16K-mooncake/c16/round-1.json",
+          "requested": 96,
+          "observed": 96,
+          "successful": 96,
+          "elapsed_seconds": 33.66900352999801,
+          "peak_in_flight": 16,
+          "mean_in_flight": 14.935302203022388,
+          "requests_per_second": 2.851287235586496,
+          "source_tokens_valid": true
+        },
+        {
+          "round": 2,
+          "file": "16K-mooncake/c16/round-2.json",
+          "requested": 96,
+          "observed": 96,
+          "successful": 96,
+          "elapsed_seconds": 27.29288257501321,
+          "peak_in_flight": 16,
+          "mean_in_flight": 14.801867345577657,
+          "requests_per_second": 3.517400543388867,
+          "source_tokens_valid": true
+        },
+        {
+          "round": 3,
+          "file": "16K-mooncake/c16/round-3.json",
+          "requested": 96,
+          "observed": 96,
+          "successful": 96,
+          "elapsed_seconds": 29.47284891398158,
+          "peak_in_flight": 16,
+          "mean_in_flight": 14.96372499191258,
+          "requests_per_second": 3.2572351685506287,
+          "source_tokens_valid": true
+        }
+      ],
+      "issues": []
+    },
+    {
+      "prefix_tokens": 16384,
+      "mode": "mooncake",
+      "max_concurrency": 32,
+      "status": "ok",
+      "timing_complete": true,
+      "source_accounting_complete": true,
+      "planned": 288,
+      "observed": 288,
+      "successful": 288,
+      "success_rate_of_observed": 1.0,
+      "elapsed_seconds": 90.36609957902692,
+      "requests_per_second": 3.1870358612539027,
+      "peak_in_flight": 32,
+      "mean_in_flight": 27.432204026368613,
+      "latencies": {
+        "ttft_ms": {
+          "n": 288,
+          "mean": 7772.416430018186,
+          "p50": 8359.584796970012,
+          "p95": 10557.436119229533,
+          "p99": 10814.768048998667,
+          "max": 11105.397542007267
+        },
+        "e2e_ms": {
+          "n": 288,
+          "mean": 8607.314137128924,
+          "p50": 9220.717007498024,
+          "p95": 11526.189134863671,
+          "p99": 11675.331404871538,
+          "max": 11950.268059037626
+        },
+        "audio_ttfp_ms": {
+          "n": 288,
+          "mean": 8018.417356289622,
+          "p50": 8573.769666982116,
+          "p95": 10819.340139746782,
+          "p99": 11206.209066211595,
+          "max": 11507.568644999992
+        }
+      },
+      "by_document_class": {
+        "H": {
+          "observed": 144,
+          "successful": 144,
+          "ttft_ms": {
+            "n": 144,
+            "mean": 7735.53578175011,
+            "p50": 8323.668622499099,
+            "p95": 10548.467267438537,
+            "p99": 10718.23335896537,
+            "max": 10963.279337971471
+          },
+          "e2e_ms": {
+            "n": 144,
+            "mean": 8571.158127458653,
+            "p50": 9208.998677495401,
+            "p95": 11516.185147385113,
+            "p99": 11614.024674060056,
+            "max": 11942.163817002438
+          },
+          "audio_ttfp_ms": {
+            "n": 144,
+            "mean": 7982.561112138986,
+            "p50": 8573.769666982116,
+            "p95": 10817.721611409797,
+            "p99": 11064.482739112571,
+            "max": 11241.022833972238
+          }
+        },
+        "D1\u2013D6": {
+          "observed": 144,
+          "successful": 144,
+          "ttft_ms": {
+            "n": 144,
+            "mean": 7809.297078286262,
+            "p50": 8391.980687505566,
+            "p95": 10558.489061222645,
+            "p99": 10842.673187107428,
+            "max": 11105.397542007267
+          },
+          "e2e_ms": {
+            "n": 144,
+            "mean": 8643.470146799194,
+            "p50": 9235.577389481477,
+            "p95": 11522.058232803829,
+            "p99": 11787.04227769689,
+            "max": 11950.268059037626
+          },
+          "audio_ttfp_ms": {
+            "n": 144,
+            "mean": 8054.273600440259,
+            "p50": 8588.813661510358,
+            "p95": 10813.65536278463,
+            "p99": 11126.547272238528,
+            "max": 11507.568644999992
+          }
+        }
+      },
+      "source_valid_rounds": [
+        1,
+        2,
+        3
+      ],
+      "source_tokens_for_valid_rounds": {
+        "local_cache_hit": 0.0,
+        "external_kv_transfer": 3591600.0,
+        "local_compute": 1133304.0
+      },
+      "stage0_native_restore_operations": {
+        "load_get": {
+          "calls": 288.0,
+          "mean_ms": 114.11219675250726
+        },
+        "hs_get": {
+          "calls": 219.0,
+          "mean_ms": 220.9944547575018
+        },
+        "joint_load": {
+          "calls": 219.0,
+          "mean_ms": 235.46282109776809
+        }
+      },
+      "stage0_preemptions": 0.0,
+      "errors": {},
+      "rounds": [
+        {
+          "round": 1,
+          "file": "16K-mooncake/c32/round-1.json",
+          "requested": 96,
+          "observed": 96,
+          "successful": 96,
+          "elapsed_seconds": 30.857768394052982,
+          "peak_in_flight": 32,
+          "mean_in_flight": 26.805518119814597,
+          "requests_per_second": 3.1110480438534065,
+          "source_tokens_valid": true
+        },
+        {
+          "round": 2,
+          "file": "16K-mooncake/c32/round-2.json",
+          "requested": 96,
+          "observed": 96,
+          "successful": 96,
+          "elapsed_seconds": 25.496708501013927,
+          "peak_in_flight": 32,
+          "mean_in_flight": 28.426642007074122,
+          "requests_per_second": 3.765191887265855,
+          "source_tokens_valid": true
+        },
+        {
+          "round": 3,
+          "file": "16K-mooncake/c32/round-3.json",
+          "requested": 96,
+          "observed": 96,
+          "successful": 96,
+          "elapsed_seconds": 34.01162268396001,
+          "peak_in_flight": 32,
+          "mean_in_flight": 27.25530077150092,
+          "requests_per_second": 2.822564536012976,
+          "source_tokens_valid": true
+        }
+      ],
+      "issues": []
+    },
+    {
+      "prefix_tokens": 16384,
+      "mode": "two_level",
+      "max_concurrency": 1,
+      "status": "ok",
+      "timing_complete": true,
+      "source_accounting_complete": true,
+      "planned": 36,
+      "observed": 36,
+      "successful": 36,
+      "success_rate_of_observed": 1.0,
+      "elapsed_seconds": 19.23717468196992,
+      "requests_per_second": 1.8713766753774437,
+      "peak_in_flight": 1,
+      "mean_in_flight": 0.9999874622496514,
+      "latencies": {
+        "ttft_ms": {
+          "n": 36,
+          "mean": 115.23024577602175,
+          "p50": 105.55271501652896,
+          "p95": 196.85779823339544,
+          "p99": 197.37404569750652,
+          "max": 197.37861602334306
+        },
+        "e2e_ms": {
+          "n": 36,
+          "mean": 534.247659169422,
+          "p50": 525.122017483227,
+          "p95": 617.8252007521223,
+          "p99": 618.7552930758102,
+          "max": 618.9198620268144
+        },
+        "audio_ttfp_ms": {
+          "n": 36,
+          "mean": 292.06026513808564,
+          "p50": 283.78712400444783,
+          "p95": 373.39093175251037,
+          "p99": 374.3119178310735,
+          "max": 374.47436997899786
+        }
+      },
+      "by_document_class": {
+        "H": {
+          "observed": 18,
+          "successful": 18,
+          "ttft_ms": {
+            "n": 18,
+            "mean": 43.759037886047736,
+            "p50": 43.65108750062063,
+            "p95": 45.412373953149654,
+            "p99": 45.527670018491335,
+            "max": 45.556494034826756
+          },
+          "e2e_ms": {
+            "n": 18,
+            "mean": 462.38226594222294,
+            "p50": 463.5281849768944,
+            "p95": 466.4712434314424,
+            "p99": 466.8198222789215,
+            "max": 466.90696699079126
+          },
+          "audio_ttfp_ms": {
+            "n": 18,
+            "mean": 220.32616488286294,
+            "p50": 220.76177748385817,
+            "p95": 223.53685035486706,
+            "p99": 224.05369727523066,
+            "max": 224.18290900532156
+          }
+        },
+        "D1\u2013D6": {
+          "observed": 18,
+          "successful": 18,
+          "ttft_ms": {
+            "n": 18,
+            "mean": 186.70145366599576,
+            "p50": 191.47521746344864,
+            "p95": 197.36751666059718,
+            "p99": 197.37639615079388,
+            "max": 197.37861602334306
+          },
+          "e2e_ms": {
+            "n": 18,
+            "mean": 606.1130523966211,
+            "p50": 611.5578075114172,
+            "p95": 618.5201945743756,
+            "p99": 618.8399285363266,
+            "max": 618.9198620268144
+          },
+          "audio_ttfp_ms": {
+            "n": 18,
+            "mean": 363.7943653933083,
+            "p50": 368.9487969968468,
+            "p95": 374.07984333403874,
+            "p99": 374.39546465000603,
+            "max": 374.47436997899786
+          }
+        }
+      },
+      "source_valid_rounds": [
+        1,
+        2,
+        3
+      ],
+      "source_tokens_for_valid_rounds": {
+        "local_cache_hit": 295200.0,
+        "external_kv_transfer": 295200.0,
+        "local_compute": 213.0
+      },
+      "stage0_native_restore_operations": {
+        "load_get": {
+          "calls": 18.0,
+          "mean_ms": 77.93602139766638
+        },
+        "hs_get": {
+          "calls": 18.0,
+          "mean_ms": 111.12220037870833
+        },
+        "joint_load": {
+          "calls": 18.0,
+          "mean_ms": 131.44610482979462
+        }
+      },
+      "stage0_preemptions": 0.0,
+      "errors": {},
+      "rounds": [
+        {
+          "round": 1,
+          "file": "16K-two_level/c1/round-1.json",
+          "requested": 12,
+          "observed": 12,
+          "successful": 12,
+          "elapsed_seconds": 6.336665130977053,
+          "peak_in_flight": 1,
+          "mean_in_flight": 0.9999873561447543,
+          "requests_per_second": 1.8937405957176903,
+          "source_tokens_valid": true
+        },
+        {
+          "round": 2,
+          "file": "16K-two_level/c1/round-2.json",
+          "requested": 12,
+          "observed": 12,
+          "successful": 12,
+          "elapsed_seconds": 6.461440126004163,
+          "peak_in_flight": 1,
+          "mean_in_flight": 0.9999876532223002,
+          "requests_per_second": 1.857171120677234,
+          "source_tokens_valid": true
+        },
+        {
+          "round": 3,
+          "file": "16K-two_level/c1/round-3.json",
+          "requested": 12,
+          "observed": 12,
+          "successful": 12,
+          "elapsed_seconds": 6.439069424988702,
+          "peak_in_flight": 1,
+          "mean_in_flight": 0.9999873750309716,
+          "requests_per_second": 1.8636233293945352,
+          "source_tokens_valid": true
+        }
+      ],
+      "issues": []
+    },
+    {
+      "prefix_tokens": 16384,
+      "mode": "two_level",
+      "max_concurrency": 16,
+      "status": "ok",
+      "timing_complete": true,
+      "source_accounting_complete": true,
+      "planned": 288,
+      "observed": 288,
+      "successful": 288,
+      "success_rate_of_observed": 1.0,
+      "elapsed_seconds": 47.92994845606154,
+      "requests_per_second": 6.00876924088529,
+      "peak_in_flight": 16,
+      "mean_in_flight": 15.230192996058545,
+      "latencies": {
+        "ttft_ms": {
+          "n": 288,
+          "mean": 1266.1927648587152,
+          "p50": 1127.2119834902696,
+          "p95": 2538.544158899458,
+          "p99": 2991.4073143189307,
+          "max": 3531.209252018016
+        },
+        "e2e_ms": {
+          "n": 288,
+          "mean": 2534.5589716404597,
+          "p50": 2524.2363849829417,
+          "p95": 4016.7955120443366,
+          "p99": 4348.5367496393155,
+          "max": 4542.382985004224
+        },
+        "audio_ttfp_ms": {
+          "n": 288,
+          "mean": 1880.710106784641,
+          "p50": 1898.5546159674414,
+          "p95": 3189.6763677883428,
+          "p99": 3584.0066789434054,
+          "max": 3792.0813899836503
+        }
+      },
+      "by_document_class": {
+        "H": {
+          "observed": 144,
+          "successful": 144,
+          "ttft_ms": {
+            "n": 144,
+            "mean": 1028.0842772998667,
+            "p50": 980.0498354888987,
+            "p95": 2228.5625975200674,
+            "p99": 2395.055860267603,
+            "max": 2402.077552047558
+          },
+          "e2e_ms": {
+            "n": 144,
+            "mean": 2473.25906286561,
+            "p50": 2442.5482349761296,
+            "p95": 4033.877326178481,
+            "p99": 4197.817630243953,
+            "max": 4352.3154180147685
+          },
+          "audio_ttfp_ms": {
+            "n": 144,
+            "mean": 1807.4755038392645,
+            "p50": 1788.9689010044094,
+            "p95": 3119.2693640477955,
+            "p99": 3424.373959140503,
+            "max": 3509.639185969718
+          }
+        },
+        "D1\u2013D6": {
+          "observed": 144,
+          "successful": 144,
+          "ttft_ms": {
+            "n": 144,
+            "mean": 1504.3012524175638,
+            "p50": 1526.8570085172541,
+            "p95": 2680.4785578424344,
+            "p99": 3037.5571124092676,
+            "max": 3531.209252018016
+          },
+          "e2e_ms": {
+            "n": 144,
+            "mean": 2595.8588804153096,
+            "p50": 2588.6959439958446,
+            "p95": 3973.928589536808,
+            "p99": 4352.424115710892,
+            "max": 4542.382985004224
+          },
+          "audio_ttfp_ms": {
+            "n": 144,
+            "mean": 1953.9447097300176,
+            "p50": 2011.0279170039576,
+            "p95": 3277.3578490538052,
+            "p99": 3720.000974219874,
+            "max": 3792.0813899836503
+          }
+        }
+      },
+      "source_valid_rounds": [
+        1,
+        2,
+        3
+      ],
+      "source_tokens_for_valid_rounds": {
+        "local_cache_hit": 2589104.0,
+        "external_kv_transfer": 1838896.0,
+        "local_compute": 296904.0
+      },
+      "stage0_native_restore_operations": {
+        "load_get": {
+          "calls": 141.0,
+          "mean_ms": 102.37221414196893
+        },
+        "hs_get": {
+          "calls": 121.0,
+          "mean_ms": 187.14535176948345
+        },
+        "joint_load": {
+          "calls": 121.0,
+          "mean_ms": 228.04085934276824
+        }
+      },
+      "stage0_preemptions": 0.0,
+      "errors": {},
+      "rounds": [
+        {
+          "round": 1,
+          "file": "16K-two_level/c16/round-1.json",
+          "requested": 96,
+          "observed": 96,
+          "successful": 96,
+          "elapsed_seconds": 16.096191875985824,
+          "peak_in_flight": 16,
+          "mean_in_flight": 15.321820805937811,
+          "requests_per_second": 5.964143614815129,
+          "source_tokens_valid": true
+        },
+        {
+          "round": 2,
+          "file": "16K-two_level/c16/round-2.json",
+          "requested": 96,
+          "observed": 96,
+          "successful": 96,
+          "elapsed_seconds": 16.909923406026792,
+          "peak_in_flight": 16,
+          "mean_in_flight": 15.486706873882445,
+          "requests_per_second": 5.677139848296714,
+          "source_tokens_valid": true
+        },
+        {
+          "round": 3,
+          "file": "16K-two_level/c16/round-3.json",
+          "requested": 96,
+          "observed": 96,
+          "successful": 96,
+          "elapsed_seconds": 14.923833174048923,
+          "peak_in_flight": 16,
+          "mean_in_flight": 14.840716058880943,
+          "requests_per_second": 6.432663705121989,
+          "source_tokens_valid": true
+        }
+      ],
+      "issues": []
+    },
+    {
+      "prefix_tokens": 16384,
+      "mode": "two_level",
+      "max_concurrency": 32,
+      "status": "ok",
+      "timing_complete": true,
+      "source_accounting_complete": true,
+      "planned": 288,
+      "observed": 288,
+      "successful": 288,
+      "success_rate_of_observed": 1.0,
+      "elapsed_seconds": 39.23780345101841,
+      "requests_per_second": 7.339860406801773,
+      "peak_in_flight": 32,
+      "mean_in_flight": 29.022588735305852,
+      "latencies": {
+        "ttft_ms": {
+          "n": 288,
+          "mean": 2033.5076969517509,
+          "p50": 2232.0372844988015,
+          "p95": 3987.97288747155,
+          "p99": 4408.833570210262,
+          "max": 4607.315738976467
+        },
+        "e2e_ms": {
+          "n": 288,
+          "mean": 3954.007485964515,
+          "p50": 4150.585448514903,
+          "p95": 6144.134215067606,
+          "p99": 6249.02004069183,
+          "max": 6371.097298979294
+        },
+        "audio_ttfp_ms": {
+          "n": 288,
+          "mean": 2890.632274403591,
+          "p50": 3026.012222515419,
+          "p95": 4864.330140771923,
+          "p99": 5267.074070314992,
+          "max": 5470.479579002131
+        }
+      },
+      "by_document_class": {
+        "H": {
+          "observed": 144,
+          "successful": 144,
+          "ttft_ms": {
+            "n": 144,
+            "mean": 1739.5058827464204,
+            "p50": 1792.841855000006,
+            "p95": 3192.7476976736216,
+            "p99": 3351.5955911111078,
+            "max": 3464.192341954913
+          },
+          "e2e_ms": {
+            "n": 144,
+            "mean": 4038.8233198395433,
+            "p50": 4165.201668482041,
+            "p95": 6101.9937544479035,
+            "p99": 6172.81706775655,
+            "max": 6200.232225004584
+          },
+          "audio_ttfp_ms": {
+            "n": 144,
+            "mean": 2794.778127442745,
+            "p50": 2970.9911055106204,
+            "p95": 4543.79181813565,
+            "p99": 4701.349880674969,
+            "max": 4916.180852975231
+          }
+        },
+        "D1\u2013D6": {
+          "observed": 144,
+          "successful": 144,
+          "ttft_ms": {
+            "n": 144,
+            "mean": 2327.5095111570813,
+            "p50": 2454.475687991362,
+            "p95": 4307.9142581817,
+            "p99": 4535.760368690826,
+            "max": 4607.315738976467
+          },
+          "e2e_ms": {
+            "n": 144,
+            "mean": 3869.1916520894865,
+            "p50": 3965.6883444986306,
+            "p95": 6153.239047905663,
+            "p99": 6269.480135214399,
+            "max": 6371.097298979294
+          },
+          "audio_ttfp_ms": {
+            "n": 144,
+            "mean": 2986.4864213644373,
+            "p50": 3210.3548275190406,
+            "p95": 5221.383578426321,
+            "p99": 5465.485469647683,
+            "max": 5470.479579002131
+          }
+        }
+      },
+      "source_valid_rounds": [
+        1,
+        2,
+        3
+      ],
+      "source_tokens_for_valid_rounds": {
+        "local_cache_hit": 3012896.0,
+        "external_kv_transfer": 1611904.0,
+        "local_compute": 100104.0
+      },
+      "stage0_native_restore_operations": {
+        "load_get": {
+          "calls": 113.0,
+          "mean_ms": 112.55810701852846
+        },
+        "hs_get": {
+          "calls": 105.0,
+          "mean_ms": 205.49061263057715
+        },
+        "joint_load": {
+          "calls": 105.0,
+          "mean_ms": 251.72246364776842
+        }
+      },
+      "stage0_preemptions": 0.0,
+      "errors": {},
+      "rounds": [
+        {
+          "round": 1,
+          "file": "16K-two_level/c32/round-1.json",
+          "requested": 96,
+          "observed": 96,
+          "successful": 96,
+          "elapsed_seconds": 12.767602115985937,
+          "peak_in_flight": 32,
+          "mean_in_flight": 29.564985432087372,
+          "requests_per_second": 7.519031305009203,
+          "source_tokens_valid": true
+        },
+        {
+          "round": 2,
+          "file": "16K-two_level/c32/round-2.json",
+          "requested": 96,
+          "observed": 96,
+          "successful": 96,
+          "elapsed_seconds": 12.861299096024595,
+          "peak_in_flight": 32,
+          "mean_in_flight": 30.151361825251005,
+          "requests_per_second": 7.464253749426715,
+          "source_tokens_valid": true
+        },
+        {
+          "round": 3,
+          "file": "16K-two_level/c32/round-3.json",
+          "requested": 96,
+          "observed": 96,
+          "successful": 96,
+          "elapsed_seconds": 13.608902239007875,
+          "peak_in_flight": 32,
+          "mean_in_flight": 27.446958816134416,
+          "requests_per_second": 7.054206012651807,
+          "source_tokens_valid": true
+        }
+      ],
+      "issues": []
+    }
+  ],
+  "file_issues": [],
+  "method": "Throughput uses completed successful requests divided by total timed round wall time. P50, P95 and P99 use linear interpolation over successful individual requests pooled across rounds. E2E is the full streamed text and audio response time. H and D labels identify documents; cache-source token counts are stage-wide."
+}

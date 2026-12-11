@@ -1,0 +1,21 @@
+base_config: /tmp/pr10491-conc-37234831.YgimQR/omni-2b24e7c25/vllm_omni/deploy/qwen3_omni_moe.yaml
+stages:
+- block_size: 16
+  enable_prefix_caching: false
+  env:
+    VLLM_KV_CACHE_LAYOUT: BLNHC
+  gpu_memory_utilization: 0.85
+  max_model_len: 8736
+  max_num_batched_tokens: 2048
+  num_gpu_blocks_override: 2048
+  stage_id: 0
+- default_sampling_params:
+    max_tokens: 48
+    seed: 42
+    temperature: 0.0
+    top_k: -1
+    top_p: 1.0
+  enable_prefix_caching: false
+  stage_id: 1
+  subtalker_sampling_params:
+    do_sample: false

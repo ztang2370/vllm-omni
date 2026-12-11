@@ -1,0 +1,1 @@
+hs-store exit=0

@@ -1,0 +1,57 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-9.1.0, pluggy-1.7.0 -- /tmp/pr10491-acc035-37412590.gWK3Ji/venv/bin/python
+rootdir: /tmp/pr10491-acc035-37412590.gWK3Ji/head
+configfile: pyproject.toml
+plugins: platformdirs-4.14.10, anyio-4.16.0, xdist-3.8.0, asyncio-1.4.0, shard-0.1.2, mock-3.14.0
+asyncio: mode=Mode.AUTO, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loop_scope=function
+collecting ... collected 8 items
+Running 8 items in this shard: tests/model_executor/models/qwen3_omni/test_qwen3_omni_code2wav_cudnn.py::test_dtype_policy_matches_reference_with_cuda_graph[False-dtype0], tests/model_executor/models/qwen3_omni/test_qwen3_omni_code2wav_cudnn.py::test_dtype_policy_matches_reference_with_cuda_graph[False-dtype1], tests/model_executor/models/qwen3_omni/test_qwen3_omni_code2wav_cudnn.py::test_dtype_policy_matches_reference_with_cuda_graph[True-dtype0], tests/model_executor/models/qwen3_omni/test_qwen3_omni_code2wav_cudnn.py::test_dtype_policy_matches_reference_with_cuda_graph[True-dtype1], tests/model_executor/models/qwen3_omni/test_qwen3_omni_code2wav_cudnn.py::test_autotuned_codec_graph_replay_restores_flags, tests/model_executor/models/qwen3_omni/test_qwen3_omni_code2wav_cudnn.py::test_codec_failure_restores_cudnn_settings[False], tests/model_executor/models/qwen3_omni/test_qwen3_omni_code2wav_cudnn.py::test_codec_failure_restores_cudnn_settings[True], tests/model_executor/models/qwen3_omni/test_qwen3_omni_code2wav_cudnn.py::test_batch_invariant_codec_skips_cudnn_search
+
+tests/model_executor/models/qwen3_omni/test_qwen3_omni_code2wav_cudnn.py::test_dtype_policy_matches_reference_with_cuda_graph[False-dtype0] PASSED [ 12%]
+tests/model_executor/models/qwen3_omni/test_qwen3_omni_code2wav_cudnn.py::test_dtype_policy_matches_reference_with_cuda_graph[False-dtype1] PASSED [ 25%]
+tests/model_executor/models/qwen3_omni/test_qwen3_omni_code2wav_cudnn.py::test_dtype_policy_matches_reference_with_cuda_graph[True-dtype0] PASSED [ 37%]
+tests/model_executor/models/qwen3_omni/test_qwen3_omni_code2wav_cudnn.py::test_dtype_policy_matches_reference_with_cuda_graph[True-dtype1] PASSED [ 50%]
+tests/model_executor/models/qwen3_omni/test_qwen3_omni_code2wav_cudnn.py::test_autotuned_codec_graph_replay_restores_flags PASSED [ 62%]
+tests/model_executor/models/qwen3_omni/test_qwen3_omni_code2wav_cudnn.py::test_codec_failure_restores_cudnn_settings[False] PASSED [ 75%]
+tests/model_executor/models/qwen3_omni/test_qwen3_omni_code2wav_cudnn.py::test_codec_failure_restores_cudnn_settings[True] PASSED [ 87%]
+tests/model_executor/models/qwen3_omni/test_qwen3_omni_code2wav_cudnn.py::test_batch_invariant_codec_skips_cudnn_search PASSED [100%]
+
+==================================== PASSES ====================================
+______ test_dtype_policy_matches_reference_with_cuda_graph[False-dtype0] _______
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_dtype_policy_matches_reference_with_cuda_graph[False-dtype0]
+______ test_dtype_policy_matches_reference_with_cuda_graph[False-dtype1] _______
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_dtype_policy_matches_reference_with_cuda_graph[False-dtype1]
+_______ test_dtype_policy_matches_reference_with_cuda_graph[True-dtype0] _______
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_dtype_policy_matches_reference_with_cuda_graph[True-dtype0]
+------------------------------ Captured log call -------------------------------
+WARNING  vllm_omni.model_executor.models.qwen3_omni.qwen3_omni_code2wav:qwen3_omni_code2wav.py:281 Using float32 for Qwen3-Omni Code2Wav to avoid incorrect cuDNN 9.20.0 low-precision Conv1d results on SM103. This increases decoder memory use. This fallback applies only to cuDNN 9.20.0. Set codec_cudnn_fp32_fallback=false in connector extra to retain the requested dtype.
+_______ test_dtype_policy_matches_reference_with_cuda_graph[True-dtype1] _______
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_dtype_policy_matches_reference_with_cuda_graph[True-dtype1]
+_______________ test_autotuned_codec_graph_replay_restores_flags _______________
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_autotuned_codec_graph_replay_restores_flags
+______________ test_codec_failure_restores_cudnn_settings[False] _______________
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_codec_failure_restores_cudnn_settings[False]
+_______________ test_codec_failure_restores_cudnn_settings[True] _______________
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_codec_failure_restores_cudnn_settings[True]
+________________ test_batch_invariant_codec_skips_cudnn_search _________________
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_batch_invariant_codec_skips_cudnn_search
+- generated xml file: /scratch/user/pr10491-retest-20261203/v035-20261209/jobs/37412590/cudnn-gpu/junit.xml -
+--- Running Summary
+=========================== short test summary info ============================
+PASSED tests/model_executor/models/qwen3_omni/test_qwen3_omni_code2wav_cudnn.py::test_dtype_policy_matches_reference_with_cuda_graph[False-dtype0]
+PASSED tests/model_executor/models/qwen3_omni/test_qwen3_omni_code2wav_cudnn.py::test_dtype_policy_matches_reference_with_cuda_graph[False-dtype1]
+PASSED tests/model_executor/models/qwen3_omni/test_qwen3_omni_code2wav_cudnn.py::test_dtype_policy_matches_reference_with_cuda_graph[True-dtype0]
+PASSED tests/model_executor/models/qwen3_omni/test_qwen3_omni_code2wav_cudnn.py::test_dtype_policy_matches_reference_with_cuda_graph[True-dtype1]
+PASSED tests/model_executor/models/qwen3_omni/test_qwen3_omni_code2wav_cudnn.py::test_autotuned_codec_graph_replay_restores_flags
+PASSED tests/model_executor/models/qwen3_omni/test_qwen3_omni_code2wav_cudnn.py::test_codec_failure_restores_cudnn_settings[False]
+PASSED tests/model_executor/models/qwen3_omni/test_qwen3_omni_code2wav_cudnn.py::test_codec_failure_restores_cudnn_settings[True]
+PASSED tests/model_executor/models/qwen3_omni/test_qwen3_omni_code2wav_cudnn.py::test_batch_invariant_codec_skips_cudnn_search
+============================== 8 passed in 3.93s ===============================

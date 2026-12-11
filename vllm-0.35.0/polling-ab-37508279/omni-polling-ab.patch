@@ -1,0 +1,80 @@
+--- a/vllm_omni/distributed/kv_transfer/mooncake/connector.py	2026-12-10 18:08:36
++++ b/vllm_omni/distributed/kv_transfer/mooncake/connector.py	2026-12-10 18:08:58
+@@ -346,6 +346,14 @@
+ class OmniMooncakeStoreConnector(MooncakeStoreConnector):
+     """Opt-in TP=1 full-attention adapter. All reads precede computation."""
+ 
++    @property
++    def supports_transfer_polling(self) -> bool:
++        # PR10491 A/B experiment only: PR10491_KV_POLLING=0 restores vLLM 0.34's
++        # once-per-step transfer reporting for this connector.
++        polls = os.environ.get("PR10491_KV_POLLING") != "0" and super().supports_transfer_polling
++        logger.warning("PR10491-POLLING supports_transfer_polling=%s", polls)
++        return polls
++
+     def __init__(
+         self, vllm_config: VllmConfig, role: KVConnectorRole, kv_cache_config: KVCacheConfig | None = None
+     ) -> None:
+@@ -877,6 +885,12 @@
+     def start_load_kv(self, forward_context: ForwardContext, **kwargs: Any) -> None:
+         metadata = cast(JointMetadata, self._get_connector_metadata())
+         with self._lock:
++            # PR10491 A/B experiment only: per-step admission record.
++            log_admission = os.environ.get("PR10491_LOG_ADMISSION") == "1"
++            step_reads_before = len(self._reads)
++            step_memory_before = self._memory_used()
++            step_started = step_rejected = 0
++            step_reasons: list[str] = []
+             by_token = {a.token: a for a in self._attempts.values()}
+             for req in metadata.requests:
+                 spec = req.load_spec
+@@ -898,13 +912,34 @@
+                     len(self._reads) >= self.settings.max_pending_transfers
+                     or self._memory_used() + reserve > self.settings.max_hs_bytes
+                 ):
++                    if log_admission:
++                        step_reasons.append(
++                            "count"
++                            if len(self._reads) >= self.settings.max_pending_transfers
++                            else f"memory({self._reserved_bytes >> 20}+"
++                            f"{(self._memory_used() - self._reserved_bytes) >> 20}+{reserve >> 20}MiB)"
++                        )
++                    step_rejected += 1
+                     pending.fail("rejected")
+                     pending.reserved_bytes = 0
+                 else:
++                    step_started += 1
+                     self._reserved_bytes += reserve
+                     assert self._read_executor is not None
+                     pending.future = self._read_executor.submit(self._read_hs, attempt, tokens)
+                 self._reads[attempt.token] = pending
++            if log_admission and (step_started or step_rejected):
++                logger.warning(
++                    "PR10491-ADMIT t=%.4f started=%d rejected=%d reads_before=%d memory_before_mib=%d "
++                    "budget_mib=%d reasons=%s",
++                    time.monotonic(),
++                    step_started,
++                    step_rejected,
++                    step_reads_before,
++                    step_memory_before >> 20,
++                    self.settings.max_hs_bytes >> 20,
++                    ",".join(step_reasons) or "-",
++                )
+         # Even an HS admission failure drains the native KV operation before
+         # allowing the scheduler to free its destination blocks.
+         super().start_load_kv(forward_context, **kwargs)
+@@ -984,6 +1019,14 @@
+                         self._record_load(pending, "cancelled")
+                 if not pending.completion_reported and (current is None or current.token == token):
+                     finished.add(attempt.req_id)
++                if os.environ.get("PR10491_LOG_ADMISSION") == "1":
++                    # PR10491 A/B experiment only: admission to retirement.
++                    logger.warning(
++                        "PR10491-RETIRE t=%.4f held_ms=%.1f failed=%s",
++                        time.monotonic(),
++                        1000 * (time.monotonic() - pending.deadline + self.settings.load_timeout_seconds),
++                        pending.failed,
++                    )
+                 del self._reads[token]
+         with self._lock:
+             for future, save in list(self._saves.items()):

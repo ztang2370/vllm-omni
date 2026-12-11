@@ -1,0 +1,28 @@
+base_config: /tmp/pr10491-abpoll-37508279.p8UFgq/omni-d9dfb7a0b/vllm_omni/deploy/qwen3_omni_moe.yaml
+stages:
+- block_size: 16
+  enable_prefix_caching: false
+  env:
+    VLLM_KV_CACHE_LAYOUT: BLNHC
+  gpu_memory_utilization: 0.85
+  max_model_len: 16928
+  max_num_batched_tokens: 2048
+  num_gpu_blocks_override: 4096
+  omni_kv_config:
+    kv_store_config:
+      mooncake_config:
+        config_file: /tmp/pr10491-abpoll-37508279.p8UFgq/nopoll/16K-mooncake/store.json
+        max_hs_bytes: 1073741824
+        model_revision: 26291f793822fb6be9555850f06dfe95f2d7e695
+        namespace: multilayer-014d8ab89f734171b8c59a97b9b60269
+  stage_id: 0
+- default_sampling_params:
+    max_tokens: 48
+    seed: 42
+    temperature: 0.0
+    top_k: -1
+    top_p: 1.0
+  enable_prefix_caching: false
+  stage_id: 1
+  subtalker_sampling_params:
+    do_sample: false

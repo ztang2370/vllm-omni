@@ -1,0 +1,91 @@
+head=d9dfb7a0bc3bf33585b951181d4e40845726c588
+W1209 22:27:07.578000 1199492 /scratch/user/pr10491-retest-20261203/runtime-035/venv/lib/python3.12/site-packages/torch/utils/cpp_extension.py:183] No CUDA runtime is found, using CUDA_HOME='/usr/local/cuda'
+Failed to import from vllm._C: ModuleNotFoundError("No module named 'vllm._C'")
+torch 2.14.0+cu132 vllm 0.35.0 mooncake 0.3.14 omni /tmp/pr10491-cpu035-37410783.TRskDV/head/vllm_omni/__init__.py
+== ruff 0.14.10 on 27 files changed against main
+All checks passed!
+27 files already formatted
+== ruff 0.17.4 on 27 files changed against main
+All checks passed!
+27 files already formatted
+== duplex overlay on cuda
+W1209 22:28:44.507000 1219955 /scratch/user/pr10491-retest-20261203/runtime-035/venv/lib/python3.12/site-packages/torch/utils/cpp_extension.py:183] No CUDA runtime is found, using CUDA_HOME='/usr/local/cuda'
+Failed to import from vllm._C: ModuleNotFoundError("No module named 'vllm._C'")
+thinker block_size on cuda: 16
+== mixed local/external-prefix save and recovery tests (review 6272935384)
+Running 8 items in this shard: tests/distributed/test_mooncake_connector.py::test_mixed_lookup_only_queries_suffix_and_translates_native_boundaries, tests/distributed/test_mooncake_connector.py::test_mixed_load_ignores_evicted_store_local_rows_and_promotes_before_completion, tests/distributed/test_mooncake_connector.py::test_failed_mixed_load_does_not_publish_or_touch_local_rows[missing], tests/distributed/test_mooncake_connector.py::test_failed_mixed_load_does_not_publish_or_touch_local_rows[promotion], tests/distributed/test_mooncake_connector.py::test_build_connector_meta_saves_only_new_blocks_after_mixed_hit[no-new-block], tests/distributed/test_mooncake_connector.py::test_build_connector_meta_saves_only_new_blocks_after_mixed_hit[one-new-block], tests/distributed/test_mooncake_connector.py::test_failed_mixed_load_saves_recomputed_suffix_when_local_prefix_is_kept, tests/distributed/test_mooncake_connector.py::test_hs_read_starts_only_pools_with_work_to_overlap[mixed-batches]
+tests/distributed/test_mooncake_connector.py::test_mixed_lookup_only_queries_suffix_and_translates_native_boundaries PASSED [ 12%]
+tests/distributed/test_mooncake_connector.py::test_mixed_load_ignores_evicted_store_local_rows_and_promotes_before_completion PASSED [ 25%]
+tests/distributed/test_mooncake_connector.py::test_failed_mixed_load_does_not_publish_or_touch_local_rows[missing] PASSED [ 37%]
+tests/distributed/test_mooncake_connector.py::test_failed_mixed_load_does_not_publish_or_touch_local_rows[promotion] PASSED [ 50%]
+tests/distributed/test_mooncake_connector.py::test_build_connector_meta_saves_only_new_blocks_after_mixed_hit[no-new-block] PASSED [ 62%]
+tests/distributed/test_mooncake_connector.py::test_build_connector_meta_saves_only_new_blocks_after_mixed_hit[one-new-block] PASSED [ 75%]
+tests/distributed/test_mooncake_connector.py::test_failed_mixed_load_saves_recomputed_suffix_when_local_prefix_is_kept PASSED [ 87%]
+tests/distributed/test_mooncake_connector.py::test_hs_read_starts_only_pools_with_work_to_overlap[mixed-batches] PASSED [100%]
+====================== 8 passed, 129 deselected in 0.65s =======================
+mixed_rc=0
+== startup guard and Talker input layer on vLLM 0.35's served Thinker config
+tests/distributed/test_mooncake_connector.py::test_supported_turn_configuration_passes_startup_guard PASSED [  5%]
+tests/distributed/test_mooncake_connector.py::test_duplex_sessions_pass_startup_guard PASSED [ 10%]
+tests/distributed/test_mooncake_connector.py::test_unsupported_serving_configuration_fails_at_startup[parallel_config-tensor_parallel_size-2-single TP=1] PASSED [ 15%]
+tests/distributed/test_mooncake_connector.py::test_unsupported_serving_configuration_fails_at_startup[parallel_config-pipeline_parallel_size-2-single TP=1] PASSED [ 21%]
+tests/distributed/test_mooncake_connector.py::test_unsupported_serving_configuration_fails_at_startup[parallel_config-data_parallel_size-2-single TP=1] PASSED [ 26%]
+tests/distributed/test_mooncake_connector.py::test_unsupported_serving_configuration_fails_at_startup[parallel_config-decode_context_parallel_size-2-single TP=1] PASSED [ 31%]
+tests/distributed/test_mooncake_connector.py::test_unsupported_serving_configuration_fails_at_startup[parallel_config-prefill_context_parallel_size-2-single TP=1] PASSED [ 36%]
+tests/distributed/test_mooncake_connector.py::test_unsupported_serving_configuration_fails_at_startup[model_config-model_stage-talker-Thinker only] PASSED [ 42%]
+tests/distributed/test_mooncake_connector.py::test_unsupported_serving_configuration_fails_at_startup[model_config-hf_config-value6-Thinker only] PASSED [ 47%]
+tests/distributed/test_mooncake_connector.py::test_unsupported_serving_configuration_fails_at_startup[model_config-multimodal_config-value7-content-hashed] PASSED [ 52%]
+tests/distributed/test_mooncake_connector.py::test_unsupported_serving_configuration_fails_at_startup[model_config-engine_output_type-text-capture outputs] PASSED [ 57%]
+tests/distributed/test_mooncake_connector.py::test_unsupported_serving_configuration_fails_at_startup[None-speculative_config-value9-speculation] PASSED [ 63%]
+tests/distributed/test_mooncake_connector.py::test_unsupported_serving_configuration_fails_at_startup[None-lora_config-value10-LoRA] PASSED [ 68%]
+tests/distributed/test_mooncake_connector.py::test_unsupported_serving_configuration_fails_at_startup[kv_transfer_config-kv_load_failure_policy-fail-recompute] PASSED [ 73%]
+tests/distributed/test_mooncake_connector.py::test_unsupported_serving_configuration_fails_at_startup[kv_transfer_config-kv_role-kv_producer-kv_both] PASSED [ 78%]
+tests/distributed/test_mooncake_connector.py::test_non_cuda_platform_fails_at_startup PASSED [ 84%]
+tests/distributed/test_mooncake_connector.py::test_unsupported_kv_layout_fails_at_startup[groups0] PASSED [ 89%]
+tests/distributed/test_mooncake_connector.py::test_unsupported_kv_layout_fails_at_startup[groups1] PASSED [ 94%]
+tests/distributed/test_mooncake_connector.py::test_hs_layer_comes_from_the_full_checkpoint_config PASSED [100%]
+====================== 19 passed, 118 deselected in 0.17s ======================
+guard_rc=0
+== pytest
+../../../scratch/user/pr10491-retest-20261203/runtime-035/venv/lib/python3.12/site-packages/flashinfer/gemm/kernels/cute_dsl/low_latency_blockscaled_gemm.py:120
+  /scratch/user/pr10491-retest-20261203/runtime-035/venv/lib/python3.12/site-packages/flashinfer/gemm/kernels/cute_dsl/low_latency_blockscaled_gemm.py:120: DeprecationWarning: cutlass.utils.smem_allocator.get_smem_capacity_in_bytes is deprecated; use cutlass.memory.get_smem_capacity_in_bytes instead. It will be removed in a future release.
+    _SMEM_CAPACITY_BYTES = cutlass.utils.get_smem_capacity_in_bytes("sm_100")
+
+../../../scratch/user/pr10491-retest-20261203/runtime-035/venv/lib/python3.12/site-packages/flashinfer/gemm/kernels/grouped_gemm_masked_rubin.py:218
+  /scratch/user/pr10491-retest-20261203/runtime-035/venv/lib/python3.12/site-packages/flashinfer/gemm/kernels/grouped_gemm_masked_rubin.py:218: DeprecationWarning: cutlass.utils.LayoutEnum is deprecated; use cutlass.tensor_utils.LayoutEnum instead. It will be removed in a future release.
+    c_layout: utils.LayoutEnum,
+
+../../../scratch/user/pr10491-retest-20261203/runtime-035/venv/lib/python3.12/site-packages/flashinfer/gdn_kernels/blackwell/gated_delta_net_chunked.py:95
+../../../scratch/user/pr10491-retest-20261203/runtime-035/venv/lib/python3.12/site-packages/flashinfer/gdn_kernels/blackwell/gated_delta_net_chunked.py:95
+  /scratch/user/pr10491-retest-20261203/runtime-035/venv/lib/python3.12/site-packages/flashinfer/gdn_kernels/blackwell/gated_delta_net_chunked.py:95: DeprecationWarning: cutlass.utils.TensorMapUpdateMode is deprecated; use cutlass.tensor_utils.TensorMapUpdateMode instead. It will be removed in a future release.
+    from cutlass.utils import TensorMapManager, TensorMapUpdateMode
+
+../../../scratch/user/pr10491-retest-20261203/runtime-035/venv/lib/python3.12/site-packages/flashinfer/gdn_kernels/delta_rule_dsl/collective_store_tma.py:6
+  /scratch/user/pr10491-retest-20261203/runtime-035/venv/lib/python3.12/site-packages/flashinfer/gdn_kernels/delta_rule_dsl/collective_store_tma.py:6: DeprecationWarning: cutlass.utils.tensormap_manager.TensorMapUpdateMode is deprecated; use cutlass.tensor_utils.TensorMapUpdateMode instead. It will be removed in a future release.
+    from cutlass.utils.tensormap_manager import TensorMapManager, TensorMapUpdateMode
+
+../../../scratch/user/pr10491-retest-20261203/runtime-035/venv/lib/python3.12/site-packages/flashinfer/gdn_kernels/delta_rule_dsl/delta_rule_sm120.py:9
+  /scratch/user/pr10491-retest-20261203/runtime-035/venv/lib/python3.12/site-packages/flashinfer/gdn_kernels/delta_rule_dsl/delta_rule_sm120.py:9: DeprecationWarning: cutlass.utils.tensormap_manager.TensorMapUpdateMode is deprecated; use cutlass.tensor_utils.TensorMapUpdateMode instead. It will be removed in a future release.
+    from cutlass.utils.tensormap_manager import TensorMapManager, TensorMapUpdateMode
+
+../../../scratch/user/pr10491-retest-20261203/runtime-035/venv/lib/python3.12/site-packages/flashinfer/gdn_kernels/blackwell/gated_delta_net_cp_prefill.py:55
+../../../scratch/user/pr10491-retest-20261203/runtime-035/venv/lib/python3.12/site-packages/flashinfer/gdn_kernels/blackwell/gated_delta_net_cp_prefill.py:55
+  /scratch/user/pr10491-retest-20261203/runtime-035/venv/lib/python3.12/site-packages/flashinfer/gdn_kernels/blackwell/gated_delta_net_cp_prefill.py:55: DeprecationWarning: cutlass.utils.TensorMapUpdateMode is deprecated; use cutlass.tensor_utils.TensorMapUpdateMode instead. It will be removed in a future release.
+    from cutlass.utils import TensorMapManager, TensorMapUpdateMode
+
+vllm_omni/protocol/realtime/audio.py:17
+  /tmp/pr10491-cpu035-37410783.TRskDV/head/vllm_omni/protocol/realtime/audio.py:17: DeprecationWarning: 'audioop' is deprecated and slated for removal in Python 3.13
+    from audioop import alaw2lin, lin2alaw, lin2ulaw, ulaw2lin
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+--- Running Summary
+=========================== short test summary info ============================
+SKIPPED [1] tests/core/test_prefix_cache.py:592: CUDA leftover copy
+SKIPPED [2] tests/worker_v2/test_prefix_cache.py:326: could not import 'ray': No module named 'ray'
+SKIPPED [4] tests/model_executor/models/qwen3_omni/test_qwen3_omni_code2wav_cudnn.py:60: requires CUDA
+SKIPPED [1] tests/model_executor/models/qwen3_omni/test_qwen3_omni_code2wav_cudnn.py:98: requires CUDA
+SKIPPED [2] tests/model_executor/models/qwen3_omni/test_qwen3_omni_code2wav_cudnn.py:118: requires CUDA
+SKIPPED [1] tests/model_executor/models/qwen3_omni/test_qwen3_omni_code2wav_cudnn.py:139: requires CUDA
+509 passed, 11 skipped, 18 warnings in 27.99s
+pytest_rc=0
+failures=0

@@ -1,0 +1,19 @@
+2026-12-09T00:52:58-07:00
+gpu-node-2
+job=37234831 account=account gpu=0,1 revision=2b24e7c2545f663d7b07b80b10b4ff4d30443ba6
+CUDA_MPS_PIPE_DIRECTORY=/tmp/pr10491-conc-37234831.YgimQR/unreachable-operator-mps (unreachable on purpose: cuda_mps falls back to no MPS)
+name, uuid, memory.total [MiB], driver_version, pci.bus_id
+NVIDIA H200 NVL, GPU-00000000-0000-0000-0000-000000000003, 143771 MiB, 620.70.06, 00000000:42:00.0
+NVIDIA H200 NVL, GPU-00000000-0000-0000-0000-000000000004, 143771 MiB, 620.70.06, 00000000:8C:00.0
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/md0p2       63G  5.5G   54G  10% /tmp
+driver library: ['/usr/lib64/libcuda.so.620.70.06']
+CUDA driver device count: 2
+cuda:0 context, allocation, memset and readback passed
+cuda:1 context, allocation, memset and readback passed
+2.14.0+cu130 0.34.0 0.3.14
+vllm_omni_commit=2b24e7c2545f663d7b07b80b10b4ff4d30443ba6
+vllm_omni_source=/tmp/pr10491-conc-37234831.YgimQR/omni-2b24e7c25/vllm_omni version=0.34.0rc2.dev0+g2b24e7c25
+vllm_omni/core/prefix_cache/manager.py 17254cd63aece71b0c1b241b90022be2de387c10
+vllm_omni/distributed/kv_transfer/mooncake/connector.py fbff6471d34d07491d6cd429664e62f4c1bcb42f
+vllm_omni/deploy/qwen3_omni_moe.yaml 7a947133df91d0e8c42ba0f3f2cc2695367c3de1

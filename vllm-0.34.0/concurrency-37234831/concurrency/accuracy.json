@@ -1,0 +1,3704 @@
+{
+  "cells": [
+    {
+      "prefix_tokens": 4096,
+      "mode": "off",
+      "max_concurrency": 16,
+      "file": "4K-off/accuracy-c16/results.json",
+      "peak_in_flight": 16,
+      "elapsed_seconds": 9.777660100953653,
+      "audio_tokens": null,
+      "source_tokens": {
+        "local_compute": 396158.0,
+        "local_cache_hit": 0.0,
+        "external_kv_transfer": 0.0
+      },
+      "groups": {
+        "all": {
+          "answered": {
+            "hits": 96,
+            "n": 96,
+            "rate": 1.0
+          },
+          "text_correct": {
+            "hits": 96,
+            "n": 96,
+            "rate": 1.0
+          },
+          "text_identical_to_off": {
+            "hits": 96,
+            "n": 96,
+            "rate": 1.0
+          },
+          "text_number_agrees_with_off": {
+            "hits": 96,
+            "n": 96,
+            "rate": 1.0
+          },
+          "spoken_correct": {
+            "hits": 52,
+            "n": 96,
+            "rate": 0.5416666666666666
+          },
+          "spoken_matches_text": {
+            "hits": 52,
+            "n": 96,
+            "rate": 0.5416666666666666
+          },
+          "spoken_agrees_with_off": {
+            "hits": 96,
+            "n": 96,
+            "rate": 1.0
+          }
+        },
+        "H": {
+          "answered": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_correct": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_identical_to_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_number_agrees_with_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "spoken_correct": {
+            "hits": 25,
+            "n": 48,
+            "rate": 0.5208333333333334
+          },
+          "spoken_matches_text": {
+            "hits": 25,
+            "n": 48,
+            "rate": 0.5208333333333334
+          },
+          "spoken_agrees_with_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          }
+        },
+        "D1-D6": {
+          "answered": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_correct": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_identical_to_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_number_agrees_with_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "spoken_correct": {
+            "hits": 27,
+            "n": 48,
+            "rate": 0.5625
+          },
+          "spoken_matches_text": {
+            "hits": 27,
+            "n": 48,
+            "rate": 0.5625
+          },
+          "spoken_agrees_with_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          }
+        }
+      },
+      "e2e_ms": {
+        "n": 96,
+        "mean": 1520.7203647702652,
+        "p50": 1591.4928920392413,
+        "p95": 1872.2371859912528,
+        "max": 2351.5578889637254
+      },
+      "audio_duration_ms": {
+        "n": 96,
+        "mean": 1385.2083333333333,
+        "p50": 1336.875,
+        "p95": 1836.875,
+        "max": 2456.875
+      },
+      "errors": {},
+      "text_differences_from_off": [],
+      "wrong_text_answers": []
+    },
+    {
+      "prefix_tokens": 4096,
+      "mode": "off",
+      "max_concurrency": 32,
+      "file": "4K-off/accuracy-c32/results.json",
+      "peak_in_flight": 32,
+      "elapsed_seconds": 9.856448108970653,
+      "audio_tokens": null,
+      "source_tokens": {
+        "local_compute": 396152.0,
+        "local_cache_hit": 0.0,
+        "external_kv_transfer": 0.0
+      },
+      "groups": {
+        "all": {
+          "answered": {
+            "hits": 96,
+            "n": 96,
+            "rate": 1.0
+          },
+          "text_correct": {
+            "hits": 96,
+            "n": 96,
+            "rate": 1.0
+          },
+          "text_identical_to_off": {
+            "hits": 96,
+            "n": 96,
+            "rate": 1.0
+          },
+          "text_number_agrees_with_off": {
+            "hits": 96,
+            "n": 96,
+            "rate": 1.0
+          },
+          "spoken_correct": {
+            "hits": 53,
+            "n": 96,
+            "rate": 0.5520833333333334
+          },
+          "spoken_matches_text": {
+            "hits": 53,
+            "n": 96,
+            "rate": 0.5520833333333334
+          },
+          "spoken_agrees_with_off": {
+            "hits": 96,
+            "n": 96,
+            "rate": 1.0
+          }
+        },
+        "H": {
+          "answered": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_correct": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_identical_to_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_number_agrees_with_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "spoken_correct": {
+            "hits": 25,
+            "n": 48,
+            "rate": 0.5208333333333334
+          },
+          "spoken_matches_text": {
+            "hits": 25,
+            "n": 48,
+            "rate": 0.5208333333333334
+          },
+          "spoken_agrees_with_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          }
+        },
+        "D1-D6": {
+          "answered": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_correct": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_identical_to_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_number_agrees_with_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "spoken_correct": {
+            "hits": 28,
+            "n": 48,
+            "rate": 0.5833333333333334
+          },
+          "spoken_matches_text": {
+            "hits": 28,
+            "n": 48,
+            "rate": 0.5833333333333334
+          },
+          "spoken_agrees_with_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          }
+        }
+      },
+      "e2e_ms": {
+        "n": 96,
+        "mean": 2936.627241725849,
+        "p50": 3144.4611425104085,
+        "p95": 5401.8890659936005,
+        "max": 5409.103539015632
+      },
+      "audio_duration_ms": {
+        "n": 96,
+        "mean": 1392.7083333333333,
+        "p50": 1296.875,
+        "p95": 1916.875,
+        "max": 3816.875
+      },
+      "errors": {},
+      "text_differences_from_off": [],
+      "wrong_text_answers": []
+    },
+    {
+      "prefix_tokens": 4096,
+      "mode": "local",
+      "max_concurrency": 16,
+      "file": "4K-local/accuracy-c16/results.json",
+      "peak_in_flight": 16,
+      "elapsed_seconds": 5.644559922046028,
+      "audio_tokens": 250,
+      "source_tokens": {
+        "local_compute": 199550.0,
+        "local_cache_hit": 196608.0,
+        "external_kv_transfer": 0.0
+      },
+      "groups": {
+        "all": {
+          "answered": {
+            "hits": 96,
+            "n": 96,
+            "rate": 1.0
+          },
+          "text_correct": {
+            "hits": 96,
+            "n": 96,
+            "rate": 1.0
+          },
+          "text_identical_to_off": {
+            "hits": 96,
+            "n": 96,
+            "rate": 1.0
+          },
+          "text_number_agrees_with_off": {
+            "hits": 96,
+            "n": 96,
+            "rate": 1.0
+          },
+          "spoken_correct": {
+            "hits": 55,
+            "n": 96,
+            "rate": 0.5729166666666666
+          },
+          "spoken_matches_text": {
+            "hits": 55,
+            "n": 96,
+            "rate": 0.5729166666666666
+          },
+          "spoken_agrees_with_off": {
+            "hits": 51,
+            "n": 96,
+            "rate": 0.53125
+          }
+        },
+        "H": {
+          "answered": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_correct": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_identical_to_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_number_agrees_with_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "spoken_correct": {
+            "hits": 26,
+            "n": 48,
+            "rate": 0.5416666666666666
+          },
+          "spoken_matches_text": {
+            "hits": 26,
+            "n": 48,
+            "rate": 0.5416666666666666
+          },
+          "spoken_agrees_with_off": {
+            "hits": 27,
+            "n": 48,
+            "rate": 0.5625
+          }
+        },
+        "D1-D6": {
+          "answered": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_correct": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_identical_to_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_number_agrees_with_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "spoken_correct": {
+            "hits": 29,
+            "n": 48,
+            "rate": 0.6041666666666666
+          },
+          "spoken_matches_text": {
+            "hits": 29,
+            "n": 48,
+            "rate": 0.6041666666666666
+          },
+          "spoken_agrees_with_off": {
+            "hits": 24,
+            "n": 48,
+            "rate": 0.5
+          }
+        }
+      },
+      "e2e_ms": {
+        "n": 96,
+        "mean": 885.216185063958,
+        "p50": 893.8873014703859,
+        "p95": 1045.6210252887104,
+        "max": 2409.2367460252717
+      },
+      "audio_duration_ms": {
+        "n": 96,
+        "mean": 1480.2083333333333,
+        "p50": 1336.875,
+        "p95": 1816.875,
+        "max": 12616.875
+      },
+      "errors": {},
+      "text_differences_from_off": [],
+      "wrong_text_answers": []
+    },
+    {
+      "prefix_tokens": 4096,
+      "mode": "local",
+      "max_concurrency": 32,
+      "file": "4K-local/accuracy-c32/results.json",
+      "peak_in_flight": 32,
+      "elapsed_seconds": 5.642002846987452,
+      "audio_tokens": 250,
+      "source_tokens": {
+        "local_compute": 199512.0,
+        "local_cache_hit": 196640.0,
+        "external_kv_transfer": 0.0
+      },
+      "groups": {
+        "all": {
+          "answered": {
+            "hits": 96,
+            "n": 96,
+            "rate": 1.0
+          },
+          "text_correct": {
+            "hits": 96,
+            "n": 96,
+            "rate": 1.0
+          },
+          "text_identical_to_off": {
+            "hits": 96,
+            "n": 96,
+            "rate": 1.0
+          },
+          "text_number_agrees_with_off": {
+            "hits": 96,
+            "n": 96,
+            "rate": 1.0
+          },
+          "spoken_correct": {
+            "hits": 57,
+            "n": 96,
+            "rate": 0.59375
+          },
+          "spoken_matches_text": {
+            "hits": 57,
+            "n": 96,
+            "rate": 0.59375
+          },
+          "spoken_agrees_with_off": {
+            "hits": 47,
+            "n": 96,
+            "rate": 0.4895833333333333
+          }
+        },
+        "H": {
+          "answered": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_correct": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_identical_to_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_number_agrees_with_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "spoken_correct": {
+            "hits": 26,
+            "n": 48,
+            "rate": 0.5416666666666666
+          },
+          "spoken_matches_text": {
+            "hits": 26,
+            "n": 48,
+            "rate": 0.5416666666666666
+          },
+          "spoken_agrees_with_off": {
+            "hits": 21,
+            "n": 48,
+            "rate": 0.4375
+          }
+        },
+        "D1-D6": {
+          "answered": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_correct": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_identical_to_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_number_agrees_with_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "spoken_correct": {
+            "hits": 31,
+            "n": 48,
+            "rate": 0.6458333333333334
+          },
+          "spoken_matches_text": {
+            "hits": 31,
+            "n": 48,
+            "rate": 0.6458333333333334
+          },
+          "spoken_agrees_with_off": {
+            "hits": 26,
+            "n": 48,
+            "rate": 0.5416666666666666
+          }
+        }
+      },
+      "e2e_ms": {
+        "n": 96,
+        "mean": 1609.7802963953047,
+        "p50": 1759.2728445015382,
+        "p95": 1948.3109642605996,
+        "max": 2415.320042986423
+      },
+      "audio_duration_ms": {
+        "n": 96,
+        "mean": 1527.7083333333333,
+        "p50": 1336.875,
+        "p95": 1936.875,
+        "max": 19976.875
+      },
+      "errors": {},
+      "text_differences_from_off": [],
+      "wrong_text_answers": []
+    },
+    {
+      "prefix_tokens": 4096,
+      "mode": "mooncake",
+      "max_concurrency": 16,
+      "file": "4K-mooncake/accuracy-c16/results.json",
+      "peak_in_flight": 16,
+      "elapsed_seconds": 7.437065135978628,
+      "audio_tokens": 250,
+      "source_tokens": {
+        "local_compute": 133966.0,
+        "local_cache_hit": 0.0,
+        "external_kv_transfer": 262192.0
+      },
+      "groups": {
+        "all": {
+          "answered": {
+            "hits": 96,
+            "n": 96,
+            "rate": 1.0
+          },
+          "text_correct": {
+            "hits": 96,
+            "n": 96,
+            "rate": 1.0
+          },
+          "text_identical_to_off": {
+            "hits": 96,
+            "n": 96,
+            "rate": 1.0
+          },
+          "text_number_agrees_with_off": {
+            "hits": 96,
+            "n": 96,
+            "rate": 1.0
+          },
+          "spoken_correct": {
+            "hits": 54,
+            "n": 96,
+            "rate": 0.5625
+          },
+          "spoken_matches_text": {
+            "hits": 54,
+            "n": 96,
+            "rate": 0.5625
+          },
+          "spoken_agrees_with_off": {
+            "hits": 62,
+            "n": 96,
+            "rate": 0.6458333333333334
+          }
+        },
+        "H": {
+          "answered": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_correct": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_identical_to_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_number_agrees_with_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "spoken_correct": {
+            "hits": 27,
+            "n": 48,
+            "rate": 0.5625
+          },
+          "spoken_matches_text": {
+            "hits": 27,
+            "n": 48,
+            "rate": 0.5625
+          },
+          "spoken_agrees_with_off": {
+            "hits": 36,
+            "n": 48,
+            "rate": 0.75
+          }
+        },
+        "D1-D6": {
+          "answered": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_correct": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_identical_to_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_number_agrees_with_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "spoken_correct": {
+            "hits": 27,
+            "n": 48,
+            "rate": 0.5625
+          },
+          "spoken_matches_text": {
+            "hits": 27,
+            "n": 48,
+            "rate": 0.5625
+          },
+          "spoken_agrees_with_off": {
+            "hits": 26,
+            "n": 48,
+            "rate": 0.5416666666666666
+          }
+        }
+      },
+      "e2e_ms": {
+        "n": 96,
+        "mean": 1147.4294430214893,
+        "p50": 1146.1270165164024,
+        "p95": 1371.481001508073,
+        "max": 1578.1855409732088
+      },
+      "audio_duration_ms": {
+        "n": 96,
+        "mean": 1395.2083333333333,
+        "p50": 1336.875,
+        "p95": 1816.875,
+        "max": 3736.875
+      },
+      "errors": {},
+      "text_differences_from_off": [],
+      "wrong_text_answers": []
+    },
+    {
+      "prefix_tokens": 4096,
+      "mode": "mooncake",
+      "max_concurrency": 32,
+      "file": "4K-mooncake/accuracy-c32/results.json",
+      "peak_in_flight": 32,
+      "elapsed_seconds": 7.492485367984045,
+      "audio_tokens": 250,
+      "source_tokens": {
+        "local_compute": 133864.0,
+        "local_cache_hit": 0.0,
+        "external_kv_transfer": 262288.0
+      },
+      "groups": {
+        "all": {
+          "answered": {
+            "hits": 96,
+            "n": 96,
+            "rate": 1.0
+          },
+          "text_correct": {
+            "hits": 96,
+            "n": 96,
+            "rate": 1.0
+          },
+          "text_identical_to_off": {
+            "hits": 96,
+            "n": 96,
+            "rate": 1.0
+          },
+          "text_number_agrees_with_off": {
+            "hits": 96,
+            "n": 96,
+            "rate": 1.0
+          },
+          "spoken_correct": {
+            "hits": 60,
+            "n": 96,
+            "rate": 0.625
+          },
+          "spoken_matches_text": {
+            "hits": 60,
+            "n": 96,
+            "rate": 0.625
+          },
+          "spoken_agrees_with_off": {
+            "hits": 52,
+            "n": 96,
+            "rate": 0.5416666666666666
+          }
+        },
+        "H": {
+          "answered": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_correct": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_identical_to_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_number_agrees_with_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "spoken_correct": {
+            "hits": 29,
+            "n": 48,
+            "rate": 0.6041666666666666
+          },
+          "spoken_matches_text": {
+            "hits": 29,
+            "n": 48,
+            "rate": 0.6041666666666666
+          },
+          "spoken_agrees_with_off": {
+            "hits": 27,
+            "n": 48,
+            "rate": 0.5625
+          }
+        },
+        "D1-D6": {
+          "answered": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_correct": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_identical_to_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_number_agrees_with_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "spoken_correct": {
+            "hits": 31,
+            "n": 48,
+            "rate": 0.6458333333333334
+          },
+          "spoken_matches_text": {
+            "hits": 31,
+            "n": 48,
+            "rate": 0.6458333333333334
+          },
+          "spoken_agrees_with_off": {
+            "hits": 25,
+            "n": 48,
+            "rate": 0.5208333333333334
+          }
+        }
+      },
+      "e2e_ms": {
+        "n": 96,
+        "mean": 2118.7863146315067,
+        "p50": 2301.0273069958203,
+        "p95": 2945.1618769962806,
+        "max": 3138.2717399974354
+      },
+      "audio_duration_ms": {
+        "n": 96,
+        "mean": 1738.5416666666667,
+        "p50": 1336.875,
+        "p95": 2016.875,
+        "max": 19976.875
+      },
+      "errors": {},
+      "text_differences_from_off": [],
+      "wrong_text_answers": []
+    },
+    {
+      "prefix_tokens": 4096,
+      "mode": "two_level",
+      "max_concurrency": 16,
+      "file": "4K-two_level/accuracy-c16/results.json",
+      "peak_in_flight": 16,
+      "elapsed_seconds": 5.1057600770145655,
+      "audio_tokens": 250,
+      "source_tokens": {
+        "local_compute": 11070.0,
+        "local_cache_hit": 190528.0,
+        "external_kv_transfer": 194560.0
+      },
+      "groups": {
+        "all": {
+          "answered": {
+            "hits": 96,
+            "n": 96,
+            "rate": 1.0
+          },
+          "text_correct": {
+            "hits": 96,
+            "n": 96,
+            "rate": 1.0
+          },
+          "text_identical_to_off": {
+            "hits": 96,
+            "n": 96,
+            "rate": 1.0
+          },
+          "text_number_agrees_with_off": {
+            "hits": 96,
+            "n": 96,
+            "rate": 1.0
+          },
+          "spoken_correct": {
+            "hits": 51,
+            "n": 96,
+            "rate": 0.53125
+          },
+          "spoken_matches_text": {
+            "hits": 51,
+            "n": 96,
+            "rate": 0.53125
+          },
+          "spoken_agrees_with_off": {
+            "hits": 42,
+            "n": 96,
+            "rate": 0.4375
+          }
+        },
+        "H": {
+          "answered": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_correct": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_identical_to_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_number_agrees_with_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "spoken_correct": {
+            "hits": 22,
+            "n": 48,
+            "rate": 0.4583333333333333
+          },
+          "spoken_matches_text": {
+            "hits": 22,
+            "n": 48,
+            "rate": 0.4583333333333333
+          },
+          "spoken_agrees_with_off": {
+            "hits": 23,
+            "n": 48,
+            "rate": 0.4791666666666667
+          }
+        },
+        "D1-D6": {
+          "answered": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_correct": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_identical_to_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_number_agrees_with_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "spoken_correct": {
+            "hits": 29,
+            "n": 48,
+            "rate": 0.6041666666666666
+          },
+          "spoken_matches_text": {
+            "hits": 29,
+            "n": 48,
+            "rate": 0.6041666666666666
+          },
+          "spoken_agrees_with_off": {
+            "hits": 19,
+            "n": 48,
+            "rate": 0.3958333333333333
+          }
+        }
+      },
+      "e2e_ms": {
+        "n": 96,
+        "mean": 681.2369714916713,
+        "p50": 663.7935565086082,
+        "p95": 940.2012747741537,
+        "max": 2201.0737800155766
+      },
+      "audio_duration_ms": {
+        "n": 96,
+        "mean": 1579.375,
+        "p50": 1376.875,
+        "p95": 1836.875,
+        "max": 19976.875
+      },
+      "errors": {},
+      "text_differences_from_off": [],
+      "wrong_text_answers": []
+    },
+    {
+      "prefix_tokens": 4096,
+      "mode": "two_level",
+      "max_concurrency": 32,
+      "file": "4K-two_level/accuracy-c32/results.json",
+      "peak_in_flight": 32,
+      "elapsed_seconds": 5.066657098999713,
+      "audio_tokens": 250,
+      "source_tokens": {
+        "local_compute": 43704.0,
+        "local_cache_hit": 166128.0,
+        "external_kv_transfer": 186320.0
+      },
+      "groups": {
+        "all": {
+          "answered": {
+            "hits": 96,
+            "n": 96,
+            "rate": 1.0
+          },
+          "text_correct": {
+            "hits": 96,
+            "n": 96,
+            "rate": 1.0
+          },
+          "text_identical_to_off": {
+            "hits": 96,
+            "n": 96,
+            "rate": 1.0
+          },
+          "text_number_agrees_with_off": {
+            "hits": 96,
+            "n": 96,
+            "rate": 1.0
+          },
+          "spoken_correct": {
+            "hits": 51,
+            "n": 96,
+            "rate": 0.53125
+          },
+          "spoken_matches_text": {
+            "hits": 51,
+            "n": 96,
+            "rate": 0.53125
+          },
+          "spoken_agrees_with_off": {
+            "hits": 49,
+            "n": 96,
+            "rate": 0.5104166666666666
+          }
+        },
+        "H": {
+          "answered": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_correct": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_identical_to_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_number_agrees_with_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "spoken_correct": {
+            "hits": 25,
+            "n": 48,
+            "rate": 0.5208333333333334
+          },
+          "spoken_matches_text": {
+            "hits": 25,
+            "n": 48,
+            "rate": 0.5208333333333334
+          },
+          "spoken_agrees_with_off": {
+            "hits": 21,
+            "n": 48,
+            "rate": 0.4375
+          }
+        },
+        "D1-D6": {
+          "answered": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_correct": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_identical_to_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_number_agrees_with_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "spoken_correct": {
+            "hits": 26,
+            "n": 48,
+            "rate": 0.5416666666666666
+          },
+          "spoken_matches_text": {
+            "hits": 26,
+            "n": 48,
+            "rate": 0.5416666666666666
+          },
+          "spoken_agrees_with_off": {
+            "hits": 28,
+            "n": 48,
+            "rate": 0.5833333333333334
+          }
+        }
+      },
+      "e2e_ms": {
+        "n": 96,
+        "mean": 1453.0412244906377,
+        "p50": 1472.322242014343,
+        "p95": 2180.563877991517,
+        "max": 3069.850744039286
+      },
+      "audio_duration_ms": {
+        "n": 96,
+        "mean": 1549.375,
+        "p50": 1336.875,
+        "p95": 1856.875,
+        "max": 19976.875
+      },
+      "errors": {},
+      "text_differences_from_off": [],
+      "wrong_text_answers": []
+    },
+    {
+      "prefix_tokens": 8192,
+      "mode": "off",
+      "max_concurrency": 16,
+      "file": "8K-off/accuracy-c16/results.json",
+      "peak_in_flight": 16,
+      "elapsed_seconds": 20.24276891897898,
+      "audio_tokens": 250,
+      "source_tokens": {
+        "local_compute": 789362.0,
+        "local_cache_hit": 0.0,
+        "external_kv_transfer": 0.0
+      },
+      "groups": {
+        "all": {
+          "answered": {
+            "hits": 96,
+            "n": 96,
+            "rate": 1.0
+          },
+          "text_correct": {
+            "hits": 96,
+            "n": 96,
+            "rate": 1.0
+          },
+          "text_identical_to_off": {
+            "hits": 96,
+            "n": 96,
+            "rate": 1.0
+          },
+          "text_number_agrees_with_off": {
+            "hits": 96,
+            "n": 96,
+            "rate": 1.0
+          },
+          "spoken_correct": {
+            "hits": 54,
+            "n": 96,
+            "rate": 0.5625
+          },
+          "spoken_matches_text": {
+            "hits": 54,
+            "n": 96,
+            "rate": 0.5625
+          },
+          "spoken_agrees_with_off": {
+            "hits": 96,
+            "n": 96,
+            "rate": 1.0
+          }
+        },
+        "H": {
+          "answered": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_correct": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_identical_to_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_number_agrees_with_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "spoken_correct": {
+            "hits": 29,
+            "n": 48,
+            "rate": 0.6041666666666666
+          },
+          "spoken_matches_text": {
+            "hits": 29,
+            "n": 48,
+            "rate": 0.6041666666666666
+          },
+          "spoken_agrees_with_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          }
+        },
+        "D1-D6": {
+          "answered": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_correct": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_identical_to_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_number_agrees_with_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "spoken_correct": {
+            "hits": 25,
+            "n": 48,
+            "rate": 0.5208333333333334
+          },
+          "spoken_matches_text": {
+            "hits": 25,
+            "n": 48,
+            "rate": 0.5208333333333334
+          },
+          "spoken_agrees_with_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          }
+        }
+      },
+      "e2e_ms": {
+        "n": 96,
+        "mean": 3120.913362228142,
+        "p50": 3324.7261965007056,
+        "p95": 3742.1009020181373,
+        "max": 4402.146418986376
+      },
+      "audio_duration_ms": {
+        "n": 96,
+        "mean": 1401.875,
+        "p50": 1376.875,
+        "p95": 1816.875,
+        "max": 2376.875
+      },
+      "errors": {},
+      "text_differences_from_off": [],
+      "wrong_text_answers": []
+    },
+    {
+      "prefix_tokens": 8192,
+      "mode": "off",
+      "max_concurrency": 32,
+      "file": "8K-off/accuracy-c32/results.json",
+      "peak_in_flight": 32,
+      "elapsed_seconds": 21.677177985024173,
+      "audio_tokens": 250,
+      "source_tokens": {
+        "local_compute": 789373.0,
+        "local_cache_hit": 0.0,
+        "external_kv_transfer": 0.0
+      },
+      "groups": {
+        "all": {
+          "answered": {
+            "hits": 96,
+            "n": 96,
+            "rate": 1.0
+          },
+          "text_correct": {
+            "hits": 94,
+            "n": 96,
+            "rate": 0.9791666666666666
+          },
+          "text_identical_to_off": {
+            "hits": 96,
+            "n": 96,
+            "rate": 1.0
+          },
+          "text_number_agrees_with_off": {
+            "hits": 96,
+            "n": 96,
+            "rate": 1.0
+          },
+          "spoken_correct": {
+            "hits": 55,
+            "n": 96,
+            "rate": 0.5729166666666666
+          },
+          "spoken_matches_text": {
+            "hits": 56,
+            "n": 96,
+            "rate": 0.5833333333333334
+          },
+          "spoken_agrees_with_off": {
+            "hits": 96,
+            "n": 96,
+            "rate": 1.0
+          }
+        },
+        "H": {
+          "answered": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_correct": {
+            "hits": 47,
+            "n": 48,
+            "rate": 0.9791666666666666
+          },
+          "text_identical_to_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_number_agrees_with_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "spoken_correct": {
+            "hits": 29,
+            "n": 48,
+            "rate": 0.6041666666666666
+          },
+          "spoken_matches_text": {
+            "hits": 30,
+            "n": 48,
+            "rate": 0.625
+          },
+          "spoken_agrees_with_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          }
+        },
+        "D1-D6": {
+          "answered": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_correct": {
+            "hits": 47,
+            "n": 48,
+            "rate": 0.9791666666666666
+          },
+          "text_identical_to_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_number_agrees_with_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "spoken_correct": {
+            "hits": 26,
+            "n": 48,
+            "rate": 0.5416666666666666
+          },
+          "spoken_matches_text": {
+            "hits": 26,
+            "n": 48,
+            "rate": 0.5416666666666666
+          },
+          "spoken_agrees_with_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          }
+        }
+      },
+      "e2e_ms": {
+        "n": 96,
+        "mean": 5820.839907281576,
+        "p50": 6655.121022980893,
+        "p95": 7279.734254741925,
+        "max": 8694.615072046872
+      },
+      "audio_duration_ms": {
+        "n": 96,
+        "mean": 1365.2083333333333,
+        "p50": 1336.875,
+        "p95": 1916.875,
+        "max": 3096.875
+      },
+      "errors": {},
+      "text_differences_from_off": [],
+      "wrong_text_answers": [
+        {
+          "slot": 13,
+          "document": "D1",
+          "answer": "8201",
+          "text": "2394",
+          "transcript": "23394"
+        },
+        {
+          "slot": 28,
+          "document": "H",
+          "answer": "4024",
+          "text": "5317",
+          "transcript": "5317"
+        }
+      ]
+    },
+    {
+      "prefix_tokens": 8192,
+      "mode": "local",
+      "max_concurrency": 16,
+      "file": "8K-local/accuracy-c16/results.json",
+      "peak_in_flight": 16,
+      "elapsed_seconds": 10.999941329006106,
+      "audio_tokens": 250,
+      "source_tokens": {
+        "local_compute": 396130.0,
+        "local_cache_hit": 393232.0,
+        "external_kv_transfer": 0.0
+      },
+      "groups": {
+        "all": {
+          "answered": {
+            "hits": 96,
+            "n": 96,
+            "rate": 1.0
+          },
+          "text_correct": {
+            "hits": 96,
+            "n": 96,
+            "rate": 1.0
+          },
+          "text_identical_to_off": {
+            "hits": 96,
+            "n": 96,
+            "rate": 1.0
+          },
+          "text_number_agrees_with_off": {
+            "hits": 96,
+            "n": 96,
+            "rate": 1.0
+          },
+          "spoken_correct": {
+            "hits": 60,
+            "n": 96,
+            "rate": 0.625
+          },
+          "spoken_matches_text": {
+            "hits": 60,
+            "n": 96,
+            "rate": 0.625
+          },
+          "spoken_agrees_with_off": {
+            "hits": 50,
+            "n": 96,
+            "rate": 0.5208333333333334
+          }
+        },
+        "H": {
+          "answered": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_correct": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_identical_to_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_number_agrees_with_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "spoken_correct": {
+            "hits": 29,
+            "n": 48,
+            "rate": 0.6041666666666666
+          },
+          "spoken_matches_text": {
+            "hits": 29,
+            "n": 48,
+            "rate": 0.6041666666666666
+          },
+          "spoken_agrees_with_off": {
+            "hits": 26,
+            "n": 48,
+            "rate": 0.5416666666666666
+          }
+        },
+        "D1-D6": {
+          "answered": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_correct": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_identical_to_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_number_agrees_with_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "spoken_correct": {
+            "hits": 31,
+            "n": 48,
+            "rate": 0.6458333333333334
+          },
+          "spoken_matches_text": {
+            "hits": 31,
+            "n": 48,
+            "rate": 0.6458333333333334
+          },
+          "spoken_agrees_with_off": {
+            "hits": 24,
+            "n": 48,
+            "rate": 0.5
+          }
+        }
+      },
+      "e2e_ms": {
+        "n": 96,
+        "mean": 1711.8636917609062,
+        "p50": 1795.7962059881538,
+        "p95": 1987.3111475026235,
+        "max": 2217.059428046923
+      },
+      "audio_duration_ms": {
+        "n": 96,
+        "mean": 1392.7083333333333,
+        "p50": 1336.875,
+        "p95": 1836.875,
+        "max": 3336.875
+      },
+      "errors": {},
+      "text_differences_from_off": [],
+      "wrong_text_answers": []
+    },
+    {
+      "prefix_tokens": 8192,
+      "mode": "local",
+      "max_concurrency": 32,
+      "file": "8K-local/accuracy-c32/results.json",
+      "peak_in_flight": 32,
+      "elapsed_seconds": 10.881376044009812,
+      "audio_tokens": 250,
+      "source_tokens": {
+        "local_compute": 396157.0,
+        "local_cache_hit": 393216.0,
+        "external_kv_transfer": 0.0
+      },
+      "groups": {
+        "all": {
+          "answered": {
+            "hits": 96,
+            "n": 96,
+            "rate": 1.0
+          },
+          "text_correct": {
+            "hits": 94,
+            "n": 96,
+            "rate": 0.9791666666666666
+          },
+          "text_identical_to_off": {
+            "hits": 96,
+            "n": 96,
+            "rate": 1.0
+          },
+          "text_number_agrees_with_off": {
+            "hits": 96,
+            "n": 96,
+            "rate": 1.0
+          },
+          "spoken_correct": {
+            "hits": 55,
+            "n": 96,
+            "rate": 0.5729166666666666
+          },
+          "spoken_matches_text": {
+            "hits": 55,
+            "n": 96,
+            "rate": 0.5729166666666666
+          },
+          "spoken_agrees_with_off": {
+            "hits": 50,
+            "n": 96,
+            "rate": 0.5208333333333334
+          }
+        },
+        "H": {
+          "answered": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_correct": {
+            "hits": 47,
+            "n": 48,
+            "rate": 0.9791666666666666
+          },
+          "text_identical_to_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_number_agrees_with_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "spoken_correct": {
+            "hits": 26,
+            "n": 48,
+            "rate": 0.5416666666666666
+          },
+          "spoken_matches_text": {
+            "hits": 26,
+            "n": 48,
+            "rate": 0.5416666666666666
+          },
+          "spoken_agrees_with_off": {
+            "hits": 26,
+            "n": 48,
+            "rate": 0.5416666666666666
+          }
+        },
+        "D1-D6": {
+          "answered": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_correct": {
+            "hits": 47,
+            "n": 48,
+            "rate": 0.9791666666666666
+          },
+          "text_identical_to_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_number_agrees_with_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "spoken_correct": {
+            "hits": 29,
+            "n": 48,
+            "rate": 0.6041666666666666
+          },
+          "spoken_matches_text": {
+            "hits": 29,
+            "n": 48,
+            "rate": 0.6041666666666666
+          },
+          "spoken_agrees_with_off": {
+            "hits": 24,
+            "n": 48,
+            "rate": 0.5
+          }
+        }
+      },
+      "e2e_ms": {
+        "n": 96,
+        "mean": 3169.863422668641,
+        "p50": 3524.940665520262,
+        "p95": 4096.951033745427,
+        "max": 5764.659042004496
+      },
+      "audio_duration_ms": {
+        "n": 96,
+        "mean": 1924.375,
+        "p50": 1336.875,
+        "p95": 1976.875,
+        "max": 19976.875
+      },
+      "errors": {},
+      "text_differences_from_off": [],
+      "wrong_text_answers": [
+        {
+          "slot": 13,
+          "document": "D1",
+          "answer": "8201",
+          "text": "2394",
+          "transcript": "23394"
+        },
+        {
+          "slot": 28,
+          "document": "H",
+          "answer": "4024",
+          "text": "5317",
+          "transcript": "53117"
+        }
+      ]
+    },
+    {
+      "prefix_tokens": 8192,
+      "mode": "mooncake",
+      "max_concurrency": 16,
+      "file": "8K-mooncake/accuracy-c16/results.json",
+      "peak_in_flight": 16,
+      "elapsed_seconds": 14.732083545008209,
+      "audio_tokens": 250,
+      "source_tokens": {
+        "local_compute": 256802.0,
+        "local_cache_hit": 0.0,
+        "external_kv_transfer": 532560.0
+      },
+      "groups": {
+        "all": {
+          "answered": {
+            "hits": 96,
+            "n": 96,
+            "rate": 1.0
+          },
+          "text_correct": {
+            "hits": 96,
+            "n": 96,
+            "rate": 1.0
+          },
+          "text_identical_to_off": {
+            "hits": 96,
+            "n": 96,
+            "rate": 1.0
+          },
+          "text_number_agrees_with_off": {
+            "hits": 96,
+            "n": 96,
+            "rate": 1.0
+          },
+          "spoken_correct": {
+            "hits": 63,
+            "n": 96,
+            "rate": 0.65625
+          },
+          "spoken_matches_text": {
+            "hits": 63,
+            "n": 96,
+            "rate": 0.65625
+          },
+          "spoken_agrees_with_off": {
+            "hits": 49,
+            "n": 96,
+            "rate": 0.5104166666666666
+          }
+        },
+        "H": {
+          "answered": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_correct": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_identical_to_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_number_agrees_with_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "spoken_correct": {
+            "hits": 34,
+            "n": 48,
+            "rate": 0.7083333333333334
+          },
+          "spoken_matches_text": {
+            "hits": 34,
+            "n": 48,
+            "rate": 0.7083333333333334
+          },
+          "spoken_agrees_with_off": {
+            "hits": 24,
+            "n": 48,
+            "rate": 0.5
+          }
+        },
+        "D1-D6": {
+          "answered": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_correct": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_identical_to_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_number_agrees_with_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "spoken_correct": {
+            "hits": 29,
+            "n": 48,
+            "rate": 0.6041666666666666
+          },
+          "spoken_matches_text": {
+            "hits": 29,
+            "n": 48,
+            "rate": 0.6041666666666666
+          },
+          "spoken_agrees_with_off": {
+            "hits": 25,
+            "n": 48,
+            "rate": 0.5208333333333334
+          }
+        }
+      },
+      "e2e_ms": {
+        "n": 96,
+        "mean": 2240.413234304166,
+        "p50": 2178.4126540005673,
+        "p95": 3419.669980517938,
+        "max": 3910.275934031233
+      },
+      "audio_duration_ms": {
+        "n": 96,
+        "mean": 1561.875,
+        "p50": 1336.875,
+        "p95": 1976.875,
+        "max": 19976.875
+      },
+      "errors": {},
+      "text_differences_from_off": [],
+      "wrong_text_answers": []
+    },
+    {
+      "prefix_tokens": 8192,
+      "mode": "mooncake",
+      "max_concurrency": 32,
+      "file": "8K-mooncake/accuracy-c32/results.json",
+      "peak_in_flight": 32,
+      "elapsed_seconds": 14.14524394000182,
+      "audio_tokens": 250,
+      "source_tokens": {
+        "local_compute": 264957.0,
+        "local_cache_hit": 0.0,
+        "external_kv_transfer": 524416.0
+      },
+      "groups": {
+        "all": {
+          "answered": {
+            "hits": 96,
+            "n": 96,
+            "rate": 1.0
+          },
+          "text_correct": {
+            "hits": 94,
+            "n": 96,
+            "rate": 0.9791666666666666
+          },
+          "text_identical_to_off": {
+            "hits": 96,
+            "n": 96,
+            "rate": 1.0
+          },
+          "text_number_agrees_with_off": {
+            "hits": 96,
+            "n": 96,
+            "rate": 1.0
+          },
+          "spoken_correct": {
+            "hits": 61,
+            "n": 96,
+            "rate": 0.6354166666666666
+          },
+          "spoken_matches_text": {
+            "hits": 63,
+            "n": 96,
+            "rate": 0.65625
+          },
+          "spoken_agrees_with_off": {
+            "hits": 58,
+            "n": 96,
+            "rate": 0.6041666666666666
+          }
+        },
+        "H": {
+          "answered": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_correct": {
+            "hits": 47,
+            "n": 48,
+            "rate": 0.9791666666666666
+          },
+          "text_identical_to_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_number_agrees_with_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "spoken_correct": {
+            "hits": 28,
+            "n": 48,
+            "rate": 0.5833333333333334
+          },
+          "spoken_matches_text": {
+            "hits": 29,
+            "n": 48,
+            "rate": 0.6041666666666666
+          },
+          "spoken_agrees_with_off": {
+            "hits": 28,
+            "n": 48,
+            "rate": 0.5833333333333334
+          }
+        },
+        "D1-D6": {
+          "answered": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_correct": {
+            "hits": 47,
+            "n": 48,
+            "rate": 0.9791666666666666
+          },
+          "text_identical_to_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_number_agrees_with_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "spoken_correct": {
+            "hits": 33,
+            "n": 48,
+            "rate": 0.6875
+          },
+          "spoken_matches_text": {
+            "hits": 34,
+            "n": 48,
+            "rate": 0.7083333333333334
+          },
+          "spoken_agrees_with_off": {
+            "hits": 30,
+            "n": 48,
+            "rate": 0.625
+          }
+        }
+      },
+      "e2e_ms": {
+        "n": 96,
+        "mean": 4056.5303208774517,
+        "p50": 4377.5088929978665,
+        "p95": 6358.188292506384,
+        "max": 7091.949240013491
+      },
+      "audio_duration_ms": {
+        "n": 96,
+        "mean": 1332.7083333333333,
+        "p50": 1336.875,
+        "p95": 1836.875,
+        "max": 2056.875
+      },
+      "errors": {},
+      "text_differences_from_off": [],
+      "wrong_text_answers": [
+        {
+          "slot": 13,
+          "document": "D1",
+          "answer": "8201",
+          "text": "2394",
+          "transcript": "2394"
+        },
+        {
+          "slot": 28,
+          "document": "H",
+          "answer": "4024",
+          "text": "5317",
+          "transcript": "5317"
+        }
+      ]
+    },
+    {
+      "prefix_tokens": 8192,
+      "mode": "two_level",
+      "max_concurrency": 16,
+      "file": "8K-two_level/accuracy-c16/results.json",
+      "peak_in_flight": 16,
+      "elapsed_seconds": 7.364799906034023,
+      "audio_tokens": 250,
+      "source_tokens": {
+        "local_compute": 19186.0,
+        "local_cache_hit": 391024.0,
+        "external_kv_transfer": 379152.0
+      },
+      "groups": {
+        "all": {
+          "answered": {
+            "hits": 96,
+            "n": 96,
+            "rate": 1.0
+          },
+          "text_correct": {
+            "hits": 96,
+            "n": 96,
+            "rate": 1.0
+          },
+          "text_identical_to_off": {
+            "hits": 96,
+            "n": 96,
+            "rate": 1.0
+          },
+          "text_number_agrees_with_off": {
+            "hits": 96,
+            "n": 96,
+            "rate": 1.0
+          },
+          "spoken_correct": {
+            "hits": 59,
+            "n": 96,
+            "rate": 0.6145833333333334
+          },
+          "spoken_matches_text": {
+            "hits": 59,
+            "n": 96,
+            "rate": 0.6145833333333334
+          },
+          "spoken_agrees_with_off": {
+            "hits": 57,
+            "n": 96,
+            "rate": 0.59375
+          }
+        },
+        "H": {
+          "answered": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_correct": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_identical_to_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_number_agrees_with_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "spoken_correct": {
+            "hits": 32,
+            "n": 48,
+            "rate": 0.6666666666666666
+          },
+          "spoken_matches_text": {
+            "hits": 32,
+            "n": 48,
+            "rate": 0.6666666666666666
+          },
+          "spoken_agrees_with_off": {
+            "hits": 32,
+            "n": 48,
+            "rate": 0.6666666666666666
+          }
+        },
+        "D1-D6": {
+          "answered": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_correct": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_identical_to_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_number_agrees_with_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "spoken_correct": {
+            "hits": 27,
+            "n": 48,
+            "rate": 0.5625
+          },
+          "spoken_matches_text": {
+            "hits": 27,
+            "n": 48,
+            "rate": 0.5625
+          },
+          "spoken_agrees_with_off": {
+            "hits": 25,
+            "n": 48,
+            "rate": 0.5208333333333334
+          }
+        }
+      },
+      "e2e_ms": {
+        "n": 96,
+        "mean": 1145.1271887102241,
+        "p50": 1103.40242300299,
+        "p95": 1712.1256929967785,
+        "max": 2074.313587974757
+      },
+      "audio_duration_ms": {
+        "n": 96,
+        "mean": 1406.875,
+        "p50": 1336.875,
+        "p95": 1976.875,
+        "max": 2376.875
+      },
+      "errors": {},
+      "text_differences_from_off": [],
+      "wrong_text_answers": []
+    },
+    {
+      "prefix_tokens": 8192,
+      "mode": "two_level",
+      "max_concurrency": 32,
+      "file": "8K-two_level/accuracy-c32/results.json",
+      "peak_in_flight": 32,
+      "elapsed_seconds": 7.299844385008328,
+      "audio_tokens": 250,
+      "source_tokens": {
+        "local_compute": 27309.0,
+        "local_cache_hit": 375328.0,
+        "external_kv_transfer": 386736.0
+      },
+      "groups": {
+        "all": {
+          "answered": {
+            "hits": 96,
+            "n": 96,
+            "rate": 1.0
+          },
+          "text_correct": {
+            "hits": 94,
+            "n": 96,
+            "rate": 0.9791666666666666
+          },
+          "text_identical_to_off": {
+            "hits": 96,
+            "n": 96,
+            "rate": 1.0
+          },
+          "text_number_agrees_with_off": {
+            "hits": 96,
+            "n": 96,
+            "rate": 1.0
+          },
+          "spoken_correct": {
+            "hits": 49,
+            "n": 96,
+            "rate": 0.5104166666666666
+          },
+          "spoken_matches_text": {
+            "hits": 50,
+            "n": 96,
+            "rate": 0.5208333333333334
+          },
+          "spoken_agrees_with_off": {
+            "hits": 50,
+            "n": 96,
+            "rate": 0.5208333333333334
+          }
+        },
+        "H": {
+          "answered": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_correct": {
+            "hits": 47,
+            "n": 48,
+            "rate": 0.9791666666666666
+          },
+          "text_identical_to_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_number_agrees_with_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "spoken_correct": {
+            "hits": 25,
+            "n": 48,
+            "rate": 0.5208333333333334
+          },
+          "spoken_matches_text": {
+            "hits": 25,
+            "n": 48,
+            "rate": 0.5208333333333334
+          },
+          "spoken_agrees_with_off": {
+            "hits": 25,
+            "n": 48,
+            "rate": 0.5208333333333334
+          }
+        },
+        "D1-D6": {
+          "answered": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_correct": {
+            "hits": 47,
+            "n": 48,
+            "rate": 0.9791666666666666
+          },
+          "text_identical_to_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_number_agrees_with_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "spoken_correct": {
+            "hits": 24,
+            "n": 48,
+            "rate": 0.5
+          },
+          "spoken_matches_text": {
+            "hits": 25,
+            "n": 48,
+            "rate": 0.5208333333333334
+          },
+          "spoken_agrees_with_off": {
+            "hits": 25,
+            "n": 48,
+            "rate": 0.5208333333333334
+          }
+        }
+      },
+      "e2e_ms": {
+        "n": 96,
+        "mean": 2029.5341837293865,
+        "p50": 2219.475379999494,
+        "p95": 2603.6672395275673,
+        "max": 4237.406981992535
+      },
+      "audio_duration_ms": {
+        "n": 96,
+        "mean": 1525.2083333333333,
+        "p50": 1336.875,
+        "p95": 1916.875,
+        "max": 19976.875
+      },
+      "errors": {},
+      "text_differences_from_off": [],
+      "wrong_text_answers": [
+        {
+          "slot": 13,
+          "document": "D1",
+          "answer": "8201",
+          "text": "2394",
+          "transcript": "2394"
+        },
+        {
+          "slot": 28,
+          "document": "H",
+          "answer": "4024",
+          "text": "5317",
+          "transcript": "533117"
+        }
+      ]
+    },
+    {
+      "prefix_tokens": 16384,
+      "mode": "off",
+      "max_concurrency": 16,
+      "file": "16K-off/accuracy-c16/results.json",
+      "peak_in_flight": 16,
+      "elapsed_seconds": 49.74599153304007,
+      "audio_tokens": 250,
+      "source_tokens": {
+        "local_compute": 1575818.0,
+        "local_cache_hit": 0.0,
+        "external_kv_transfer": 0.0
+      },
+      "groups": {
+        "all": {
+          "answered": {
+            "hits": 96,
+            "n": 96,
+            "rate": 1.0
+          },
+          "text_correct": {
+            "hits": 95,
+            "n": 96,
+            "rate": 0.9895833333333334
+          },
+          "text_identical_to_off": {
+            "hits": 96,
+            "n": 96,
+            "rate": 1.0
+          },
+          "text_number_agrees_with_off": {
+            "hits": 96,
+            "n": 96,
+            "rate": 1.0
+          },
+          "spoken_correct": {
+            "hits": 60,
+            "n": 96,
+            "rate": 0.625
+          },
+          "spoken_matches_text": {
+            "hits": 61,
+            "n": 96,
+            "rate": 0.6354166666666666
+          },
+          "spoken_agrees_with_off": {
+            "hits": 96,
+            "n": 96,
+            "rate": 1.0
+          }
+        },
+        "H": {
+          "answered": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_correct": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_identical_to_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_number_agrees_with_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "spoken_correct": {
+            "hits": 33,
+            "n": 48,
+            "rate": 0.6875
+          },
+          "spoken_matches_text": {
+            "hits": 33,
+            "n": 48,
+            "rate": 0.6875
+          },
+          "spoken_agrees_with_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          }
+        },
+        "D1-D6": {
+          "answered": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_correct": {
+            "hits": 47,
+            "n": 48,
+            "rate": 0.9791666666666666
+          },
+          "text_identical_to_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_number_agrees_with_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "spoken_correct": {
+            "hits": 27,
+            "n": 48,
+            "rate": 0.5625
+          },
+          "spoken_matches_text": {
+            "hits": 28,
+            "n": 48,
+            "rate": 0.5833333333333334
+          },
+          "spoken_agrees_with_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          }
+        }
+      },
+      "e2e_ms": {
+        "n": 96,
+        "mean": 7661.460444312373,
+        "p50": 8201.240049500484,
+        "p95": 8326.223857482546,
+        "max": 9916.012282017618
+      },
+      "audio_duration_ms": {
+        "n": 96,
+        "mean": 1701.875,
+        "p50": 1336.875,
+        "p95": 1816.875,
+        "max": 19976.875
+      },
+      "errors": {},
+      "text_differences_from_off": [],
+      "wrong_text_answers": [
+        {
+          "slot": 37,
+          "document": "D1",
+          "answer": "2397",
+          "text": "7557",
+          "transcript": "7557"
+        }
+      ]
+    },
+    {
+      "prefix_tokens": 16384,
+      "mode": "off",
+      "max_concurrency": 32,
+      "file": "16K-off/accuracy-c32/results.json",
+      "peak_in_flight": 32,
+      "elapsed_seconds": 49.68539008998778,
+      "audio_tokens": 250,
+      "source_tokens": {
+        "local_compute": 1575818.0,
+        "local_cache_hit": 0.0,
+        "external_kv_transfer": 0.0
+      },
+      "groups": {
+        "all": {
+          "answered": {
+            "hits": 96,
+            "n": 96,
+            "rate": 1.0
+          },
+          "text_correct": {
+            "hits": 94,
+            "n": 96,
+            "rate": 0.9791666666666666
+          },
+          "text_identical_to_off": {
+            "hits": 96,
+            "n": 96,
+            "rate": 1.0
+          },
+          "text_number_agrees_with_off": {
+            "hits": 96,
+            "n": 96,
+            "rate": 1.0
+          },
+          "spoken_correct": {
+            "hits": 47,
+            "n": 96,
+            "rate": 0.4895833333333333
+          },
+          "spoken_matches_text": {
+            "hits": 49,
+            "n": 96,
+            "rate": 0.5104166666666666
+          },
+          "spoken_agrees_with_off": {
+            "hits": 96,
+            "n": 96,
+            "rate": 1.0
+          }
+        },
+        "H": {
+          "answered": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_correct": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_identical_to_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_number_agrees_with_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "spoken_correct": {
+            "hits": 24,
+            "n": 48,
+            "rate": 0.5
+          },
+          "spoken_matches_text": {
+            "hits": 24,
+            "n": 48,
+            "rate": 0.5
+          },
+          "spoken_agrees_with_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          }
+        },
+        "D1-D6": {
+          "answered": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_correct": {
+            "hits": 46,
+            "n": 48,
+            "rate": 0.9583333333333334
+          },
+          "text_identical_to_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_number_agrees_with_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "spoken_correct": {
+            "hits": 23,
+            "n": 48,
+            "rate": 0.4791666666666667
+          },
+          "spoken_matches_text": {
+            "hits": 25,
+            "n": 48,
+            "rate": 0.5208333333333334
+          },
+          "spoken_agrees_with_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          }
+        }
+      },
+      "e2e_ms": {
+        "n": 96,
+        "mean": 13890.374016261072,
+        "p50": 16372.124525980325,
+        "p95": 16705.31428772665,
+        "max": 18178.105355997104
+      },
+      "audio_duration_ms": {
+        "n": 96,
+        "mean": 1288.5416666666667,
+        "p50": 1256.875,
+        "p95": 1656.875,
+        "max": 1816.875
+      },
+      "errors": {},
+      "text_differences_from_off": [],
+      "wrong_text_answers": [
+        {
+          "slot": 45,
+          "document": "D5",
+          "answer": "5065",
+          "text": "373",
+          "transcript": "373"
+        },
+        {
+          "slot": 55,
+          "document": "D4",
+          "answer": "1589",
+          "text": "9107",
+          "transcript": "9107"
+        }
+      ]
+    },
+    {
+      "prefix_tokens": 16384,
+      "mode": "local",
+      "max_concurrency": 16,
+      "file": "16K-local/accuracy-c16/results.json",
+      "peak_in_flight": 16,
+      "elapsed_seconds": 25.552527071966324,
+      "audio_tokens": 250,
+      "source_tokens": {
+        "local_compute": 789386.0,
+        "local_cache_hit": 786432.0,
+        "external_kv_transfer": 0.0
+      },
+      "groups": {
+        "all": {
+          "answered": {
+            "hits": 96,
+            "n": 96,
+            "rate": 1.0
+          },
+          "text_correct": {
+            "hits": 95,
+            "n": 96,
+            "rate": 0.9895833333333334
+          },
+          "text_identical_to_off": {
+            "hits": 96,
+            "n": 96,
+            "rate": 1.0
+          },
+          "text_number_agrees_with_off": {
+            "hits": 96,
+            "n": 96,
+            "rate": 1.0
+          },
+          "spoken_correct": {
+            "hits": 56,
+            "n": 96,
+            "rate": 0.5833333333333334
+          },
+          "spoken_matches_text": {
+            "hits": 57,
+            "n": 96,
+            "rate": 0.59375
+          },
+          "spoken_agrees_with_off": {
+            "hits": 69,
+            "n": 96,
+            "rate": 0.71875
+          }
+        },
+        "H": {
+          "answered": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_correct": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_identical_to_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_number_agrees_with_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "spoken_correct": {
+            "hits": 31,
+            "n": 48,
+            "rate": 0.6458333333333334
+          },
+          "spoken_matches_text": {
+            "hits": 31,
+            "n": 48,
+            "rate": 0.6458333333333334
+          },
+          "spoken_agrees_with_off": {
+            "hits": 29,
+            "n": 48,
+            "rate": 0.6041666666666666
+          }
+        },
+        "D1-D6": {
+          "answered": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_correct": {
+            "hits": 47,
+            "n": 48,
+            "rate": 0.9791666666666666
+          },
+          "text_identical_to_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_number_agrees_with_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "spoken_correct": {
+            "hits": 25,
+            "n": 48,
+            "rate": 0.5208333333333334
+          },
+          "spoken_matches_text": {
+            "hits": 26,
+            "n": 48,
+            "rate": 0.5416666666666666
+          },
+          "spoken_agrees_with_off": {
+            "hits": 40,
+            "n": 48,
+            "rate": 0.8333333333333334
+          }
+        }
+      },
+      "e2e_ms": {
+        "n": 96,
+        "mean": 3870.968284363092,
+        "p50": 4129.11491948762,
+        "p95": 4907.930871748249,
+        "max": 5947.726531012449
+      },
+      "audio_duration_ms": {
+        "n": 96,
+        "mean": 1716.875,
+        "p50": 1336.875,
+        "p95": 1816.875,
+        "max": 19976.875
+      },
+      "errors": {},
+      "text_differences_from_off": [],
+      "wrong_text_answers": [
+        {
+          "slot": 37,
+          "document": "D1",
+          "answer": "2397",
+          "text": "7557",
+          "transcript": "7557"
+        }
+      ]
+    },
+    {
+      "prefix_tokens": 16384,
+      "mode": "local",
+      "max_concurrency": 32,
+      "file": "16K-local/accuracy-c32/results.json",
+      "peak_in_flight": 32,
+      "elapsed_seconds": 25.211849419982173,
+      "audio_tokens": 250,
+      "source_tokens": {
+        "local_compute": 789370.0,
+        "local_cache_hit": 786448.0,
+        "external_kv_transfer": 0.0
+      },
+      "groups": {
+        "all": {
+          "answered": {
+            "hits": 96,
+            "n": 96,
+            "rate": 1.0
+          },
+          "text_correct": {
+            "hits": 94,
+            "n": 96,
+            "rate": 0.9791666666666666
+          },
+          "text_identical_to_off": {
+            "hits": 96,
+            "n": 96,
+            "rate": 1.0
+          },
+          "text_number_agrees_with_off": {
+            "hits": 96,
+            "n": 96,
+            "rate": 1.0
+          },
+          "spoken_correct": {
+            "hits": 54,
+            "n": 96,
+            "rate": 0.5625
+          },
+          "spoken_matches_text": {
+            "hits": 55,
+            "n": 96,
+            "rate": 0.5729166666666666
+          },
+          "spoken_agrees_with_off": {
+            "hits": 70,
+            "n": 96,
+            "rate": 0.7291666666666666
+          }
+        },
+        "H": {
+          "answered": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_correct": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_identical_to_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_number_agrees_with_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "spoken_correct": {
+            "hits": 27,
+            "n": 48,
+            "rate": 0.5625
+          },
+          "spoken_matches_text": {
+            "hits": 27,
+            "n": 48,
+            "rate": 0.5625
+          },
+          "spoken_agrees_with_off": {
+            "hits": 29,
+            "n": 48,
+            "rate": 0.6041666666666666
+          }
+        },
+        "D1-D6": {
+          "answered": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_correct": {
+            "hits": 46,
+            "n": 48,
+            "rate": 0.9583333333333334
+          },
+          "text_identical_to_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_number_agrees_with_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "spoken_correct": {
+            "hits": 27,
+            "n": 48,
+            "rate": 0.5625
+          },
+          "spoken_matches_text": {
+            "hits": 28,
+            "n": 48,
+            "rate": 0.5833333333333334
+          },
+          "spoken_agrees_with_off": {
+            "hits": 41,
+            "n": 48,
+            "rate": 0.8541666666666666
+          }
+        }
+      },
+      "e2e_ms": {
+        "n": 96,
+        "mean": 7042.720274737803,
+        "p50": 8194.309623504523,
+        "p95": 8620.45582527935,
+        "max": 9345.130540023092
+      },
+      "audio_duration_ms": {
+        "n": 96,
+        "mean": 1319.375,
+        "p50": 1256.875,
+        "p95": 1676.875,
+        "max": 2456.875
+      },
+      "errors": {},
+      "text_differences_from_off": [],
+      "wrong_text_answers": [
+        {
+          "slot": 45,
+          "document": "D5",
+          "answer": "5065",
+          "text": "373",
+          "transcript": "373"
+        },
+        {
+          "slot": 55,
+          "document": "D4",
+          "answer": "1589",
+          "text": "9107",
+          "transcript": "\u4e5d\u5e7a\u96f6\u4e03\u3002"
+        }
+      ]
+    },
+    {
+      "prefix_tokens": 16384,
+      "mode": "mooncake",
+      "max_concurrency": 16,
+      "file": "16K-mooncake/accuracy-c16/results.json",
+      "peak_in_flight": 16,
+      "elapsed_seconds": 28.492628653999418,
+      "audio_tokens": 250,
+      "source_tokens": {
+        "local_compute": 510810.0,
+        "local_cache_hit": 0.0,
+        "external_kv_transfer": 1065008.0
+      },
+      "groups": {
+        "all": {
+          "answered": {
+            "hits": 96,
+            "n": 96,
+            "rate": 1.0
+          },
+          "text_correct": {
+            "hits": 96,
+            "n": 96,
+            "rate": 1.0
+          },
+          "text_identical_to_off": {
+            "hits": 95,
+            "n": 96,
+            "rate": 0.9895833333333334
+          },
+          "text_number_agrees_with_off": {
+            "hits": 95,
+            "n": 96,
+            "rate": 0.9895833333333334
+          },
+          "spoken_correct": {
+            "hits": 54,
+            "n": 96,
+            "rate": 0.5625
+          },
+          "spoken_matches_text": {
+            "hits": 54,
+            "n": 96,
+            "rate": 0.5625
+          },
+          "spoken_agrees_with_off": {
+            "hits": 60,
+            "n": 96,
+            "rate": 0.625
+          }
+        },
+        "H": {
+          "answered": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_correct": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_identical_to_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_number_agrees_with_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "spoken_correct": {
+            "hits": 31,
+            "n": 48,
+            "rate": 0.6458333333333334
+          },
+          "spoken_matches_text": {
+            "hits": 31,
+            "n": 48,
+            "rate": 0.6458333333333334
+          },
+          "spoken_agrees_with_off": {
+            "hits": 32,
+            "n": 48,
+            "rate": 0.6666666666666666
+          }
+        },
+        "D1-D6": {
+          "answered": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_correct": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_identical_to_off": {
+            "hits": 47,
+            "n": 48,
+            "rate": 0.9791666666666666
+          },
+          "text_number_agrees_with_off": {
+            "hits": 47,
+            "n": 48,
+            "rate": 0.9791666666666666
+          },
+          "spoken_correct": {
+            "hits": 23,
+            "n": 48,
+            "rate": 0.4791666666666667
+          },
+          "spoken_matches_text": {
+            "hits": 23,
+            "n": 48,
+            "rate": 0.4791666666666667
+          },
+          "spoken_agrees_with_off": {
+            "hits": 28,
+            "n": 48,
+            "rate": 0.5833333333333334
+          }
+        }
+      },
+      "e2e_ms": {
+        "n": 96,
+        "mean": 4414.196257059909,
+        "p50": 4500.6512139807455,
+        "p95": 5603.3642910042545,
+        "max": 6274.445396033116
+      },
+      "audio_duration_ms": {
+        "n": 96,
+        "mean": 1728.5416666666667,
+        "p50": 1336.875,
+        "p95": 1816.875,
+        "max": 19976.875
+      },
+      "errors": {},
+      "text_differences_from_off": [
+        {
+          "slot": 37,
+          "document": "D1",
+          "answer": "2397",
+          "text": "2397",
+          "off_text": "7557",
+          "transcript": "200 300 97"
+        }
+      ],
+      "wrong_text_answers": []
+    },
+    {
+      "prefix_tokens": 16384,
+      "mode": "mooncake",
+      "max_concurrency": 32,
+      "file": "16K-mooncake/accuracy-c32/results.json",
+      "peak_in_flight": 32,
+      "elapsed_seconds": 29.13058069400722,
+      "audio_tokens": 250,
+      "source_tokens": {
+        "local_compute": 527002.0,
+        "local_cache_hit": 0.0,
+        "external_kv_transfer": 1048816.0
+      },
+      "groups": {
+        "all": {
+          "answered": {
+            "hits": 96,
+            "n": 96,
+            "rate": 1.0
+          },
+          "text_correct": {
+            "hits": 94,
+            "n": 96,
+            "rate": 0.9791666666666666
+          },
+          "text_identical_to_off": {
+            "hits": 95,
+            "n": 96,
+            "rate": 0.9895833333333334
+          },
+          "text_number_agrees_with_off": {
+            "hits": 95,
+            "n": 96,
+            "rate": 0.9895833333333334
+          },
+          "spoken_correct": {
+            "hits": 54,
+            "n": 96,
+            "rate": 0.5625
+          },
+          "spoken_matches_text": {
+            "hits": 56,
+            "n": 96,
+            "rate": 0.5833333333333334
+          },
+          "spoken_agrees_with_off": {
+            "hits": 61,
+            "n": 96,
+            "rate": 0.6354166666666666
+          }
+        },
+        "H": {
+          "answered": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_correct": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_identical_to_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_number_agrees_with_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "spoken_correct": {
+            "hits": 29,
+            "n": 48,
+            "rate": 0.6041666666666666
+          },
+          "spoken_matches_text": {
+            "hits": 29,
+            "n": 48,
+            "rate": 0.6041666666666666
+          },
+          "spoken_agrees_with_off": {
+            "hits": 30,
+            "n": 48,
+            "rate": 0.625
+          }
+        },
+        "D1-D6": {
+          "answered": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_correct": {
+            "hits": 46,
+            "n": 48,
+            "rate": 0.9583333333333334
+          },
+          "text_identical_to_off": {
+            "hits": 47,
+            "n": 48,
+            "rate": 0.9791666666666666
+          },
+          "text_number_agrees_with_off": {
+            "hits": 47,
+            "n": 48,
+            "rate": 0.9791666666666666
+          },
+          "spoken_correct": {
+            "hits": 25,
+            "n": 48,
+            "rate": 0.5208333333333334
+          },
+          "spoken_matches_text": {
+            "hits": 27,
+            "n": 48,
+            "rate": 0.5625
+          },
+          "spoken_agrees_with_off": {
+            "hits": 31,
+            "n": 48,
+            "rate": 0.6458333333333334
+          }
+        }
+      },
+      "e2e_ms": {
+        "n": 96,
+        "mean": 8156.458571730279,
+        "p50": 9169.899250991875,
+        "p95": 10245.268275743001,
+        "max": 10649.710141005926
+      },
+      "audio_duration_ms": {
+        "n": 96,
+        "mean": 1311.0416666666667,
+        "p50": 1256.875,
+        "p95": 1756.875,
+        "max": 2056.875
+      },
+      "errors": {},
+      "text_differences_from_off": [
+        {
+          "slot": 55,
+          "document": "D4",
+          "answer": "1589",
+          "text": "7471",
+          "off_text": "9107",
+          "transcript": "7471"
+        }
+      ],
+      "wrong_text_answers": [
+        {
+          "slot": 45,
+          "document": "D5",
+          "answer": "5065",
+          "text": "373",
+          "transcript": "373"
+        },
+        {
+          "slot": 55,
+          "document": "D4",
+          "answer": "1589",
+          "text": "7471",
+          "transcript": "7471"
+        }
+      ]
+    },
+    {
+      "prefix_tokens": 16384,
+      "mode": "two_level",
+      "max_concurrency": 16,
+      "file": "16K-two_level/accuracy-c16/results.json",
+      "peak_in_flight": 16,
+      "elapsed_seconds": 14.695752162020653,
+      "audio_tokens": 250,
+      "source_tokens": null,
+      "groups": {
+        "all": {
+          "answered": {
+            "hits": 95,
+            "n": 96,
+            "rate": 0.9895833333333334
+          },
+          "text_correct": {
+            "hits": 93,
+            "n": 96,
+            "rate": 0.96875
+          },
+          "text_identical_to_off": {
+            "hits": 94,
+            "n": 95,
+            "rate": 0.9894736842105263
+          },
+          "text_number_agrees_with_off": {
+            "hits": 94,
+            "n": 95,
+            "rate": 0.9894736842105263
+          },
+          "spoken_correct": {
+            "hits": 59,
+            "n": 95,
+            "rate": 0.6210526315789474
+          },
+          "spoken_matches_text": {
+            "hits": 61,
+            "n": 95,
+            "rate": 0.6421052631578947
+          },
+          "spoken_agrees_with_off": {
+            "hits": 48,
+            "n": 95,
+            "rate": 0.5052631578947369
+          }
+        },
+        "H": {
+          "answered": {
+            "hits": 47,
+            "n": 48,
+            "rate": 0.9791666666666666
+          },
+          "text_correct": {
+            "hits": 46,
+            "n": 48,
+            "rate": 0.9583333333333334
+          },
+          "text_identical_to_off": {
+            "hits": 46,
+            "n": 47,
+            "rate": 0.9787234042553191
+          },
+          "text_number_agrees_with_off": {
+            "hits": 46,
+            "n": 47,
+            "rate": 0.9787234042553191
+          },
+          "spoken_correct": {
+            "hits": 28,
+            "n": 47,
+            "rate": 0.5957446808510638
+          },
+          "spoken_matches_text": {
+            "hits": 29,
+            "n": 47,
+            "rate": 0.6170212765957447
+          },
+          "spoken_agrees_with_off": {
+            "hits": 24,
+            "n": 47,
+            "rate": 0.5106382978723404
+          }
+        },
+        "D1-D6": {
+          "answered": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_correct": {
+            "hits": 47,
+            "n": 48,
+            "rate": 0.9791666666666666
+          },
+          "text_identical_to_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_number_agrees_with_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "spoken_correct": {
+            "hits": 31,
+            "n": 48,
+            "rate": 0.6458333333333334
+          },
+          "spoken_matches_text": {
+            "hits": 32,
+            "n": 48,
+            "rate": 0.6666666666666666
+          },
+          "spoken_agrees_with_off": {
+            "hits": 24,
+            "n": 48,
+            "rate": 0.5
+          }
+        }
+      },
+      "e2e_ms": {
+        "n": 95,
+        "mean": 2242.1983475441507,
+        "p50": 2408.5427449899726,
+        "p95": 3076.3185673742555,
+        "max": 3385.9980340348557
+      },
+      "audio_duration_ms": {
+        "n": 95,
+        "mean": 1393.296052631579,
+        "p50": 1336.875,
+        "p95": 2080.875,
+        "max": 2936.875
+      },
+      "errors": {
+        "ServerDisconnectedError: Server disconnected": 1
+      },
+      "text_differences_from_off": [
+        {
+          "slot": 10,
+          "document": "H",
+          "answer": "9910",
+          "text": "1951",
+          "off_text": "9910",
+          "transcript": "1951"
+        }
+      ],
+      "wrong_text_answers": [
+        {
+          "slot": 10,
+          "document": "H",
+          "answer": "9910",
+          "text": "1951",
+          "transcript": "1951"
+        },
+        {
+          "slot": 37,
+          "document": "D1",
+          "answer": "2397",
+          "text": "7557",
+          "transcript": "7557"
+        }
+      ]
+    },
+    {
+      "prefix_tokens": 16384,
+      "mode": "two_level",
+      "max_concurrency": 32,
+      "file": "16K-two_level/accuracy-c32/results.json",
+      "peak_in_flight": 32,
+      "elapsed_seconds": 11.409983433026355,
+      "audio_tokens": 250,
+      "source_tokens": {
+        "local_compute": 35338.0,
+        "local_cache_hit": 752272.0,
+        "external_kv_transfer": 788208.0
+      },
+      "groups": {
+        "all": {
+          "answered": {
+            "hits": 96,
+            "n": 96,
+            "rate": 1.0
+          },
+          "text_correct": {
+            "hits": 94,
+            "n": 96,
+            "rate": 0.9791666666666666
+          },
+          "text_identical_to_off": {
+            "hits": 96,
+            "n": 96,
+            "rate": 1.0
+          },
+          "text_number_agrees_with_off": {
+            "hits": 96,
+            "n": 96,
+            "rate": 1.0
+          },
+          "spoken_correct": {
+            "hits": 54,
+            "n": 96,
+            "rate": 0.5625
+          },
+          "spoken_matches_text": {
+            "hits": 56,
+            "n": 96,
+            "rate": 0.5833333333333334
+          },
+          "spoken_agrees_with_off": {
+            "hits": 48,
+            "n": 96,
+            "rate": 0.5
+          }
+        },
+        "H": {
+          "answered": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_correct": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_identical_to_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_number_agrees_with_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "spoken_correct": {
+            "hits": 31,
+            "n": 48,
+            "rate": 0.6458333333333334
+          },
+          "spoken_matches_text": {
+            "hits": 31,
+            "n": 48,
+            "rate": 0.6458333333333334
+          },
+          "spoken_agrees_with_off": {
+            "hits": 24,
+            "n": 48,
+            "rate": 0.5
+          }
+        },
+        "D1-D6": {
+          "answered": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_correct": {
+            "hits": 46,
+            "n": 48,
+            "rate": 0.9583333333333334
+          },
+          "text_identical_to_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "text_number_agrees_with_off": {
+            "hits": 48,
+            "n": 48,
+            "rate": 1.0
+          },
+          "spoken_correct": {
+            "hits": 23,
+            "n": 48,
+            "rate": 0.4791666666666667
+          },
+          "spoken_matches_text": {
+            "hits": 25,
+            "n": 48,
+            "rate": 0.5208333333333334
+          },
+          "spoken_agrees_with_off": {
+            "hits": 24,
+            "n": 48,
+            "rate": 0.5
+          }
+        }
+      },
+      "e2e_ms": {
+        "n": 96,
+        "mean": 3383.7008304199117,
+        "p50": 3487.8023364872206,
+        "p95": 4828.296608247911,
+        "max": 4900.532550003845
+      },
+      "audio_duration_ms": {
+        "n": 96,
+        "mean": 1314.375,
+        "p50": 1336.875,
+        "p95": 1736.875,
+        "max": 1976.875
+      },
+      "errors": {},
+      "text_differences_from_off": [],
+      "wrong_text_answers": [
+        {
+          "slot": 45,
+          "document": "D5",
+          "answer": "5065",
+          "text": "373",
+          "transcript": "373"
+        },
+        {
+          "slot": 55,
+          "document": "D4",
+          "answer": "1589",
+          "text": "9107",
+          "transcript": "9107"
+        }
+      ]
+    }
+  ],
+  "by_mode": {
+    "off": {
+      "answered.hits": 576,
+      "answered.n": 576,
+      "text_correct.hits": 571,
+      "text_correct.n": 576,
+      "text_identical_to_off.hits": 576,
+      "text_identical_to_off.n": 576,
+      "text_number_agrees_with_off.hits": 576,
+      "text_number_agrees_with_off.n": 576,
+      "spoken_correct.hits": 321,
+      "spoken_correct.n": 576,
+      "spoken_matches_text.hits": 325,
+      "spoken_matches_text.n": 576,
+      "spoken_agrees_with_off.hits": 576,
+      "spoken_agrees_with_off.n": 576
+    },
+    "local": {
+      "answered.hits": 576,
+      "answered.n": 576,
+      "text_correct.hits": 571,
+      "text_correct.n": 576,
+      "text_identical_to_off.hits": 576,
+      "text_identical_to_off.n": 576,
+      "text_number_agrees_with_off.hits": 576,
+      "text_number_agrees_with_off.n": 576,
+      "spoken_correct.hits": 337,
+      "spoken_correct.n": 576,
+      "spoken_matches_text.hits": 339,
+      "spoken_matches_text.n": 576,
+      "spoken_agrees_with_off.hits": 337,
+      "spoken_agrees_with_off.n": 576
+    },
+    "mooncake": {
+      "answered.hits": 576,
+      "answered.n": 576,
+      "text_correct.hits": 572,
+      "text_correct.n": 576,
+      "text_identical_to_off.hits": 574,
+      "text_identical_to_off.n": 576,
+      "text_number_agrees_with_off.hits": 574,
+      "text_number_agrees_with_off.n": 576,
+      "spoken_correct.hits": 346,
+      "spoken_correct.n": 576,
+      "spoken_matches_text.hits": 350,
+      "spoken_matches_text.n": 576,
+      "spoken_agrees_with_off.hits": 342,
+      "spoken_agrees_with_off.n": 576
+    },
+    "two_level": {
+      "answered.hits": 575,
+      "answered.n": 576,
+      "text_correct.hits": 569,
+      "text_correct.n": 576,
+      "text_identical_to_off.hits": 574,
+      "text_identical_to_off.n": 575,
+      "text_number_agrees_with_off.hits": 574,
+      "text_number_agrees_with_off.n": 575,
+      "spoken_correct.hits": 323,
+      "spoken_correct.n": 575,
+      "spoken_matches_text.hits": 328,
+      "spoken_matches_text.n": 575,
+      "spoken_agrees_with_off.hits": 294,
+      "spoken_agrees_with_off.n": 575
+    }
+  },
+  "transcripts": 2303,
+  "method": "Answers are the first number other than the entry id. Spoken answers come from the off deployment transcribing each saved WAV; digits are preferred, then English number words."
+}

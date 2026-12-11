@@ -1,0 +1,15 @@
+2026-12-10T22:18:22-07:00
+gpu-node-1
+job=37508279 account=account gpu=0,1 revision=d9dfb7a0bc3bf33585b951181d4e40845726c588
+name, uuid, memory.total [MiB], driver_version, pci.bus_id
+NVIDIA H200 NVL, GPU-00000000-0000-0000-0000-000000000001, 143771 MiB, 620.70.06, 00000000:03:00.0
+NVIDIA H200 NVL, GPU-00000000-0000-0000-0000-000000000002, 143771 MiB, 620.70.06, 00000000:42:00.0
+driver library: ['/usr/lib64/libcuda.so.620.70.06']
+CUDA driver device count: 2
+cuda:0 context, allocation, memset and readback passed
+cuda:1 context, allocation, memset and readback passed
+2.14.0+cu132 0.35.0 cudnn 92501
+vllm_omni_commit=d9dfb7a0bc3bf33585b951181d4e40845726c588 plus experiment patch:
+3a7bc382a5465a1a8b9bc54adced678f2ae0aac527a37236d1652cb9af5761d7  /scratch/user/pr10491-retest-20261203/v035-20261209/ab-polling/omni-polling-ab.patch
+patched vllm_omni/distributed/kv_transfer/mooncake/connector.py ad1d1302e0463a1620a3af5e53f1202557b3b6d8
+patched connector imports: /tmp/pr10491-abpoll-37508279.p8UFgq/omni-d9dfb7a0b/vllm_omni/distributed/kv_transfer/mooncake/connector.py
