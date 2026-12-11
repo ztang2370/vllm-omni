@@ -2,13 +2,16 @@
 
 Raw records behind the vLLM 0.35.0 results in
 [vllm-project/vllm-omni#10491](https://github.com/vllm-project/vllm-omni/pull/10491).
-The vLLM 0.35.0 runs measured vLLM-Omni `d9dfb7a0bc3bf33585b951181d4e40845726c588`;
-the later PR commits change one code comment and fix a mypy error in a test.
+The vLLM 0.35.0 benchmark runs measured vLLM-Omni
+`d9dfb7a0bc3bf33585b951181d4e40845726c588`. The later PR commits change only
+comments, test names and design docs, and fix a mypy error in one test. The CPU
+tests, pre-commit hooks and GPU acceptance tests (on 2× A100) were rerun at
+`1d5cf630c52947f1de104184ad40d07b557a337e`.
 
 Environment: vLLM 0.35.0 (`4cc0dd4cb`), PyTorch 2.14.0+cu132, cuDNN 9.25.1,
 Mooncake 0.3.14; Qwen/Qwen3-Omni-30B-A3B-Instruct at
 `26291f793822fb6be9555850f06dfe95f2d7e695`; 2× H200 NVL (driver 620.70.06), and
-2× A100 80GB PCIe for the A100 acceptance run. Each run's `environment.log`
+2× A100 80GB PCIe for the A100 acceptance runs. Each run's `environment.log`
 records its GPUs, packages and commit; each deployment's `deploy.yaml`,
 `store.json` and `manifest.json` record its configuration.
 
@@ -18,17 +21,26 @@ Directory names use `off` = No cache, `local` = Local-only,
 | PR result | Files |
 | --- | --- |
 | Throughput, E2E latency and TTFT tables | [`concurrency/summary.txt`](vllm-0.35.0/concurrency-37444605/concurrency/summary.txt), computed by `summarize.py` from the per-request records in `<prefix>-<mode>/c{1,16,32}/round-N.json` |
-| Accuracy table | [`concurrency/accuracy.txt`](vllm-0.35.0/concurrency-37444605/concurrency/accuracy.txt). Every answer's text, expected number and audio SHA-256 is in `<prefix>-<mode>/accuracy-c{16,32}/results.json`, next to the returned audio (`NNN.wav`, 2,304 files); the questions are in `accuracy.jsonl` and the transcripts in `asr/transcripts.json`. |
+| Accuracy table | [`concurrency/accuracy.txt`](vllm-0.35.0/concurrency-37444605/concurrency/accuracy.txt). Every answer's text, expected number and `audio_sha256` is in `<prefix>-<mode>/accuracy-c{16,32}/results.json`, next to the returned audio (`NNN.wav`, 2,304 files); the questions are in `accuracy.jsonl` and the transcripts in `asr/transcripts.json`. |
 | Restore declines | `raw_stage0_deltas["joint_load.rejected.time_seconds_count"]` in `c*/round-N.json` (timed rounds) and `accuracy-c*/results.json` (accuracy phase) |
 | First vLLM 0.35.0 run | [`vllm-0.35.0/concurrency-37412591`](vllm-0.35.0/concurrency-37412591): its summary and accuracy tables |
-| Transfer-polling A/B | [`vllm-0.35.0/polling-ab-37508279`](vllm-0.35.0/polling-ab-37508279): `poll/` and `nopoll/` arms, the experiment-only [`omni-polling-ab.patch`](vllm-0.35.0/polling-ab-37508279/omni-polling-ab.patch) applied on `d9dfb7a0b`, and each cell's `server.log` with its `PR10491-ADMIT` admission lines |
-| vLLM 0.34.0 comparison | [`vllm-0.34.0/concurrency-37234831`](vllm-0.34.0/concurrency-37234831), at `2b24e7c2545f663d7b07b80b10b4ff4d30443ba6` with the same harness and workload |
-| CPU tests and ruff | [`tests/cpu-37410783.log`](tests/cpu-37410783.log) |
-| GPU acceptance tests | [`tests/acceptance-h200-37412590`](tests/acceptance-h200-37412590) and [`tests/acceptance-a100-37412592`](tests/acceptance-a100-37412592): `pytest.log`, `junit.xml` and `exit-code.txt` for each suite |
+| Transfer-polling A/B | [`vllm-0.35.0/polling-ab-37508279`](vllm-0.35.0/polling-ab-37508279): `poll/` and `nopoll/` arms with each cell's accuracy answers and audio (1,152 WAVs), the experiment-only [`omni-polling-ab.patch`](vllm-0.35.0/polling-ab-37508279/omni-polling-ab.patch) applied on `d9dfb7a0b`, and each cell's `server.log` with its `PR10491-ADMIT` admission lines |
+| vLLM 0.34.0 comparison | [`vllm-0.34.0/concurrency-37234831`](vllm-0.34.0/concurrency-37234831), at `2b24e7c2545f663d7b07b80b10b4ff4d30443ba6` with the same harness and workload, including its accuracy answers and audio (2,303 WAVs: one 16K Combined request at concurrency 16 failed in the client with "Server disconnected" and has none) |
+| CPU tests and ruff | [`tests/cpu-37540982.log`](tests/cpu-37540982.log) at `1d5cf630c`; [`tests/cpu-37410783.log`](tests/cpu-37410783.log) at `d9dfb7a0b` |
+| Pre-commit hooks | [`tests/pre-commit-1d5cf630c.log`](tests/pre-commit-1d5cf630c.log): every applicable hook, including the manual-stage mypy 3.11 to 3.13 |
+| GPU acceptance tests | [`tests/acceptance-a100-37541842`](tests/acceptance-a100-37541842) at `1d5cf630c`; [`tests/acceptance-h200-37412590`](tests/acceptance-h200-37412590) and [`tests/acceptance-a100-37412592`](tests/acceptance-a100-37412592) at `d9dfb7a0b`: `pytest.log`, `junit.xml` and `exit-code.txt` for each suite |
+
+Each job served a `git archive` export of its commit. An export is not a
+repository, so the `diff` field in `manifest.json` holds a failed `git diff`,
+not a clean-tree record. Instead, each matrix run's `environment.log` lists the
+blob hashes of `manager.py`, `connector.py` and `qwen3_omni_moe.yaml`, which
+match those files at the run's commit. The A/B log lists the patched
+connector's blob, which equals `d9dfb7a0b`'s connector with the patch applied.
 
 Only these files were published. The matrix runs' server and Store logs, metric
 snapshots and the tensors the acceptance tests compare stay on the cluster. Account-specific
 strings were replaced: the username in paths (`user`), the allocation
 (`account`), the cluster name, node names (`gpu-node-N`), private addresses
-(`10.0.0.N`) and GPU UUIDs. The WAVs are unchanged, so the SHA-256 values in
-`results.json` match them. [`SHA256SUMS`](SHA256SUMS) covers every file.
+(`10.0.0.N`) and GPU UUIDs. The WAVs are unchanged. Each record's
+`audio_sha256` is the SHA-256 of its WAV's PCM data chunk, not of the whole
+file. [`SHA256SUMS`](SHA256SUMS) covers every file.

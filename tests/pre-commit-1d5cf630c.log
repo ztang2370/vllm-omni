@@ -1,0 +1,101 @@
+pre-commit hooks from .pre-commit-config.yaml at 1d5cf630c52947f1de104184ad40d07b557a337e, run from their cached
+environments on the files the PR changes against merge base
+38b17eb67d91b696254b0bc882d9795311a41724 (ruff 0.14.10, typos, markdownlint-cli2,
+the repository's local checks, and mypy 1.11.1 for Python 3.10 to 3.13;
+mypy 3.11 to 3.13 are manual-stage hooks). Every hook exited 0.
+Files (32):
+  docs/configuration/kv_offload.md
+  docs/design/feature/mooncake_kv_hs_cache.md
+  docs/design/feature/prefix_caching.md
+  docs/design/module/ar_runtime.md
+  docs/design/qwen3_omni_streaming_performance.md
+  tests/core/sched/test_connector_stats_retention.py
+  tests/core/test_prefix_cache.py
+  tests/core/test_prefix_cache_block_ledger.py
+  tests/core/test_prefix_cache_runner_mixin.py
+  tests/distributed/test_mooncake_connector.py
+  tests/distributed/test_mooncake_hs_store.py
+  tests/engine/mooncake_helpers.py
+  tests/engine/test_map_offload_config.py
+  tests/engine/test_mooncake_duplex_consistency_qwen3.py
+  tests/engine/test_mooncake_turn_consistency_qwen3.py
+  tests/model_executor/models/qwen3_omni/test_qwen3_omni_code2wav_cudnn.py
+  tests/model_executor/models/qwen3_omni/test_qwen3_omni_code2wav_dtype.py
+  tests/worker_v2/test_mooncake_capture.py
+  tests/worker_v2/test_prefix_cache.py
+  vllm_omni/core/prefix_cache/block_pool.py
+  vllm_omni/core/prefix_cache/group_view.py
+  vllm_omni/core/prefix_cache/manager.py
+  vllm_omni/core/prefix_cache/runner_mixin.py
+  vllm_omni/core/sched/omni_scheduler_mixin.py
+  vllm_omni/distributed/kv_transfer/mooncake/config.py
+  vllm_omni/distributed/kv_transfer/mooncake/connector.py
+  vllm_omni/distributed/kv_transfer/mooncake/thinker_captures.py
+  vllm_omni/engine/arg_utils.py
+  vllm_omni/model_executor/models/qwen3_omni/qwen3_omni_code2wav.py
+  vllm_omni/worker/gpu_ar_worker.py
+  vllm_omni/worker_v2/mooncake_capture.py
+  vllm_omni/worker_v2/prefix_cache.py
+
+== debug-statements: exit 0
+(no output)
+
+== end-of-file-fixer: exit 0
+(no output)
+
+== mixed-line-ending: exit 0
+(no output)
+
+== trailing-whitespace: exit 0
+(no output)
+
+== ruff-check: exit 0
+All checks passed!
+
+== ruff-format: exit 0
+27 files already formatted
+
+== typos: exit 0
+(no output)
+
+== markdownlint-cli2: exit 0
+markdownlint-cli2 v0.23.2 (markdownlint v0.41.1)
+Finding: docs/configuration/kv_offload.md docs/design/feature/mooncake_kv_hs_cache.md docs/design/feature/prefix_caching.md docs/design/module/ar_runtime.md docs/design/qwen3_omni_streaming_performance.md
+Linting: 5 files
+Summary: 0 issues in 0 files
+
+== check-mark: exit 0
+(no output)
+
+== check-spdx-header: exit 0
+(no output)
+
+== check-forbidden-imports: exit 0
+(no output)
+
+== check-torch-cuda-call: exit 0
+(no output)
+
+== mypy-3.10: exit 0
+Success: no issues found in 12 source files
+Success: no issues found in 14 source files
+$ mypy --python-version 3.10 
+$ mypy --python-version 3.10 --follow-imports skip tests
+
+== mypy-3.11: exit 0
+Success: no issues found in 12 source files
+Success: no issues found in 14 source files
+$ mypy --python-version 3.11 
+$ mypy --python-version 3.11 --follow-imports skip tests
+
+== mypy-3.12: exit 0
+Success: no issues found in 12 source files
+Success: no issues found in 14 source files
+$ mypy --python-version 3.12 
+$ mypy --python-version 3.12 --follow-imports skip tests
+
+== mypy-3.13: exit 0
+Success: no issues found in 12 source files
+Success: no issues found in 14 source files
+$ mypy --python-version 3.13 
+$ mypy --python-version 3.13 --follow-imports skip tests

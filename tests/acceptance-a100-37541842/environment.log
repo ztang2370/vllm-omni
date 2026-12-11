@@ -1,0 +1,16 @@
+2026-12-11T06:30:25-07:00
+gpu-node-4
+job=37541842 partition=aa100 account=account gpu=0,1 head=1d5cf630c52947f1de104184ad40d07b557a337e
+turn_limit=40m duplex_limit=20m
+CUDA_MPS_PIPE_DIRECTORY=/tmp/pr10491-acc035-37541842.ESAAqR/unreachable-operator-mps (unreachable on purpose)
+name, uuid, memory.total [MiB], driver_version, pci.bus_id
+NVIDIA A100 80GB PCIe, GPU-00000000-0000-0000-0000-000000000008, 81920 MiB, 620.70.06, 00000000:25:00.0
+NVIDIA A100 80GB PCIe, GPU-00000000-0000-0000-0000-000000000009, 81920 MiB, 620.70.06, 00000000:81:00.0
+driver library: ['/usr/lib64/libcuda.so.620.70.06']
+CUDA driver device count: 2
+cuda:0 context, allocation, memset and readback passed
+cuda:1 context, allocation, memset and readback passed
+2.14.0+cu132 0.35.0 0.3.14 cudnn 92501
+staged 1d5cf630c52947f1de104184ad40d07b557a337e at /tmp/pr10491-acc035-37541842.ESAAqR/head/vllm_omni version=0.35.0.dev0+g1d5cf630c
+121:          codec_cudnn_benchmark: true
+20:        block_size: null
