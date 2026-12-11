@@ -3,7 +3,7 @@
 Raw records behind the vLLM 0.35.0 results in
 [vllm-project/vllm-omni#10491](https://github.com/vllm-project/vllm-omni/pull/10491).
 The vLLM 0.35.0 runs measured vLLM-Omni `d9dfb7a0bc3bf33585b951181d4e40845726c588`;
-the PR head `0ffd0cfb8` changes only one code comment after it.
+the later PR commits change one code comment and fix a mypy error in a test.
 
 Environment: vLLM 0.35.0 (`4cc0dd4cb`), PyTorch 2.14.0+cu132, cuDNN 9.25.1,
 Mooncake 0.3.14; Qwen/Qwen3-Omni-30B-A3B-Instruct at
