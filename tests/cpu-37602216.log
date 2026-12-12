@@ -1,7 +1,7 @@
-head=1d5cf630c52947f1de104184ad40d07b557a337e
-W1211 02:00:05.636000 4129995 /scratch/user/pr10491-retest-20261203/runtime-035/venv/lib/python3.12/site-packages/torch/utils/cpp_extension.py:183] No CUDA runtime is found, using CUDA_HOME='/usr/local/cuda'
+head=75ac33e062138e5e66431b0afa7228e32ad0b878
+W1211 14:36:29.652000 2217014 /scratch/user/pr10491-retest-20261203/runtime-035/venv/lib/python3.12/site-packages/torch/utils/cpp_extension.py:183] No CUDA runtime is found, using CUDA_HOME='/usr/local/cuda'
 Failed to import from vllm._C: ModuleNotFoundError("No module named 'vllm._C'")
-torch 2.14.0+cu132 vllm 0.35.0 mooncake 0.3.14 omni /tmp/pr10491-cpu035-37540982.joMsHZ/head/vllm_omni/__init__.py
+torch 2.14.0+cu132 vllm 0.35.0 mooncake 0.3.14 omni /tmp/pr10491-cpu035-37602216.c1SVVz/head/vllm_omni/__init__.py
 == ruff 0.14.10 on 27 files changed against main
 All checks passed!
 27 files already formatted
@@ -9,7 +9,7 @@ All checks passed!
 All checks passed!
 27 files already formatted
 == duplex overlay on cuda
-W1211 02:01:32.686000 4131127 /scratch/user/pr10491-retest-20261203/runtime-035/venv/lib/python3.12/site-packages/torch/utils/cpp_extension.py:183] No CUDA runtime is found, using CUDA_HOME='/usr/local/cuda'
+W1211 14:44:30.204000 2225175 /scratch/user/pr10491-retest-20261203/runtime-035/venv/lib/python3.12/site-packages/torch/utils/cpp_extension.py:183] No CUDA runtime is found, using CUDA_HOME='/usr/local/cuda'
 Failed to import from vllm._C: ModuleNotFoundError("No module named 'vllm._C'")
 thinker block_size on cuda: 16
 == mixed local/external-prefix save and recovery tests (review 6272935384)
@@ -22,7 +22,7 @@ tests/distributed/test_mooncake_connector.py::test_build_connector_meta_saves_on
 tests/distributed/test_mooncake_connector.py::test_build_connector_meta_saves_only_new_blocks_after_mixed_hit[one-new-block] PASSED [ 75%]
 tests/distributed/test_mooncake_connector.py::test_failed_mixed_load_saves_recomputed_suffix_when_local_prefix_is_kept PASSED [ 87%]
 tests/distributed/test_mooncake_connector.py::test_hs_read_starts_only_pools_with_work_to_overlap[mixed-batches] PASSED [100%]
-====================== 8 passed, 129 deselected in 0.95s =======================
+====================== 8 passed, 130 deselected in 3.54s =======================
 mixed_rc=0
 == startup guard and Talker input layer on vLLM 0.35's served Thinker config
 tests/distributed/test_mooncake_connector.py::test_supported_turn_configuration_passes_startup_guard PASSED [  5%]
@@ -44,7 +44,7 @@ tests/distributed/test_mooncake_connector.py::test_non_cuda_platform_fails_at_st
 tests/distributed/test_mooncake_connector.py::test_unsupported_kv_layout_fails_at_startup[groups0] PASSED [ 89%]
 tests/distributed/test_mooncake_connector.py::test_unsupported_kv_layout_fails_at_startup[groups1] PASSED [ 94%]
 tests/distributed/test_mooncake_connector.py::test_hs_layer_comes_from_the_full_checkpoint_config PASSED [100%]
-====================== 19 passed, 118 deselected in 0.17s ======================
+====================== 19 passed, 119 deselected in 0.17s ======================
 guard_rc=0
 == pytest
 ../../../scratch/user/pr10491-retest-20261203/runtime-035/venv/lib/python3.12/site-packages/flashinfer/gemm/kernels/cute_dsl/low_latency_blockscaled_gemm.py:120
@@ -74,7 +74,7 @@ guard_rc=0
     from cutlass.utils import TensorMapManager, TensorMapUpdateMode
 
 vllm_omni/protocol/realtime/audio.py:17
-  /tmp/pr10491-cpu035-37540982.joMsHZ/head/vllm_omni/protocol/realtime/audio.py:17: DeprecationWarning: 'audioop' is deprecated and slated for removal in Python 3.13
+  /tmp/pr10491-cpu035-37602216.c1SVVz/head/vllm_omni/protocol/realtime/audio.py:17: DeprecationWarning: 'audioop' is deprecated and slated for removal in Python 3.13
     from audioop import alaw2lin, lin2alaw, lin2ulaw, ulaw2lin
 
 -- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
@@ -86,6 +86,6 @@ SKIPPED [4] tests/model_executor/models/qwen3_omni/test_qwen3_omni_code2wav_cudn
 SKIPPED [1] tests/model_executor/models/qwen3_omni/test_qwen3_omni_code2wav_cudnn.py:98: requires CUDA
 SKIPPED [2] tests/model_executor/models/qwen3_omni/test_qwen3_omni_code2wav_cudnn.py:118: requires CUDA
 SKIPPED [1] tests/model_executor/models/qwen3_omni/test_qwen3_omni_code2wav_cudnn.py:139: requires CUDA
-509 passed, 11 skipped, 18 warnings in 27.35s
+510 passed, 11 skipped, 18 warnings in 56.87s
 pytest_rc=0
 failures=0

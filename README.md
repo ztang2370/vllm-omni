@@ -3,10 +3,11 @@
 Raw records behind the vLLM 0.35.0 results in
 [vllm-project/vllm-omni#10491](https://github.com/vllm-project/vllm-omni/pull/10491).
 The vLLM 0.35.0 benchmark runs measured vLLM-Omni
-`d9dfb7a0bc3bf33585b951181d4e40845726c588`. The later PR commits change only
-comments, test names and design docs, and fix a mypy error in one test. The CPU
-tests, pre-commit hooks and GPU acceptance tests (on 2× A100) were rerun at
-`1d5cf630c52947f1de104184ad40d07b557a337e`.
+`d9dfb7a0bc3bf33585b951181d4e40845726c588`. The later PR commits change
+comments, test names and docs, fix a mypy error in one test, remove a test-only
+connector method and reject duplex sessions with local prefix caching at
+startup. The CPU tests, pre-commit hooks and GPU acceptance tests were rerun at
+`75ac33e062138e5e66431b0afa7228e32ad0b878`.
 
 Environment: vLLM 0.35.0 (`4cc0dd4cb`), PyTorch 2.14.0+cu132, cuDNN 9.25.1,
 Mooncake 0.3.14; Qwen/Qwen3-Omni-30B-A3B-Instruct at
@@ -26,9 +27,9 @@ Directory names use `off` = No cache, `local` = Local-only,
 | First vLLM 0.35.0 run | [`vllm-0.35.0/concurrency-37412591`](vllm-0.35.0/concurrency-37412591): its summary and accuracy tables |
 | Transfer-polling A/B | [`vllm-0.35.0/polling-ab-37508279`](vllm-0.35.0/polling-ab-37508279): `poll/` and `nopoll/` arms with each cell's accuracy answers and audio (1,152 WAVs), the experiment-only [`omni-polling-ab.patch`](vllm-0.35.0/polling-ab-37508279/omni-polling-ab.patch) applied on `d9dfb7a0b`, and each cell's `server.log` with its `PR10491-ADMIT` admission lines |
 | vLLM 0.34.0 comparison | [`vllm-0.34.0/concurrency-37234831`](vllm-0.34.0/concurrency-37234831), at `2b24e7c2545f663d7b07b80b10b4ff4d30443ba6` with the same harness and workload, including its accuracy answers and audio (2,303 WAVs: one 16K Combined request at concurrency 16 failed in the client with "Server disconnected" and has none) |
-| CPU tests and ruff | [`tests/cpu-37540982.log`](tests/cpu-37540982.log) at `1d5cf630c`; [`tests/cpu-37410783.log`](tests/cpu-37410783.log) at `d9dfb7a0b` |
-| Pre-commit hooks | [`tests/pre-commit-1d5cf630c.log`](tests/pre-commit-1d5cf630c.log): every applicable hook, including the manual-stage mypy 3.11 to 3.13 |
-| GPU acceptance tests | [`tests/acceptance-a100-37541842`](tests/acceptance-a100-37541842) at `1d5cf630c`; [`tests/acceptance-h200-37412590`](tests/acceptance-h200-37412590) and [`tests/acceptance-a100-37412592`](tests/acceptance-a100-37412592) at `d9dfb7a0b`: `pytest.log`, `junit.xml` and `exit-code.txt` for each suite |
+| CPU tests and ruff | [`tests/cpu-37602216.log`](tests/cpu-37602216.log) at `75ac33e06`; [`tests/cpu-37410783.log`](tests/cpu-37410783.log) at `d9dfb7a0b` |
+| Pre-commit hooks | [`tests/pre-commit-75ac33e06.log`](tests/pre-commit-75ac33e06.log): every applicable hook, including the manual-stage mypy 3.11 to 3.13 |
+| GPU acceptance tests | [`tests/acceptance-h200-37602217`](tests/acceptance-h200-37602217) at `75ac33e06`; [`tests/acceptance-h200-37412590`](tests/acceptance-h200-37412590) and [`tests/acceptance-a100-37412592`](tests/acceptance-a100-37412592) at `d9dfb7a0b`: `pytest.log`, `junit.xml` and `exit-code.txt` for each suite |
 
 Each job served a `git archive` export of its commit. An export is not a
 repository, so the `diff` field in `manifest.json` holds a failed `git diff`,

@@ -1,4 +1,4 @@
-pre-commit hooks from .pre-commit-config.yaml at 1d5cf630c52947f1de104184ad40d07b557a337e, run from their cached
+pre-commit hooks from .pre-commit-config.yaml at 75ac33e062138e5e66431b0afa7228e32ad0b878, run from their cached
 environments on the files the PR changes against merge base
 38b17eb67d91b696254b0bc882d9795311a41724 (ruff 0.14.10, typos, markdownlint-cli2,
 the repository's local checks, and mypy 1.11.1 for Python 3.10 to 3.13;

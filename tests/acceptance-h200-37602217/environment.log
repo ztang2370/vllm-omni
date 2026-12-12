@@ -1,0 +1,16 @@
+2026-12-11T21:12:27-07:00
+gpu-node-1
+job=37602217 partition=ah200 account=account gpu=0,1 head=75ac33e062138e5e66431b0afa7228e32ad0b878
+turn_limit=25m duplex_limit=12m
+CUDA_MPS_PIPE_DIRECTORY=/tmp/pr10491-acc035-37602217.UM9GCv/unreachable-operator-mps (unreachable on purpose)
+name, uuid, memory.total [MiB], driver_version, pci.bus_id
+NVIDIA H200 NVL, GPU-00000000-0000-0000-0000-000000000010, 143771 MiB, 620.70.06, 00000000:42:00.0
+NVIDIA H200 NVL, GPU-00000000-0000-0000-0000-000000000011, 143771 MiB, 620.70.06, 00000000:C7:00.0
+driver library: ['/usr/lib64/libcuda.so.620.70.06']
+CUDA driver device count: 2
+cuda:0 context, allocation, memset and readback passed
+cuda:1 context, allocation, memset and readback passed
+2.14.0+cu132 0.35.0 0.3.14 cudnn 92501
+staged 75ac33e062138e5e66431b0afa7228e32ad0b878 at /tmp/pr10491-acc035-37602217.UM9GCv/head/vllm_omni version=0.35.0.dev0+g75ac33e06
+121:          codec_cudnn_benchmark: true
+20:        block_size: null
