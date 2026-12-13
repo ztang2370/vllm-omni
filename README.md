@@ -7,7 +7,8 @@ The vLLM 0.35.0 benchmark runs measured vLLM-Omni
 comments, test names and docs, fix a mypy error in one test, remove a test-only
 connector method and reject duplex sessions with local prefix caching at
 startup. The CPU tests, pre-commit hooks and GPU acceptance tests were rerun at
-`75ac33e062138e5e66431b0afa7228e32ad0b878`.
+`75ac33e062138e5e66431b0afa7228e32ad0b878`, where the batch-invariant exactness
+run and the Code2Wav batch-size check also ran.
 
 Environment: vLLM 0.35.0 (`4cc0dd4cb`), PyTorch 2.14.0+cu132, cuDNN 9.25.1,
 Mooncake 0.3.14; Qwen/Qwen3-Omni-30B-A3B-Instruct at
@@ -24,7 +25,9 @@ Directory names use `off` = No cache, `local` = Local-only,
 | Throughput, E2E latency and TTFT tables | [`concurrency/summary.txt`](vllm-0.35.0/concurrency-37444605/concurrency/summary.txt), computed by `summarize.py` from the per-request records in `<prefix>-<mode>/c{1,16,32}/round-N.json` |
 | Accuracy table | [`concurrency/accuracy.txt`](vllm-0.35.0/concurrency-37444605/concurrency/accuracy.txt). Every answer's text, expected number and `audio_sha256` is in `<prefix>-<mode>/accuracy-c{16,32}/results.json`, next to the returned audio (`NNN.wav`, 2,304 files); the questions are in `accuracy.jsonl` and the transcripts in `asr/transcripts.json`. |
 | Restore declines | `raw_stage0_deltas["joint_load.rejected.time_seconds_count"]` in `c*/round-N.json` (timed rounds) and `accuracy-c*/results.json` (accuracy phase) |
-| First vLLM 0.35.0 run | [`vllm-0.35.0/concurrency-37412591`](vllm-0.35.0/concurrency-37412591): its summary and accuracy tables |
+| Exactness under concurrency | [`vllm-0.35.0/batch-invariant-37700236`](vllm-0.35.0/batch-invariant-37700236), at `75ac33e06` with `VLLM_BATCH_INVARIANT=1`: the 16K workload on five deployments (`16K-off`, `16K-two_level`, `16K-local`, `16K-mooncake`, then `16K-off-repeat`). [`concurrency/exactness.txt`](vllm-0.35.0/batch-invariant-37700236/concurrency/exactness.txt) compares every request with `16K-off` (`compare_exact.py`); each request's text and `audio_sha256` are in `c*/round-N.json` and `accuracy-c*/results.json`. WAVs: every `16K-off` answer and the 83 cached answers whose audio differs from it; every other cached answer has the same `audio_sha256` as its `16K-off` answer. [`analysis/`](vllm-0.35.0/batch-invariant-37700236/analysis) locates each difference (`audio-diff.txt`), compares when chunks reached the client (`chunk-timing.txt`) and quotes each server log's last Code2Wav decoder counts (`code2wav-paths.txt`: no windowed fallback) |
+| Code2Wav batch-size check | [`vllm-0.35.0/code2wav-batch-37716374`](vllm-0.35.0/code2wav-batch-37716374): on one H200 with `VLLM_BATCH_INVARIANT=1`, `codec_batch_check.py` decodes the same codes for 8 requests through Code2Wav's incremental graphs with 1 to 8 requests per call; [`codec-batch.log`](vllm-0.35.0/code2wav-batch-37716374/codec-batch.log) summarizes `codec-batch.json` |
+| First vLLM 0.35.0 run | [`vllm-0.35.0/concurrency-37412591`](vllm-0.35.0/concurrency-37412591): its summary and accuracy tables, and the 16K Local-only answers in `concurrency/16K-local/accuracy-c{16,32}/results.json` with their audio (154 WAVs; the 38 requests that failed in the client have none) |
 | Transfer-polling A/B | [`vllm-0.35.0/polling-ab-37508279`](vllm-0.35.0/polling-ab-37508279): `poll/` and `nopoll/` arms with each cell's accuracy answers and audio (1,152 WAVs), the experiment-only [`omni-polling-ab.patch`](vllm-0.35.0/polling-ab-37508279/omni-polling-ab.patch) applied on `d9dfb7a0b`, and each cell's `server.log` with its `PR10491-ADMIT` admission lines |
 | vLLM 0.34.0 comparison | [`vllm-0.34.0/concurrency-37234831`](vllm-0.34.0/concurrency-37234831), at `2b24e7c2545f663d7b07b80b10b4ff4d30443ba6` with the same harness and workload, including its accuracy answers and audio (2,303 WAVs: one 16K Combined request at concurrency 16 failed in the client with "Server disconnected" and has none) |
 | CPU tests and ruff | [`tests/cpu-37602216.log`](tests/cpu-37602216.log) at `75ac33e06`; [`tests/cpu-37410783.log`](tests/cpu-37410783.log) at `d9dfb7a0b` |
@@ -39,7 +42,8 @@ match those files at the run's commit. The A/B log lists the patched
 connector's blob, which equals `d9dfb7a0b`'s connector with the patch applied.
 
 Only these files were published. The matrix runs' server and Store logs, metric
-snapshots and the tensors the acceptance tests compare stay on the cluster. Account-specific
+snapshots and the tensors the acceptance tests compare stay on the cluster
+(`code2wav-paths.txt` quotes one line from each exactness-run server log). Account-specific
 strings were replaced: the username in paths (`user`), the allocation
 (`account`), the cluster name, node names (`gpu-node-N`), private addresses
 (`10.0.0.N`) and GPU UUIDs. The WAVs are unchanged. Each record's

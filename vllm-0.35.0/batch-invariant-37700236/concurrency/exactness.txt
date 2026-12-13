@@ -1,0 +1,28 @@
+deployments: local, mooncake, off, off-repeat, two_level
+identical prompts.jsonl: True; source revisions: ['75ac33e062138e5e66431b0afa7228e32ad0b878']; batch_invariant: ['True']
+off: 612 timed and 192 accuracy requests, 0 failed
+off-repeat vs off: timed text 612/612 identical; accuracy text 192/192, audio 192/192 identical; 0 failed, 0 unmatched
+local vs off: timed text 612/612 identical; accuracy text 192/192, audio 162/192 identical; 0 failed, 0 unmatched
+  accuracy audio differs: ('accuracy-c16', 'D1', 3, '54467')
+  accuracy audio differs: ('accuracy-c16', 'D3', 4, '57633')
+  accuracy audio differs: ('accuracy-c16', 'D3', 5, '22261')
+  accuracy audio differs: ('accuracy-c16', 'D4', 4, '19164')
+  accuracy audio differs: ('accuracy-c16', 'D4', 5, '44900')
+  accuracy audio differs: ('accuracy-c16', 'H', 19, '5228')
+  accuracy audio differs: ('accuracy-c16', 'H', 27, '98462')
+  accuracy audio differs: ('accuracy-c16', 'H', 28, '87894')
+  accuracy audio differs: ('accuracy-c16', 'H', 33, '60235')
+  accuracy audio differs: ('accuracy-c16', 'H', 34, '56253')
+mooncake vs off: timed text 612/612 identical; accuracy text 192/192, audio 192/192 identical; 0 failed, 0 unmatched
+two_level vs off: timed text 612/612 identical; accuracy text 192/192, audio 139/192 identical; 0 failed, 0 unmatched
+  accuracy audio differs: ('accuracy-c16', 'D2', 1, '64680')
+  accuracy audio differs: ('accuracy-c16', 'D2', 5, '37612')
+  accuracy audio differs: ('accuracy-c16', 'D3', 1, '99468')
+  accuracy audio differs: ('accuracy-c16', 'D3', 2, '35429')
+  accuracy audio differs: ('accuracy-c16', 'D4', 0, '73247')
+  accuracy audio differs: ('accuracy-c16', 'D4', 1, '66277')
+  accuracy audio differs: ('accuracy-c16', 'D4', 2, '78119')
+  accuracy audio differs: ('accuracy-c16', 'D6', 6, '88479')
+  accuracy audio differs: ('accuracy-c16', 'H', 4, '60082')
+  accuracy audio differs: ('accuracy-c16', 'H', 11, '39283')
+all compared outputs identical: False

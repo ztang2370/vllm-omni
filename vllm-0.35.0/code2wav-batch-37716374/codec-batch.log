@@ -1,0 +1,9 @@
+[W1212 19:06:35.513787586 Context.cpp:629] Warning: torch.backends.cuda.preferred_blas_library is an experimental feature. If you see any error or unexpected behavior when this flag is set please file an issue on GitHub. (function operator())
+1 per call (repeat): 8/8 identical to 1 per call; max int16 difference 0
+2 per call: 0/8 identical to 1 per call; max int16 difference 400
+3 per call: 0/8 identical to 1 per call; max int16 difference 512
+4 per call: 0/8 identical to 1 per call; max int16 difference 128
+6 per call: 0/8 identical to 1 per call; max int16 difference 576
+8 per call: 0/8 identical to 1 per call; max int16 difference 608
+chunk 1: 8 per call, chunk 2: 1 per call: 0/8 identical to 1 per call; max int16 difference 288
+chunk 1: 1 per call, chunk 2: 8 per call: 0/8 identical to 1 per call; max int16 difference 608

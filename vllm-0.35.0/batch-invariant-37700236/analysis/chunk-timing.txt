@@ -1,0 +1,10 @@
+off accuracy-c16: first chunk near another 0/96, last chunk near another 0/96; WAVs differing from chunk 1: 0, first chunk near another: 0; from chunk 2: 0 (0 two-chunk answers), last chunk near another: 0
+off accuracy-c32: first chunk near another 0/96, last chunk near another 0/96; WAVs differing from chunk 1: 0, first chunk near another: 0; from chunk 2: 0 (0 two-chunk answers), last chunk near another: 0
+off-repeat accuracy-c16: first chunk near another 0/96, last chunk near another 0/96; WAVs differing from chunk 1: 0, first chunk near another: 0; from chunk 2: 0 (0 two-chunk answers), last chunk near another: 0
+off-repeat accuracy-c32: first chunk near another 0/96, last chunk near another 0/96; WAVs differing from chunk 1: 0, first chunk near another: 0; from chunk 2: 0 (0 two-chunk answers), last chunk near another: 0
+mooncake accuracy-c16: first chunk near another 6/96, last chunk near another 0/96; WAVs differing from chunk 1: 0, first chunk near another: 0; from chunk 2: 0 (0 two-chunk answers), last chunk near another: 0
+mooncake accuracy-c32: first chunk near another 2/96, last chunk near another 0/96; WAVs differing from chunk 1: 0, first chunk near another: 0; from chunk 2: 0 (0 two-chunk answers), last chunk near another: 0
+local accuracy-c16: first chunk near another 11/96, last chunk near another 12/96; WAVs differing from chunk 1: 8, first chunk near another: 8; from chunk 2: 2 (2 two-chunk answers), last chunk near another: 2
+local accuracy-c32: first chunk near another 15/96, last chunk near another 22/96; WAVs differing from chunk 1: 12, first chunk near another: 12; from chunk 2: 8 (8 two-chunk answers), last chunk near another: 8
+two_level accuracy-c16: first chunk near another 26/96, last chunk near another 23/96; WAVs differing from chunk 1: 8, first chunk near another: 8; from chunk 2: 14 (14 two-chunk answers), last chunk near another: 14
+two_level accuracy-c32: first chunk near another 26/96, last chunk near another 25/96; WAVs differing from chunk 1: 16, first chunk near another: 16; from chunk 2: 15 (15 two-chunk answers), last chunk near another: 15

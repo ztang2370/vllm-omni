@@ -1,0 +1,6 @@
+# Last Code2Wav incremental-decoder summary line in each deployment server.log (codec_stream.py logs it every 128 calls).
+16K-off: Code2Wav incremental codec batch 2432: cumulative first=867 continuation=1565 fallback=0, active=0
+16K-two_level: Code2Wav incremental codec batch 1920: cumulative first=852 continuation=1548 fallback=0, active=2
+16K-local: Code2Wav incremental codec batch 2304: cumulative first=855 continuation=1552 fallback=0, active=1
+16K-mooncake: Code2Wav incremental codec batch 2304: cumulative first=843 continuation=1540 fallback=0, active=1
+16K-off-repeat: Code2Wav incremental codec batch 2432: cumulative first=867 continuation=1565 fallback=0, active=0

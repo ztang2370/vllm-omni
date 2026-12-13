@@ -1,0 +1,584 @@
+{
+ "prefix": "16K",
+ "deployments": {
+  "local": {
+   "mode": "local",
+   "batch_invariant": true,
+   "source_revision": "75ac33e062138e5e66431b0afa7228e32ad0b878",
+   "prompts_sha256": "8e0308d1db75778cc50d381df57ea7bc269f65e8e0b39a1791aa1b9017c1425e",
+   "failed": 0,
+   "unmatched": 0
+  },
+  "mooncake": {
+   "mode": "mooncake",
+   "batch_invariant": true,
+   "source_revision": "75ac33e062138e5e66431b0afa7228e32ad0b878",
+   "prompts_sha256": "8e0308d1db75778cc50d381df57ea7bc269f65e8e0b39a1791aa1b9017c1425e",
+   "failed": 0,
+   "unmatched": 0
+  },
+  "off": {
+   "mode": "off",
+   "batch_invariant": true,
+   "source_revision": "75ac33e062138e5e66431b0afa7228e32ad0b878",
+   "prompts_sha256": "8e0308d1db75778cc50d381df57ea7bc269f65e8e0b39a1791aa1b9017c1425e"
+  },
+  "off-repeat": {
+   "mode": "off",
+   "batch_invariant": true,
+   "source_revision": "75ac33e062138e5e66431b0afa7228e32ad0b878",
+   "prompts_sha256": "8e0308d1db75778cc50d381df57ea7bc269f65e8e0b39a1791aa1b9017c1425e",
+   "failed": 0,
+   "unmatched": 0
+  },
+  "two_level": {
+   "mode": "two_level",
+   "batch_invariant": true,
+   "source_revision": "75ac33e062138e5e66431b0afa7228e32ad0b878",
+   "prompts_sha256": "8e0308d1db75778cc50d381df57ea7bc269f65e8e0b39a1791aa1b9017c1425e",
+   "failed": 0,
+   "unmatched": 0
+  }
+ },
+ "timed": {
+  "off-repeat": {
+   "compared": 612,
+   "text_differs": []
+  },
+  "local": {
+   "compared": 612,
+   "text_differs": []
+  },
+  "mooncake": {
+   "compared": 612,
+   "text_differs": []
+  },
+  "two_level": {
+   "compared": 612,
+   "text_differs": []
+  }
+ },
+ "accuracy": {
+  "off-repeat": {
+   "compared": 192,
+   "text_differs": [],
+   "audio_differs": []
+  },
+  "local": {
+   "compared": 192,
+   "text_differs": [],
+   "audio_differs": [
+    [
+     "accuracy-c16",
+     "D1",
+     3,
+     "54467"
+    ],
+    [
+     "accuracy-c16",
+     "D3",
+     4,
+     "57633"
+    ],
+    [
+     "accuracy-c16",
+     "D3",
+     5,
+     "22261"
+    ],
+    [
+     "accuracy-c16",
+     "D4",
+     4,
+     "19164"
+    ],
+    [
+     "accuracy-c16",
+     "D4",
+     5,
+     "44900"
+    ],
+    [
+     "accuracy-c16",
+     "H",
+     19,
+     "5228"
+    ],
+    [
+     "accuracy-c16",
+     "H",
+     27,
+     "98462"
+    ],
+    [
+     "accuracy-c16",
+     "H",
+     28,
+     "87894"
+    ],
+    [
+     "accuracy-c16",
+     "H",
+     33,
+     "60235"
+    ],
+    [
+     "accuracy-c16",
+     "H",
+     34,
+     "56253"
+    ],
+    [
+     "accuracy-c32",
+     "D2",
+     5,
+     "66793"
+    ],
+    [
+     "accuracy-c32",
+     "D2",
+     7,
+     "77122"
+    ],
+    [
+     "accuracy-c32",
+     "D3",
+     4,
+     "30122"
+    ],
+    [
+     "accuracy-c32",
+     "D4",
+     6,
+     "91523"
+    ],
+    [
+     "accuracy-c32",
+     "D4",
+     7,
+     "43308"
+    ],
+    [
+     "accuracy-c32",
+     "D5",
+     1,
+     "42428"
+    ],
+    [
+     "accuracy-c32",
+     "D5",
+     3,
+     "48921"
+    ],
+    [
+     "accuracy-c32",
+     "D6",
+     0,
+     "84311"
+    ],
+    [
+     "accuracy-c32",
+     "D6",
+     4,
+     "57738"
+    ],
+    [
+     "accuracy-c32",
+     "D6",
+     6,
+     "83512"
+    ],
+    [
+     "accuracy-c32",
+     "H",
+     5,
+     "84850"
+    ],
+    [
+     "accuracy-c32",
+     "H",
+     11,
+     "15591"
+    ],
+    [
+     "accuracy-c32",
+     "H",
+     23,
+     "5933"
+    ],
+    [
+     "accuracy-c32",
+     "H",
+     27,
+     "8710"
+    ],
+    [
+     "accuracy-c32",
+     "H",
+     30,
+     "44530"
+    ],
+    [
+     "accuracy-c32",
+     "H",
+     32,
+     "42884"
+    ],
+    [
+     "accuracy-c32",
+     "H",
+     40,
+     "59021"
+    ],
+    [
+     "accuracy-c32",
+     "H",
+     42,
+     "42659"
+    ],
+    [
+     "accuracy-c32",
+     "H",
+     44,
+     "87133"
+    ],
+    [
+     "accuracy-c32",
+     "H",
+     46,
+     "69137"
+    ]
+   ]
+  },
+  "mooncake": {
+   "compared": 192,
+   "text_differs": [],
+   "audio_differs": []
+  },
+  "two_level": {
+   "compared": 192,
+   "text_differs": [],
+   "audio_differs": [
+    [
+     "accuracy-c16",
+     "D2",
+     1,
+     "64680"
+    ],
+    [
+     "accuracy-c16",
+     "D2",
+     5,
+     "37612"
+    ],
+    [
+     "accuracy-c16",
+     "D3",
+     1,
+     "99468"
+    ],
+    [
+     "accuracy-c16",
+     "D3",
+     2,
+     "35429"
+    ],
+    [
+     "accuracy-c16",
+     "D4",
+     0,
+     "73247"
+    ],
+    [
+     "accuracy-c16",
+     "D4",
+     1,
+     "66277"
+    ],
+    [
+     "accuracy-c16",
+     "D4",
+     2,
+     "78119"
+    ],
+    [
+     "accuracy-c16",
+     "D6",
+     6,
+     "88479"
+    ],
+    [
+     "accuracy-c16",
+     "H",
+     4,
+     "60082"
+    ],
+    [
+     "accuracy-c16",
+     "H",
+     11,
+     "39283"
+    ],
+    [
+     "accuracy-c16",
+     "H",
+     14,
+     "47289"
+    ],
+    [
+     "accuracy-c16",
+     "H",
+     15,
+     "86829"
+    ],
+    [
+     "accuracy-c16",
+     "H",
+     16,
+     "82780"
+    ],
+    [
+     "accuracy-c16",
+     "H",
+     21,
+     "91790"
+    ],
+    [
+     "accuracy-c16",
+     "H",
+     22,
+     "5144"
+    ],
+    [
+     "accuracy-c16",
+     "H",
+     26,
+     "5321"
+    ],
+    [
+     "accuracy-c16",
+     "H",
+     27,
+     "98462"
+    ],
+    [
+     "accuracy-c16",
+     "H",
+     32,
+     "98617"
+    ],
+    [
+     "accuracy-c16",
+     "H",
+     35,
+     "37982"
+    ],
+    [
+     "accuracy-c16",
+     "H",
+     38,
+     "21065"
+    ],
+    [
+     "accuracy-c16",
+     "H",
+     43,
+     "58661"
+    ],
+    [
+     "accuracy-c16",
+     "H",
+     44,
+     "41741"
+    ],
+    [
+     "accuracy-c32",
+     "D1",
+     3,
+     "88458"
+    ],
+    [
+     "accuracy-c32",
+     "D1",
+     7,
+     "11706"
+    ],
+    [
+     "accuracy-c32",
+     "D3",
+     0,
+     "44993"
+    ],
+    [
+     "accuracy-c32",
+     "D3",
+     2,
+     "76733"
+    ],
+    [
+     "accuracy-c32",
+     "D4",
+     0,
+     "4001"
+    ],
+    [
+     "accuracy-c32",
+     "D4",
+     3,
+     "31426"
+    ],
+    [
+     "accuracy-c32",
+     "D5",
+     1,
+     "42428"
+    ],
+    [
+     "accuracy-c32",
+     "D5",
+     2,
+     "48627"
+    ],
+    [
+     "accuracy-c32",
+     "D6",
+     1,
+     "12103"
+    ],
+    [
+     "accuracy-c32",
+     "H",
+     10,
+     "41332"
+    ],
+    [
+     "accuracy-c32",
+     "H",
+     12,
+     "82766"
+    ],
+    [
+     "accuracy-c32",
+     "H",
+     13,
+     "96913"
+    ],
+    [
+     "accuracy-c32",
+     "H",
+     14,
+     "13559"
+    ],
+    [
+     "accuracy-c32",
+     "H",
+     15,
+     "5002"
+    ],
+    [
+     "accuracy-c32",
+     "H",
+     16,
+     "50215"
+    ],
+    [
+     "accuracy-c32",
+     "H",
+     18,
+     "14314"
+    ],
+    [
+     "accuracy-c32",
+     "H",
+     22,
+     "79603"
+    ],
+    [
+     "accuracy-c32",
+     "H",
+     23,
+     "5933"
+    ],
+    [
+     "accuracy-c32",
+     "H",
+     29,
+     "13012"
+    ],
+    [
+     "accuracy-c32",
+     "H",
+     30,
+     "44530"
+    ],
+    [
+     "accuracy-c32",
+     "H",
+     34,
+     "79534"
+    ],
+    [
+     "accuracy-c32",
+     "H",
+     36,
+     "44212"
+    ],
+    [
+     "accuracy-c32",
+     "H",
+     37,
+     "29000"
+    ],
+    [
+     "accuracy-c32",
+     "H",
+     38,
+     "97086"
+    ],
+    [
+     "accuracy-c32",
+     "H",
+     39,
+     "21321"
+    ],
+    [
+     "accuracy-c32",
+     "H",
+     40,
+     "59021"
+    ],
+    [
+     "accuracy-c32",
+     "H",
+     42,
+     "42659"
+    ],
+    [
+     "accuracy-c32",
+     "H",
+     43,
+     "79698"
+    ],
+    [
+     "accuracy-c32",
+     "H",
+     44,
+     "87133"
+    ],
+    [
+     "accuracy-c32",
+     "H",
+     45,
+     "52219"
+    ],
+    [
+     "accuracy-c32",
+     "H",
+     47,
+     "19164"
+    ]
+   ]
+  }
+ },
+ "identical": false
+}

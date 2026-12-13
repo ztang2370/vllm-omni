@@ -1,0 +1,4 @@
+off-repeat: 0 WAVs differ; 0 same length; first difference in chunk 1: 0, at or after the chunk 2 boundary: 0; largest int16 difference 0
+local: 30 WAVs differ; 30 same length; first difference in chunk 1: 20, at or after the chunk 2 boundary: 10; largest int16 difference 128
+mooncake: 0 WAVs differ; 0 same length; first difference in chunk 1: 0, at or after the chunk 2 boundary: 0; largest int16 difference 0
+two_level: 53 WAVs differ; 53 same length; first difference in chunk 1: 24, at or after the chunk 2 boundary: 29; largest int16 difference 176
