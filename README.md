@@ -25,6 +25,7 @@ Directory names use `off` = No cache, `local` = Local-only,
 | Throughput, E2E latency and TTFT tables | [`concurrency/summary.txt`](vllm-0.35.0/concurrency-37444605/concurrency/summary.txt), computed by `summarize.py` from the per-request records in `<prefix>-<mode>/c{1,16,32}/round-N.json` |
 | Accuracy table | [`concurrency/accuracy.txt`](vllm-0.35.0/concurrency-37444605/concurrency/accuracy.txt). Every answer's text, expected number and `audio_sha256` is in `<prefix>-<mode>/accuracy-c{16,32}/results.json`, next to the returned audio (`NNN.wav`, 2,304 files); the questions are in `accuracy.jsonl` and the transcripts in `asr/transcripts.json`. |
 | Restore declines | `raw_stage0_deltas["joint_load.rejected.time_seconds_count"]` in `c*/round-N.json` (timed rounds) and `accuracy-c*/results.json` (accuracy phase) |
+| Per-stage and handoff timing | [`analysis/stage-timing.txt`](vllm-0.35.0/concurrency-37444605/analysis/stage-timing.txt), computed by [`stage_timing.py`](vllm-0.35.0/concurrency-37444605/analysis/stage_timing.py) from each deployment's `omni-timing.log` (the server log's `[OmniTiming]` lines: each request's pipeline total and per-stage times) and the per-stage Prometheus histograms in `c*/round-N-{before,after}.txt.gz` (queue, prefill and decode time per stage, inter-stage transfer time, audio underrun and continuity). Each round's lines match its snapshots' request count and latency sum. |
 | Exactness under concurrency | [`vllm-0.35.0/batch-invariant-37700236`](vllm-0.35.0/batch-invariant-37700236), at `75ac33e06` with `VLLM_BATCH_INVARIANT=1`: the 16K workload on five deployments (`16K-off`, `16K-two_level`, `16K-local`, `16K-mooncake`, then `16K-off-repeat`). [`concurrency/exactness.txt`](vllm-0.35.0/batch-invariant-37700236/concurrency/exactness.txt) compares every request with `16K-off` (`compare_exact.py`); each request's text and `audio_sha256` are in `c*/round-N.json` and `accuracy-c*/results.json`. WAVs: every `16K-off` answer and the 83 cached answers whose audio differs from it; every other cached answer has the same `audio_sha256` as its `16K-off` answer. [`analysis/`](vllm-0.35.0/batch-invariant-37700236/analysis) locates each difference (`audio-diff.txt`), compares when chunks reached the client (`chunk-timing.txt`) and quotes each server log's last Code2Wav decoder counts (`code2wav-paths.txt`: no windowed fallback) |
 | Code2Wav batch-size check | [`vllm-0.35.0/code2wav-batch-37716374`](vllm-0.35.0/code2wav-batch-37716374): on one H200 with `VLLM_BATCH_INVARIANT=1`, `codec_batch_check.py` decodes the same codes for 8 requests through Code2Wav's incremental graphs with 1 to 8 requests per call; [`codec-batch.log`](vllm-0.35.0/code2wav-batch-37716374/codec-batch.log) summarizes `codec-batch.json` |
 | First vLLM 0.35.0 run | [`vllm-0.35.0/concurrency-37412591`](vllm-0.35.0/concurrency-37412591): its summary and accuracy tables, and the 16K Local-only answers in `concurrency/16K-local/accuracy-c{16,32}/results.json` with their audio (154 WAVs; the 38 requests that failed in the client have none) |
@@ -42,9 +43,12 @@ blob hashes of `manager.py`, `connector.py` and `qwen3_omni_moe.yaml`, which
 match those files at the run's commit. The A/B log lists the patched
 connector's blob, which equals `d9dfb7a0b`'s connector with the patch applied.
 
-Only these files were published. The matrix runs' server and Store logs, metric
-snapshots and the tensors the acceptance tests compare stay on the cluster
-(`code2wav-paths.txt` quotes one line from each exactness-run server log). Account-specific
+Only these files were published. The tensors the acceptance tests compare, the
+matrix runs' Store logs, and their full server logs and metric snapshots stay
+on the cluster. For the vLLM 0.35.0 matrix run, `omni-timing.log` keeps each
+server log's `[OmniTiming]` lines and the `round-N-{before,after}.txt.gz` copies
+keep the metric families `stage_timing.py` reads; `code2wav-paths.txt` quotes
+one line from each exactness-run server log. Account-specific
 strings were replaced: the username in paths (`user`), the allocation
 (`account`), the cluster name, node names (`gpu-node-N`), private addresses
 (`10.0.0.N`) and GPU UUIDs. The WAVs are unchanged. Each record's

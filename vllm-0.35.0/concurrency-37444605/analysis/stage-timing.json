@@ -1,0 +1,4673 @@
+{
+ "problems": [],
+ "report": {
+  "16K-local": {
+   "cells": {
+    "1": {
+     "checks": [
+      {
+       "audio_lines": 12,
+       "line_total_sum": 8.35,
+       "metric_count": 13.0,
+       "metric_sum": 8.319125890731812,
+       "probe_lines": 1,
+       "requested": 12,
+       "round": 1
+      },
+      {
+       "audio_lines": 12,
+       "line_total_sum": 8.35,
+       "metric_count": 13.0,
+       "metric_sum": 8.326349020004272,
+       "probe_lines": 1,
+       "requested": 12,
+       "round": 2
+      },
+      {
+       "audio_lines": 12,
+       "line_total_sum": 8.35,
+       "metric_count": 13.0,
+       "metric_sum": 8.329087495803833,
+       "probe_lines": 1,
+       "requested": 12,
+       "round": 3
+      }
+     ],
+     "client": {
+      "audio_duration_ms": {
+       "mean": 3816.875,
+       "n": 36,
+       "p100": 3816.875,
+       "p50": 3816.875
+      },
+      "audio_ttfp_ms": {
+       "mean": 469.0307265360995,
+       "n": 36,
+       "p100": 716.6941339382902,
+       "p50": 467.96183701371774
+      },
+      "e2e_ms": {
+       "mean": 709.7354033386283,
+       "n": 36,
+       "p100": 957.9283189959824,
+       "p50": 708.9800289832056
+      },
+      "output_tokens": {
+       "mean": 32.0,
+       "n": 36,
+       "p100": 32,
+       "p50": 32.0
+      },
+      "ttft_ms": {
+       "mean": 287.0886771803877,
+       "n": 36,
+       "p100": 529.1628970298916,
+       "p50": 286.3511405303143
+      }
+     },
+     "histogram_means": {
+      "audio_continuity_ok_rate": 1.0,
+      "audio_rtf": 0.18147089574574465,
+      "audio_ttfp_s": 0.46833449602127075,
+      "audio_underrun_s": 0.0,
+      "hop01_in_flight_ms": 0.0,
+      "hop01_rx_ms": 0.0,
+      "hop01_tx_ms": 0.8865434695811322,
+      "hop12_in_flight_ms": 0.0,
+      "hop12_rx_ms": 0.0,
+      "hop12_tx_ms": 0.9595635993820097,
+      "stage0_decode_s": 0.15480107681837696,
+      "stage0_prefill_s": 0.2506077259223765,
+      "stage0_queue_s": 3.6937569697889e-05,
+      "stage1_decode_s": 0.25974991589707014,
+      "stage1_prefill_s": 0.0799786679692463,
+      "stage1_queue_s": 0.3472262447758112,
+      "stage2_decode_s": 0.2400468545125073,
+      "stage2_prefill_s": 0.007317834986477262,
+      "stage2_queue_s": 0.44470261278911494
+     },
+     "server": {
+      "after_thinker_s": {
+       "mean": 0.25499999999999995,
+       "n": 36,
+       "p100": 0.2599999999999999,
+       "p50": 0.25499999999999995
+      },
+      "stage0_s": {
+       "mean": 0.44000000000000006,
+       "n": 36,
+       "p100": 0.68,
+       "p50": 0.44000000000000006
+      },
+      "stage1_s": {
+       "mean": 0.6855555555555556,
+       "n": 36,
+       "p100": 0.94,
+       "p50": 0.685
+      },
+      "stage2_s": {
+       "mean": 0.6950000000000001,
+       "n": 26,
+       "p100": 0.94,
+       "p50": 0.695
+      },
+      "total_s": {
+       "mean": 0.695,
+       "n": 36,
+       "p100": 0.94,
+       "p50": 0.695
+      },
+      "transfer_0->1_ms": {
+       "mean": 0.0,
+       "n": 36,
+       "p100": 0.0,
+       "p50": 0.0
+      },
+      "transfer_1->2_ms": {
+       "mean": 0.0,
+       "n": 26,
+       "p100": 0.0,
+       "p50": 0.0
+      }
+     }
+    },
+    "16": {
+     "checks": [
+      {
+       "audio_lines": 96,
+       "line_total_sum": 458.73,
+       "metric_count": 97.0,
+       "metric_sum": 458.68915605545044,
+       "probe_lines": 1,
+       "requested": 96,
+       "round": 1
+      },
+      {
+       "audio_lines": 96,
+       "line_total_sum": 458.26,
+       "metric_count": 97.0,
+       "metric_sum": 458.2832782268524,
+       "probe_lines": 1,
+       "requested": 96,
+       "round": 2
+      },
+      {
+       "audio_lines": 96,
+       "line_total_sum": 462.03,
+       "metric_count": 97.0,
+       "metric_sum": 461.97833275794983,
+       "probe_lines": 1,
+       "requested": 96,
+       "round": 3
+      }
+     ],
+     "client": {
+      "audio_duration_ms": {
+       "mean": 3816.875,
+       "n": 288,
+       "p100": 3816.875,
+       "p50": 3816.875
+      },
+      "audio_ttfp_ms": {
+       "mean": 4170.663580889797,
+       "n": 288,
+       "p100": 5388.315813033842,
+       "p50": 4420.1519375201315
+      },
+      "e2e_ms": {
+       "mean": 4811.689795119794,
+       "n": 288,
+       "p100": 6003.705203998834,
+       "p50": 5088.237158022821
+      },
+      "output_tokens": {
+       "mean": 32.0,
+       "n": 288,
+       "p100": 32,
+       "p50": 32.0
+      },
+      "ttft_ms": {
+       "mean": 3846.412888095478,
+       "n": 288,
+       "p100": 5049.0431119687855,
+       "p50": 4096.32807597518
+      }
+     },
+     "histogram_means": {
+      "audio_continuity_ok_rate": 0.034722222222222224,
+      "audio_rtf": 1.254525782896788,
+      "audio_ttfp_s": 4.1697526085707874,
+      "audio_underrun_s": 0.21987036615610123,
+      "hop01_in_flight_ms": 0.0,
+      "hop01_rx_ms": 0.0,
+      "hop01_tx_ms": 0.9426223708336087,
+      "hop12_in_flight_ms": 0.0,
+      "hop12_rx_ms": 0.0,
+      "hop12_tx_ms": 0.9332945046480745,
+      "stage0_decode_s": 0.6626990851762151,
+      "stage0_prefill_s": 0.3580981679700789,
+      "stage0_queue_s": 3.3951683223141114,
+      "stage1_decode_s": 0.7055555127614449,
+      "stage1_prefill_s": 0.11530612234451433,
+      "stage1_queue_s": 3.9496376457666176,
+      "stage2_decode_s": 0.6399915905563426,
+      "stage2_prefill_s": 0.005880031770276319,
+      "stage2_queue_s": 4.141242515263406
+     },
+     "server": {
+      "after_thinker_s": {
+       "mean": 0.29173611111111114,
+       "n": 288,
+       "p100": 0.4499999999999993,
+       "p50": 0.3099999999999996
+      },
+      "stage0_s": {
+       "mean": 4.496423611111111,
+       "n": 288,
+       "p100": 5.63,
+       "p50": 4.77
+      },
+      "stage1_s": {
+       "mean": 4.778680555555556,
+       "n": 288,
+       "p100": 5.92,
+       "p50": 5.06
+      },
+      "stage2_s": {
+       "mean": 4.793225806451613,
+       "n": 279,
+       "p100": 5.93,
+       "p50": 5.07
+      },
+      "total_s": {
+       "mean": 4.788159722222222,
+       "n": 288,
+       "p100": 5.93,
+       "p50": 5.07
+      },
+      "transfer_0->1_ms": {
+       "mean": 0.0,
+       "n": 288,
+       "p100": 0.0,
+       "p50": 0.0
+      },
+      "transfer_1->2_ms": {
+       "mean": 0.0,
+       "n": 279,
+       "p100": 0.0,
+       "p50": 0.0
+      }
+     }
+    },
+    "32": {
+     "checks": [
+      {
+       "audio_lines": 96,
+       "line_total_sum": 840.8,
+       "metric_count": 97.0,
+       "metric_sum": 840.7954716682434,
+       "probe_lines": 1,
+       "requested": 96,
+       "round": 1
+      },
+      {
+       "audio_lines": 96,
+       "line_total_sum": 842.18,
+       "metric_count": 97.0,
+       "metric_sum": 842.1885585784912,
+       "probe_lines": 1,
+       "requested": 96,
+       "round": 2
+      },
+      {
+       "audio_lines": 96,
+       "line_total_sum": 841.21,
+       "metric_count": 97.0,
+       "metric_sum": 841.2282831668854,
+       "probe_lines": 1,
+       "requested": 96,
+       "round": 3
+      }
+     ],
+     "client": {
+      "audio_duration_ms": {
+       "mean": 3816.875,
+       "n": 288,
+       "p100": 3816.875,
+       "p50": 3816.875
+      },
+      "audio_ttfp_ms": {
+       "mean": 8156.289525633231,
+       "n": 288,
+       "p100": 10555.104192928411,
+       "p50": 9502.556269522756
+      },
+      "e2e_ms": {
+       "mean": 8806.335301252046,
+       "n": 288,
+       "p100": 11239.967884030193,
+       "p50": 10189.089860010426
+      },
+      "output_tokens": {
+       "mean": 32.0,
+       "n": 288,
+       "p100": 32,
+       "p50": 32.0
+      },
+      "ttft_ms": {
+       "mean": 7833.530779480901,
+       "n": 288,
+       "p100": 10231.450755964033,
+       "p50": 9193.899825506378
+      }
+     },
+     "histogram_means": {
+      "audio_continuity_ok_rate": 0.03125,
+      "audio_rtf": 2.296649665664408,
+      "audio_ttfp_s": 8.15435499449571,
+      "audio_underrun_s": 0.22978452179167005,
+      "hop01_in_flight_ms": 0.0,
+      "hop01_rx_ms": 0.0,
+      "hop01_tx_ms": 0.9493632339096317,
+      "hop12_in_flight_ms": 0.0,
+      "hop12_rx_ms": 0.0,
+      "hop12_tx_ms": 1.0430875437224232,
+      "stage0_decode_s": 0.6709496852180911,
+      "stage0_prefill_s": 0.35959933100738706,
+      "stage0_queue_s": 7.323654488332352,
+      "stage1_decode_s": 0.714942044731692,
+      "stage1_prefill_s": 0.11440643010509019,
+      "stage1_queue_s": 7.919927128447954,
+      "stage2_decode_s": 0.6490570846767191,
+      "stage2_prefill_s": 0.005760007140149052,
+      "stage2_queue_s": 8.110025577583453
+     },
+     "server": {
+      "after_thinker_s": {
+       "mean": 0.28954861111111113,
+       "n": 288,
+       "p100": 0.45999999999999996,
+       "p50": 0.3049999999999997
+      },
+      "stage0_s": {
+       "mean": 8.474895833333333,
+       "n": 288,
+       "p100": 10.81,
+       "p50": 9.87
+      },
+      "stage1_s": {
+       "mean": 8.75611111111111,
+       "n": 288,
+       "p100": 11.12,
+       "p50": 10.16
+      },
+      "stage2_s": {
+       "mean": 8.777086330935253,
+       "n": 278,
+       "p100": 11.12,
+       "p50": 10.17
+      },
+      "total_s": {
+       "mean": 8.764444444444443,
+       "n": 288,
+       "p100": 11.13,
+       "p50": 10.17
+      },
+      "transfer_0->1_ms": {
+       "mean": 0.0,
+       "n": 288,
+       "p100": 0.0,
+       "p50": 0.0
+      },
+      "transfer_1->2_ms": {
+       "mean": 0.0,
+       "n": 278,
+       "p100": 0.0,
+       "p50": 0.0
+      }
+     }
+    }
+   },
+   "rounds_without_probe": 0
+  },
+  "16K-mooncake": {
+   "cells": {
+    "1": {
+     "checks": [
+      {
+       "audio_lines": 12,
+       "line_total_sum": 6.5600000000000005,
+       "metric_count": 13.0,
+       "metric_sum": 6.562474012374878,
+       "probe_lines": 1,
+       "requested": 12,
+       "round": 1
+      },
+      {
+       "audio_lines": 12,
+       "line_total_sum": 6.5,
+       "metric_count": 13.0,
+       "metric_sum": 6.50112771987915,
+       "probe_lines": 1,
+       "requested": 12,
+       "round": 2
+      },
+      {
+       "audio_lines": 12,
+       "line_total_sum": 6.57,
+       "metric_count": 13.0,
+       "metric_sum": 6.574653148651123,
+       "probe_lines": 1,
+       "requested": 12,
+       "round": 3
+      }
+     ],
+     "client": {
+      "audio_duration_ms": {
+       "mean": 3816.875,
+       "n": 36,
+       "p100": 3816.875,
+       "p50": 3816.875
+      },
+      "audio_ttfp_ms": {
+       "mean": 323.21649741627175,
+       "n": 36,
+       "p100": 347.456643008627,
+       "p50": 317.99596844939515
+      },
+      "e2e_ms": {
+       "mean": 561.6310266131121,
+       "n": 36,
+       "p100": 585.8965689549223,
+       "p50": 556.3818365335464
+      },
+      "output_tokens": {
+       "mean": 32.0,
+       "n": 36,
+       "p100": 32,
+       "p50": 32.0
+      },
+      "ttft_ms": {
+       "mean": 144.64641388298736,
+       "n": 36,
+       "p100": 169.164833961986,
+       "p50": 139.6227329969406
+      }
+     },
+     "histogram_means": {
+      "audio_continuity_ok_rate": 1.0,
+      "audio_rtf": 0.14262261493924355,
+      "audio_ttfp_s": 0.32249969906277126,
+      "audio_underrun_s": 0.0,
+      "hop01_in_flight_ms": 0.0,
+      "hop01_rx_ms": 0.0,
+      "hop01_tx_ms": 0.8715813617325492,
+      "hop12_in_flight_ms": 0.0,
+      "hop12_rx_ms": 0.0,
+      "hop12_tx_ms": 0.9012569434061233,
+      "stage0_decode_s": 0.15181505853811708,
+      "stage0_prefill_s": 0.02037426266962519,
+      "stage0_queue_s": 0.09839913143943517,
+      "stage1_decode_s": 0.2589307267852645,
+      "stage1_prefill_s": 0.0800301115539494,
+      "stage1_queue_s": 0.19944927969481796,
+      "stage2_decode_s": 0.23771837698748438,
+      "stage2_prefill_s": 0.007981468933091188,
+      "stage2_queue_s": 0.2980558927681866
+     },
+     "server": {
+      "after_thinker_s": {
+       "mean": 0.25000000000000006,
+       "n": 36,
+       "p100": 0.25000000000000006,
+       "p50": 0.25000000000000006
+      },
+      "stage0_s": {
+       "mean": 0.29444444444444445,
+       "n": 36,
+       "p100": 0.32,
+       "p50": 0.29
+      },
+      "stage1_s": {
+       "mean": 0.5380555555555556,
+       "n": 36,
+       "p100": 0.56,
+       "p50": 0.53
+      },
+      "stage2_s": {
+       "mean": 0.5439285714285714,
+       "n": 28,
+       "p100": 0.57,
+       "p50": 0.54
+      },
+      "total_s": {
+       "mean": 0.5444444444444445,
+       "n": 36,
+       "p100": 0.57,
+       "p50": 0.54
+      },
+      "transfer_0->1_ms": {
+       "mean": 0.0,
+       "n": 36,
+       "p100": 0.0,
+       "p50": 0.0
+      },
+      "transfer_1->2_ms": {
+       "mean": 0.0,
+       "n": 28,
+       "p100": 0.0,
+       "p50": 0.0
+      }
+     }
+    },
+    "16": {
+     "checks": [
+      {
+       "audio_lines": 96,
+       "line_total_sum": 327.82,
+       "metric_count": 97.0,
+       "metric_sum": 327.860315322876,
+       "probe_lines": 1,
+       "requested": 96,
+       "round": 1
+      },
+      {
+       "audio_lines": 96,
+       "line_total_sum": 327.7,
+       "metric_count": 97.0,
+       "metric_sum": 327.70760703086853,
+       "probe_lines": 1,
+       "requested": 96,
+       "round": 2
+      },
+      {
+       "audio_lines": 96,
+       "line_total_sum": 326.04,
+       "metric_count": 97.0,
+       "metric_sum": 326.0359437465668,
+       "probe_lines": 1,
+       "requested": 96,
+       "round": 3
+      }
+     ],
+     "client": {
+      "audio_duration_ms": {
+       "mean": 3816.875,
+       "n": 288,
+       "p100": 3816.875,
+       "p50": 3816.875
+      },
+      "audio_ttfp_ms": {
+       "mean": 3039.8299484897707,
+       "n": 288,
+       "p100": 4172.701862058602,
+       "p50": 3133.2618350279517
+      },
+      "e2e_ms": {
+       "mean": 3434.1899612748725,
+       "n": 288,
+       "p100": 4646.360628074035,
+       "p50": 3610.73946749093
+      },
+      "output_tokens": {
+       "mean": 32.0,
+       "n": 288,
+       "p100": 32,
+       "p50": 32.0
+      },
+      "ttft_ms": {
+       "mean": 2777.815543914686,
+       "n": 288,
+       "p100": 3980.5065679829568,
+       "p50": 2939.739462977741
+      }
+     },
+     "histogram_means": {
+      "audio_continuity_ok_rate": 0.9930555555555556,
+      "audio_rtf": 0.8930922364156335,
+      "audio_ttfp_s": 3.0387039043837123,
+      "audio_underrun_s": 0.0016384604904386732,
+      "hop01_in_flight_ms": 0.0,
+      "hop01_rx_ms": 0.0,
+      "hop01_tx_ms": 0.9702515441555685,
+      "hop12_in_flight_ms": 0.0,
+      "hop12_rx_ms": 0.0,
+      "hop12_tx_ms": 1.0174210615837689,
+      "stage0_decode_s": 0.2773427661085066,
+      "stage0_prefill_s": 0.045729603129119015,
+      "stage0_queue_s": 2.6682038801410988,
+      "stage1_decode_s": 0.4351146578895471,
+      "stage1_prefill_s": 0.10067773496686844,
+      "stage1_queue_s": 2.856582522783962,
+      "stage2_decode_s": 0.39343977906133254,
+      "stage2_prefill_s": 0.008309295816919379,
+      "stage2_queue_s": 3.004689561590769
+     },
+     "server": {
+      "after_thinker_s": {
+       "mean": 0.3728819444444444,
+       "n": 288,
+       "p100": 0.53,
+       "p50": 0.3799999999999999
+      },
+      "stage0_s": {
+       "mean": 3.0352083333333333,
+       "n": 288,
+       "p100": 4.21,
+       "p50": 3.22
+      },
+      "stage1_s": {
+       "mean": 3.3966666666666665,
+       "n": 288,
+       "p100": 4.56,
+       "p50": 3.58
+      },
+      "stage2_s": {
+       "mean": 3.4041263940520445,
+       "n": 269,
+       "p100": 4.57,
+       "p50": 3.59
+      },
+      "total_s": {
+       "mean": 3.4080902777777777,
+       "n": 288,
+       "p100": 4.57,
+       "p50": 3.59
+      },
+      "transfer_0->1_ms": {
+       "mean": 0.0,
+       "n": 288,
+       "p100": 0.0,
+       "p50": 0.0
+      },
+      "transfer_1->2_ms": {
+       "mean": 0.0,
+       "n": 269,
+       "p100": 0.0,
+       "p50": 0.0
+      }
+     }
+    },
+    "32": {
+     "checks": [
+      {
+       "audio_lines": 96,
+       "line_total_sum": 601.47,
+       "metric_count": 97.0,
+       "metric_sum": 601.4128413200378,
+       "probe_lines": 1,
+       "requested": 96,
+       "round": 1
+      },
+      {
+       "audio_lines": 96,
+       "line_total_sum": 619.29,
+       "metric_count": 97.0,
+       "metric_sum": 619.2224020957947,
+       "probe_lines": 1,
+       "requested": 96,
+       "round": 2
+      },
+      {
+       "audio_lines": 96,
+       "line_total_sum": 603.42,
+       "metric_count": 97.0,
+       "metric_sum": 603.4253873825073,
+       "probe_lines": 1,
+       "requested": 96,
+       "round": 3
+      }
+     ],
+     "client": {
+      "audio_duration_ms": {
+       "mean": 3816.875,
+       "n": 288,
+       "p100": 3816.875,
+       "p50": 3816.875
+      },
+      "audio_ttfp_ms": {
+       "mean": 5990.733097402375,
+       "n": 288,
+       "p100": 8509.82393103186,
+       "p50": 6615.001530444715
+      },
+      "e2e_ms": {
+       "mean": 6382.269855683666,
+       "n": 288,
+       "p100": 8859.898390015587,
+       "p50": 6994.986893958412
+      },
+      "output_tokens": {
+       "mean": 32.0,
+       "n": 288,
+       "p100": 32,
+       "p50": 32.0
+      },
+      "ttft_ms": {
+       "mean": 5730.212965864161,
+       "n": 288,
+       "p100": 8208.009551046416,
+       "p50": 6331.392467487603
+      }
+     },
+     "histogram_means": {
+      "audio_continuity_ok_rate": 0.9930555555555556,
+      "audio_rtf": 1.6601720844602417,
+      "audio_ttfp_s": 5.9887799844145775,
+      "audio_underrun_s": 0.0016037614809142218,
+      "hop01_in_flight_ms": 0.0,
+      "hop01_rx_ms": 0.0,
+      "hop01_tx_ms": 1.0834511085704435,
+      "hop12_in_flight_ms": 0.0,
+      "hop12_rx_ms": 0.0,
+      "hop12_tx_ms": 1.1326905453946285,
+      "stage0_decode_s": 0.2762516772876977,
+      "stage0_prefill_s": 0.049376473869709135,
+      "stage0_queue_s": 5.567886127561453,
+      "stage1_decode_s": 0.4319172865673156,
+      "stage1_prefill_s": 0.10010187246654015,
+      "stage1_queue_s": 5.788378431279448,
+      "stage2_decode_s": 0.3905968944826681,
+      "stage2_prefill_s": 0.008279052115540253,
+      "stage2_queue_s": 5.935801467718799
+     },
+     "server": {
+      "after_thinker_s": {
+       "mean": 0.36746527777777777,
+       "n": 288,
+       "p100": 0.4800000000000004,
+       "p50": 0.3749999999999998
+      },
+      "stage0_s": {
+       "mean": 5.966388888888889,
+       "n": 288,
+       "p100": 8.32,
+       "p50": 6.6
+      },
+      "stage1_s": {
+       "mean": 6.324270833333333,
+       "n": 288,
+       "p100": 8.7,
+       "p50": 6.96
+      },
+      "stage2_s": {
+       "mean": 6.386327272727272,
+       "n": 275,
+       "p100": 8.72,
+       "p50": 6.97
+      },
+      "total_s": {
+       "mean": 6.333854166666667,
+       "n": 288,
+       "p100": 8.72,
+       "p50": 6.97
+      },
+      "transfer_0->1_ms": {
+       "mean": 0.0,
+       "n": 288,
+       "p100": 0.0,
+       "p50": 0.0
+      },
+      "transfer_1->2_ms": {
+       "mean": 0.0,
+       "n": 275,
+       "p100": 0.0,
+       "p50": 0.0
+      }
+     }
+    }
+   },
+   "rounds_without_probe": 0
+  },
+  "16K-off": {
+   "cells": {
+    "1": {
+     "checks": [
+      {
+       "audio_lines": 12,
+       "line_total_sum": 11.29,
+       "metric_count": 13.0,
+       "metric_sum": 11.258978605270386,
+       "probe_lines": 1,
+       "requested": 12,
+       "round": 1
+      },
+      {
+       "audio_lines": 12,
+       "line_total_sum": 11.29,
+       "metric_count": 13.0,
+       "metric_sum": 11.269622087478638,
+       "probe_lines": 1,
+       "requested": 12,
+       "round": 2
+      },
+      {
+       "audio_lines": 12,
+       "line_total_sum": 11.29,
+       "metric_count": 13.0,
+       "metric_sum": 11.286083698272705,
+       "probe_lines": 1,
+       "requested": 12,
+       "round": 3
+      }
+     ],
+     "client": {
+      "audio_duration_ms": {
+       "mean": 3816.875,
+       "n": 36,
+       "p100": 3816.875,
+       "p50": 3816.875
+      },
+      "audio_ttfp_ms": {
+       "mean": 714.1045659534736,
+       "n": 36,
+       "p100": 717.494526063092,
+       "p50": 713.9994394383393
+      },
+      "e2e_ms": {
+       "mean": 955.4149833986432,
+       "n": 36,
+       "p100": 959.4972789054736,
+       "p50": 955.5161374737509
+      },
+      "output_tokens": {
+       "mean": 32.0,
+       "n": 36,
+       "p100": 32,
+       "p50": 32.0
+      },
+      "ttft_ms": {
+       "mean": 527.1321091244722,
+       "n": 36,
+       "p100": 531.3783360179514,
+       "p50": 527.087839494925
+      }
+     },
+     "histogram_means": {
+      "audio_continuity_ok_rate": 1.0,
+      "audio_rtf": 0.24580429637264067,
+      "audio_ttfp_s": 0.7133390108744303,
+      "audio_underrun_s": 0.0,
+      "hop01_in_flight_ms": 0.0,
+      "hop01_rx_ms": 0.0,
+      "hop01_tx_ms": 0.8937134536811047,
+      "hop12_in_flight_ms": 0.0,
+      "hop12_rx_ms": 0.0,
+      "hop12_tx_ms": 0.8976108122927448,
+      "stage0_decode_s": 0.15724747646182108,
+      "stage0_prefill_s": 0.47325841361620963,
+      "stage0_queue_s": 3.462685988499568e-05,
+      "stage1_decode_s": 0.25943380438709734,
+      "stage1_prefill_s": 0.07998708854817475,
+      "stage1_queue_s": 0.5927203722272275,
+      "stage2_decode_s": 0.24072486338102156,
+      "stage2_prefill_s": 0.0074451729047319126,
+      "stage2_queue_s": 0.689410145100232
+     },
+     "server": {
+      "after_thinker_s": {
+       "mean": 0.25916666666666655,
+       "n": 36,
+       "p100": 0.2599999999999999,
+       "p50": 0.2599999999999999
+      },
+      "stage0_s": {
+       "mean": 0.6808333333333334,
+       "n": 36,
+       "p100": 0.69,
+       "p50": 0.68
+      },
+      "stage1_s": {
+       "mean": 0.9305555555555556,
+       "n": 36,
+       "p100": 0.94,
+       "p50": 0.93
+      },
+      "stage2_s": {
+       "mean": 0.94,
+       "n": 27,
+       "p100": 0.94,
+       "p50": 0.94
+      },
+      "total_s": {
+       "mean": 0.94,
+       "n": 36,
+       "p100": 0.94,
+       "p50": 0.94
+      },
+      "transfer_0->1_ms": {
+       "mean": 0.0,
+       "n": 36,
+       "p100": 0.0,
+       "p50": 0.0
+      },
+      "transfer_1->2_ms": {
+       "mean": 0.0,
+       "n": 27,
+       "p100": 0.0,
+       "p50": 0.0
+      }
+     }
+    },
+    "16": {
+     "checks": [
+      {
+       "audio_lines": 96,
+       "line_total_sum": 829.14,
+       "metric_count": 97.0,
+       "metric_sum": 829.122670173645,
+       "probe_lines": 1,
+       "requested": 96,
+       "round": 1
+      },
+      {
+       "audio_lines": 96,
+       "line_total_sum": 831.35,
+       "metric_count": 97.0,
+       "metric_sum": 831.392774105072,
+       "probe_lines": 1,
+       "requested": 96,
+       "round": 2
+      },
+      {
+       "audio_lines": 96,
+       "line_total_sum": 830.35,
+       "metric_count": 97.0,
+       "metric_sum": 830.3326377868652,
+       "probe_lines": 1,
+       "requested": 96,
+       "round": 3
+      }
+     ],
+     "client": {
+      "audio_duration_ms": {
+       "mean": 3816.875,
+       "n": 288,
+       "p100": 3816.875,
+       "p50": 3816.875
+      },
+      "audio_ttfp_ms": {
+       "mean": 7618.694842324557,
+       "n": 288,
+       "p100": 9464.26725992933,
+       "p50": 8066.046633466613
+      },
+      "e2e_ms": {
+       "mean": 8672.68920451574,
+       "n": 288,
+       "p100": 10581.96533494629,
+       "p50": 9148.992021975573
+      },
+      "output_tokens": {
+       "mean": 32.0,
+       "n": 288,
+       "p100": 32,
+       "p50": 32.0
+      },
+      "ttft_ms": {
+       "mean": 7379.9938672891585,
+       "n": 288,
+       "p100": 9205.421183025464,
+       "p50": 7864.266363962088
+      }
+     },
+     "histogram_means": {
+      "audio_continuity_ok_rate": 0.010416666666666666,
+      "audio_rtf": 2.266017261890054,
+      "audio_ttfp_s": 7.617686548994647,
+      "audio_underrun_s": 0.6532270643446181,
+      "hop01_in_flight_ms": 0.0,
+      "hop01_rx_ms": 0.0,
+      "hop01_tx_ms": 0.9909783726066558,
+      "hop12_in_flight_ms": 0.0,
+      "hop12_rx_ms": 0.0,
+      "hop12_tx_ms": 0.9537573645906782,
+      "stage0_decode_s": 1.0725671140328241,
+      "stage0_prefill_s": 0.6207402207383796,
+      "stage0_queue_s": 6.630119096887813,
+      "stage1_decode_s": 1.1187450181690413,
+      "stage1_prefill_s": 0.08308053683746645,
+      "stage1_queue_s": 7.435131138555637,
+      "stage2_decode_s": 1.0529684180162602,
+      "stage2_prefill_s": 0.005348803069662406,
+      "stage2_queue_s": 7.589508854433209
+     },
+     "server": {
+      "after_thinker_s": {
+       "mean": 0.2046875000000002,
+       "n": 288,
+       "p100": 0.25,
+       "p50": 0.1999999999999993
+      },
+      "stage0_s": {
+       "mean": 8.443958333333335,
+       "n": 288,
+       "p100": 10.28,
+       "p50": 8.94
+      },
+      "stage1_s": {
+       "mean": 8.642222222222223,
+       "n": 288,
+       "p100": 10.5,
+       "p50": 9.12
+      },
+      "stage2_s": {
+       "mean": 8.638205128205128,
+       "n": 273,
+       "p100": 10.51,
+       "p50": 9.13
+      },
+      "total_s": {
+       "mean": 8.648645833333333,
+       "n": 288,
+       "p100": 10.51,
+       "p50": 9.13
+      },
+      "transfer_0->1_ms": {
+       "mean": 0.0,
+       "n": 288,
+       "p100": 0.0,
+       "p50": 0.0
+      },
+      "transfer_1->2_ms": {
+       "mean": 0.0,
+       "n": 273,
+       "p100": 0.0,
+       "p50": 0.0
+      }
+     }
+    },
+    "32": {
+     "checks": [
+      {
+       "audio_lines": 96,
+       "line_total_sum": 1507.95,
+       "metric_count": 97.0,
+       "metric_sum": 1507.9804191589355,
+       "probe_lines": 1,
+       "requested": 96,
+       "round": 1
+      },
+      {
+       "audio_lines": 96,
+       "line_total_sum": 1509.92,
+       "metric_count": 97.0,
+       "metric_sum": 1509.9319324493408,
+       "probe_lines": 1,
+       "requested": 96,
+       "round": 2
+      },
+      {
+       "audio_lines": 96,
+       "line_total_sum": 1510.48,
+       "metric_count": 97.0,
+       "metric_sum": 1510.5204429626465,
+       "probe_lines": 1,
+       "requested": 96,
+       "round": 3
+      }
+     ],
+     "client": {
+      "audio_duration_ms": {
+       "mean": 3816.875,
+       "n": 288,
+       "p100": 3816.875,
+       "p50": 3816.875
+      },
+      "audio_ttfp_ms": {
+       "mean": 14711.860352118594,
+       "n": 288,
+       "p100": 18531.593278981745,
+       "p50": 17047.98324604053
+      },
+      "e2e_ms": {
+       "mean": 15763.11661423905,
+       "n": 288,
+       "p100": 19534.636448021047,
+       "p50": 18125.898510974366
+      },
+      "output_tokens": {
+       "mean": 32.0,
+       "n": 288,
+       "p100": 32,
+       "p50": 32.0
+      },
+      "ttft_ms": {
+       "mean": 14473.718779087196,
+       "n": 288,
+       "p100": 18274.65741999913,
+       "p50": 16844.82824045699
+      }
+     },
+     "histogram_means": {
+      "audio_continuity_ok_rate": 0.010416666666666666,
+      "audio_rtf": 4.1198184269243825,
+      "audio_ttfp_s": 14.709927447140217,
+      "audio_underrun_s": 0.6510578120748202,
+      "hop01_in_flight_ms": 0.0,
+      "hop01_rx_ms": 0.0,
+      "hop01_tx_ms": 0.9929997063914521,
+      "hop12_in_flight_ms": 0.0,
+      "hop12_rx_ms": 0.0,
+      "hop12_tx_ms": 1.046532904890935,
+      "stage0_decode_s": 1.068654023434109,
+      "stage0_prefill_s": 0.6180008696600205,
+      "stage0_queue_s": 13.64150751355109,
+      "stage1_decode_s": 1.1164439021413273,
+      "stage1_prefill_s": 0.08226073708525898,
+      "stage1_queue_s": 14.516008651189217,
+      "stage2_decode_s": 1.0503389283480322,
+      "stage2_prefill_s": 0.0053981651451774975,
+      "stage2_queue_s": 14.6679590636106
+     },
+     "server": {
+      "after_thinker_s": {
+       "mean": 0.2039930555555555,
+       "n": 288,
+       "p100": 0.25,
+       "p50": 0.1999999999999993
+      },
+      "stage0_s": {
+       "mean": 15.519340277777777,
+       "n": 288,
+       "p100": 19.21,
+       "p50": 17.915
+      },
+      "stage1_s": {
+       "mean": 15.717847222222222,
+       "n": 288,
+       "p100": 19.4,
+       "p50": 18.1
+      },
+      "stage2_s": {
+       "mean": 15.77384892086331,
+       "n": 278,
+       "p100": 19.41,
+       "p50": 18.11
+      },
+      "total_s": {
+       "mean": 15.723333333333333,
+       "n": 288,
+       "p100": 19.41,
+       "p50": 18.11
+      },
+      "transfer_0->1_ms": {
+       "mean": 0.0,
+       "n": 288,
+       "p100": 0.0,
+       "p50": 0.0
+      },
+      "transfer_1->2_ms": {
+       "mean": 0.0,
+       "n": 278,
+       "p100": 0.0,
+       "p50": 0.0
+      }
+     }
+    }
+   },
+   "rounds_without_probe": 0
+  },
+  "16K-two_level": {
+   "cells": {
+    "1": {
+     "checks": [
+      {
+       "audio_lines": 12,
+       "line_total_sum": 6.09,
+       "metric_count": 13.0,
+       "metric_sum": 6.085062265396118,
+       "probe_lines": 1,
+       "requested": 12,
+       "round": 1
+      },
+      {
+       "audio_lines": 12,
+       "line_total_sum": 6.1,
+       "metric_count": 13.0,
+       "metric_sum": 6.101411819458008,
+       "probe_lines": 1,
+       "requested": 12,
+       "round": 2
+      },
+      {
+       "audio_lines": 12,
+       "line_total_sum": 6.14,
+       "metric_count": 13.0,
+       "metric_sum": 6.126199722290039,
+       "probe_lines": 1,
+       "requested": 12,
+       "round": 3
+      }
+     ],
+     "client": {
+      "audio_duration_ms": {
+       "mean": 3816.875,
+       "n": 36,
+       "p100": 3816.875,
+       "p50": 3816.875
+      },
+      "audio_ttfp_ms": {
+       "mean": 285.7799325397031,
+       "n": 36,
+       "p100": 374.1686849389225,
+       "p50": 277.61501452187076
+      },
+      "e2e_ms": {
+       "mean": 524.7972429400155,
+       "n": 36,
+       "p100": 614.0298589598387,
+       "p50": 517.071986978408
+      },
+      "output_tokens": {
+       "mean": 32.0,
+       "n": 36,
+       "p100": 32,
+       "p50": 32.0
+      },
+      "ttft_ms": {
+       "mean": 106.04675625088728,
+       "n": 36,
+       "p100": 194.62535192724317,
+       "p50": 97.1687325509265
+      }
+     },
+     "histogram_means": {
+      "audio_continuity_ok_rate": 1.0,
+      "audio_rtf": 0.13297260969609115,
+      "audio_ttfp_s": 0.2850647634930081,
+      "audio_underrun_s": 0.0,
+      "hop01_in_flight_ms": 0.0,
+      "hop01_rx_ms": 0.0,
+      "hop01_tx_ms": 0.8802332514379587,
+      "hop12_in_flight_ms": 0.0,
+      "hop12_rx_ms": 0.0,
+      "hop12_tx_ms": 0.8811403951969825,
+      "stage0_decode_s": 0.15306395653766605,
+      "stage0_prefill_s": 0.020254319784446403,
+      "stage0_queue_s": 0.0627432664265283,
+      "stage1_decode_s": 0.2597472796203672,
+      "stage1_prefill_s": 0.08016289910624942,
+      "stage1_queue_s": 0.16146927147120652,
+      "stage2_decode_s": 0.23832814089190732,
+      "stage2_prefill_s": 0.008167282303070856,
+      "stage2_queue_s": 0.2604254267482449
+     },
+     "server": {
+      "after_thinker_s": {
+       "mean": 0.25,
+       "n": 36,
+       "p100": 0.25000000000000006,
+       "p50": 0.25
+      },
+      "stage0_s": {
+       "mean": 0.25833333333333336,
+       "n": 36,
+       "p100": 0.35,
+       "p50": 0.25
+      },
+      "stage1_s": {
+       "mean": 0.49944444444444447,
+       "n": 36,
+       "p100": 0.59,
+       "p50": 0.495
+      },
+      "stage2_s": {
+       "mean": 0.5015151515151516,
+       "n": 33,
+       "p100": 0.6,
+       "p50": 0.44
+      },
+      "total_s": {
+       "mean": 0.5083333333333333,
+       "n": 36,
+       "p100": 0.6,
+       "p50": 0.5
+      },
+      "transfer_0->1_ms": {
+       "mean": 0.0,
+       "n": 36,
+       "p100": 0.0,
+       "p50": 0.0
+      },
+      "transfer_1->2_ms": {
+       "mean": 0.0,
+       "n": 33,
+       "p100": 0.0,
+       "p50": 0.0
+      }
+     }
+    },
+    "16": {
+     "checks": [
+      {
+       "audio_lines": 96,
+       "line_total_sum": 228.93,
+       "metric_count": 97.0,
+       "metric_sum": 228.96369814872742,
+       "probe_lines": 1,
+       "requested": 96,
+       "round": 1
+      },
+      {
+       "audio_lines": 96,
+       "line_total_sum": 237.06,
+       "metric_count": 97.0,
+       "metric_sum": 237.06201219558716,
+       "probe_lines": 1,
+       "requested": 96,
+       "round": 2
+      },
+      {
+       "audio_lines": 96,
+       "line_total_sum": 227.44,
+       "metric_count": 97.0,
+       "metric_sum": 227.45444178581238,
+       "probe_lines": 1,
+       "requested": 96,
+       "round": 3
+      }
+     ],
+     "client": {
+      "audio_duration_ms": {
+       "mean": 3816.875,
+       "n": 288,
+       "p100": 3816.875,
+       "p50": 3816.875
+      },
+      "audio_ttfp_ms": {
+       "mean": 1888.6887082937594,
+       "n": 288,
+       "p100": 3584.891795995645,
+       "p50": 1893.6755449394695
+      },
+      "e2e_ms": {
+       "mean": 2435.1176204941617,
+       "n": 288,
+       "p100": 4134.999939007685,
+       "p50": 2373.6640870338306
+      },
+      "output_tokens": {
+       "mean": 32.0,
+       "n": 288,
+       "p100": 32,
+       "p50": 32.0
+      },
+      "ttft_ms": {
+       "mean": 1364.1636706828042,
+       "n": 288,
+       "p100": 3228.1663430621848,
+       "p50": 1441.074006492272
+      }
+     },
+     "histogram_means": {
+      "audio_continuity_ok_rate": 0.8125,
+      "audio_rtf": 0.6310180265969071,
+      "audio_ttfp_s": 1.8874729565448232,
+      "audio_underrun_s": 0.06564551095167796,
+      "hop01_in_flight_ms": 0.0,
+      "hop01_rx_ms": 0.0,
+      "hop01_tx_ms": 0.9757185790577851,
+      "hop12_in_flight_ms": 0.0,
+      "hop12_rx_ms": 0.0,
+      "hop12_tx_ms": 0.9861747263736712,
+      "stage0_decode_s": 0.3456186313506958,
+      "stage0_prefill_s": 0.0999104687323973,
+      "stage0_queue_s": 1.194486690943187,
+      "stage1_decode_s": 0.667772944379572,
+      "stage1_prefill_s": 0.17996858767785145,
+      "stage1_queue_s": 1.53743315533979,
+      "stage2_decode_s": 0.544647525113962,
+      "stage2_prefill_s": 0.007746775561423015,
+      "stage2_queue_s": 1.8527703641585604
+     },
+     "server": {
+      "after_thinker_s": {
+       "mean": 0.7175694444444445,
+       "n": 288,
+       "p100": 1.59,
+       "p50": 0.71
+      },
+      "stage0_s": {
+       "mean": 1.6900694444444444,
+       "n": 288,
+       "p100": 3.47,
+       "p50": 1.7650000000000001
+      },
+      "stage1_s": {
+       "mean": 2.394236111111111,
+       "n": 288,
+       "p100": 4.1,
+       "p50": 2.335
+      },
+      "stage2_s": {
+       "mean": 2.4072759856630825,
+       "n": 279,
+       "p100": 4.11,
+       "p50": 2.35
+      },
+      "total_s": {
+       "mean": 2.4076388888888887,
+       "n": 288,
+       "p100": 4.11,
+       "p50": 2.355
+      },
+      "transfer_0->1_ms": {
+       "mean": 0.0,
+       "n": 288,
+       "p100": 0.0,
+       "p50": 0.0
+      },
+      "transfer_1->2_ms": {
+       "mean": 0.0,
+       "n": 279,
+       "p100": 0.0,
+       "p50": 0.0
+      }
+     }
+    },
+    "32": {
+     "checks": [
+      {
+       "audio_lines": 96,
+       "line_total_sum": 370.35,
+       "metric_count": 97.0,
+       "metric_sum": 370.37072682380676,
+       "probe_lines": 1,
+       "requested": 96,
+       "round": 1
+      },
+      {
+       "audio_lines": 96,
+       "line_total_sum": 432.5,
+       "metric_count": 97.0,
+       "metric_sum": 432.5074393749237,
+       "probe_lines": 1,
+       "requested": 96,
+       "round": 2
+      },
+      {
+       "audio_lines": 96,
+       "line_total_sum": 399.37,
+       "metric_count": 97.0,
+       "metric_sum": 399.38402819633484,
+       "probe_lines": 1,
+       "requested": 96,
+       "round": 3
+      }
+     ],
+     "client": {
+      "audio_duration_ms": {
+       "mean": 3816.875,
+       "n": 288,
+       "p100": 3816.875,
+       "p50": 3816.875
+      },
+      "audio_ttfp_ms": {
+       "mean": 3390.060593321929,
+       "n": 288,
+       "p100": 6404.33078201022,
+       "p50": 3617.095199006144
+      },
+      "e2e_ms": {
+       "mean": 4221.635019852531,
+       "n": 288,
+       "p100": 7254.456890048459,
+       "p50": 4368.257384980097
+      },
+      "output_tokens": {
+       "mean": 32.0,
+       "n": 288,
+       "p100": 32,
+       "p50": 32.0
+      },
+      "ttft_ms": {
+       "mean": 2563.487283409308,
+       "n": 288,
+       "p100": 5759.032622911036,
+       "p50": 2661.499713023659
+      }
+     },
+     "histogram_means": {
+      "audio_continuity_ok_rate": 0.4722222222222222,
+      "audio_rtf": 1.0942527483427156,
+      "audio_ttfp_s": 3.388020330005222,
+      "audio_underrun_s": 0.24979495836628807,
+      "hop01_in_flight_ms": 0.0,
+      "hop01_rx_ms": 0.0,
+      "hop01_tx_ms": 1.0346096504589595,
+      "hop12_in_flight_ms": 0.0,
+      "hop12_rx_ms": 0.0,
+      "hop12_tx_ms": 1.0686407181815918,
+      "stage0_decode_s": 0.4570791049427561,
+      "stage0_prefill_s": 0.14858096205954252,
+      "stage0_queue_s": 2.3059004823748452,
+      "stage1_decode_s": 1.0370361375227932,
+      "stage1_prefill_s": 0.227296953377744,
+      "stage1_queue_s": 2.8803612788271695,
+      "stage2_decode_s": 0.8295527690517903,
+      "stage2_prefill_s": 0.008024112680383647,
+      "stage2_queue_s": 3.335596458569247
+     },
+     "server": {
+      "after_thinker_s": {
+       "mean": 1.1911111111111112,
+       "n": 288,
+       "p100": 2.5900000000000003,
+       "p50": 1.0249999999999997
+      },
+      "stage0_s": {
+       "mean": 2.983159722222222,
+       "n": 288,
+       "p100": 5.92,
+       "p50": 3.26
+      },
+      "stage1_s": {
+       "mean": 4.160138888888889,
+       "n": 288,
+       "p100": 7.21,
+       "p50": 4.335
+      },
+      "stage2_s": {
+       "mean": 4.170944055944056,
+       "n": 286,
+       "p100": 7.24,
+       "p50": 4.335
+      },
+      "total_s": {
+       "mean": 4.174270833333334,
+       "n": 288,
+       "p100": 7.23,
+       "p50": 4.35
+      },
+      "transfer_0->1_ms": {
+       "mean": 0.0,
+       "n": 288,
+       "p100": 0.0,
+       "p50": 0.0
+      },
+      "transfer_1->2_ms": {
+       "mean": 0.0,
+       "n": 286,
+       "p100": 0.0,
+       "p50": 0.0
+      }
+     }
+    }
+   },
+   "rounds_without_probe": 0
+  },
+  "4K-local": {
+   "cells": {
+    "1": {
+     "checks": [
+      {
+       "audio_lines": 12,
+       "line_total_sum": 4.29,
+       "metric_count": 13.0,
+       "metric_sum": 4.3173487186431885,
+       "probe_lines": 1,
+       "requested": 12,
+       "round": 1
+      },
+      {
+       "audio_lines": 12,
+       "line_total_sum": 4.3,
+       "metric_count": 13.0,
+       "metric_sum": 4.310919284820557,
+       "probe_lines": 1,
+       "requested": 12,
+       "round": 2
+      },
+      {
+       "audio_lines": 12,
+       "line_total_sum": 4.34,
+       "metric_count": 13.0,
+       "metric_sum": 4.337024688720703,
+       "probe_lines": 1,
+       "requested": 12,
+       "round": 3
+      }
+     ],
+     "client": {
+      "audio_duration_ms": {
+       "mean": 3816.875,
+       "n": 36,
+       "p100": 3816.875,
+       "p50": 3816.875
+      },
+      "audio_ttfp_ms": {
+       "mean": 131.11706130762792,
+       "n": 36,
+       "p100": 182.26216407492757,
+       "p50": 131.7967499489896
+      },
+      "e2e_ms": {
+       "mean": 366.0853703525693,
+       "n": 36,
+       "p100": 417.4657060066238,
+       "p50": 367.0307240099646
+      },
+      "output_tokens": {
+       "mean": 32.0,
+       "n": 36,
+       "p100": 32,
+       "p50": 32.0
+      },
+      "ttft_ms": {
+       "mean": 62.73926659034461,
+       "n": 36,
+       "p100": 109.2924129916355,
+       "p50": 62.73448502179235
+      }
+     },
+     "histogram_means": {
+      "audio_continuity_ok_rate": 1.0,
+      "audio_rtf": 0.094066270482087,
+      "audio_ttfp_s": 0.13047891855239868,
+      "audio_underrun_s": 0.0,
+      "hop01_in_flight_ms": 0.0,
+      "hop01_rx_ms": 0.0,
+      "hop01_tx_ms": 0.29052621296917397,
+      "hop12_in_flight_ms": 0.0,
+      "hop12_rx_ms": 0.0,
+      "hop12_tx_ms": 0.263866457519018,
+      "stage0_decode_s": 0.1307812373374756,
+      "stage0_prefill_s": 0.05269988956682097,
+      "stage0_queue_s": 3.2450899314612914e-05,
+      "stage1_decode_s": 0.25391949413137305,
+      "stage1_prefill_s": 0.023049176363403805,
+      "stage1_queue_s": 0.07554839942733654,
+      "stage2_decode_s": 0.23425852752795132,
+      "stage2_prefill_s": 0.006499073668641763,
+      "stage2_queue_s": 0.1177311296956355
+     },
+     "server": {
+      "after_thinker_s": {
+       "mean": 0.1588888888888889,
+       "n": 36,
+       "p100": 0.17,
+       "p50": 0.16
+      },
+      "stage0_s": {
+       "mean": 0.19944444444444442,
+       "n": 36,
+       "p100": 0.25,
+       "p50": 0.195
+      },
+      "stage1_s": {
+       "mean": 0.3527777777777778,
+       "n": 36,
+       "p100": 0.4,
+       "p50": 0.355
+      },
+      "stage2_s": {
+       "mean": 0.35942857142857143,
+       "n": 35,
+       "p100": 0.41,
+       "p50": 0.4
+      },
+      "total_s": {
+       "mean": 0.35833333333333334,
+       "n": 36,
+       "p100": 0.41,
+       "p50": 0.36
+      },
+      "transfer_0->1_ms": {
+       "mean": 0.0,
+       "n": 36,
+       "p100": 0.0,
+       "p50": 0.0
+      },
+      "transfer_1->2_ms": {
+       "mean": 0.0,
+       "n": 35,
+       "p100": 0.0,
+       "p50": 0.0
+      }
+     }
+    },
+    "16": {
+     "checks": [
+      {
+       "audio_lines": 96,
+       "line_total_sum": 142.56,
+       "metric_count": 97.0,
+       "metric_sum": 142.5607750415802,
+       "probe_lines": 1,
+       "requested": 96,
+       "round": 1
+      },
+      {
+       "audio_lines": 96,
+       "line_total_sum": 143.16,
+       "metric_count": 97.0,
+       "metric_sum": 143.19755625724792,
+       "probe_lines": 1,
+       "requested": 96,
+       "round": 2
+      },
+      {
+       "audio_lines": 96,
+       "line_total_sum": 143.04,
+       "metric_count": 97.0,
+       "metric_sum": 143.01758456230164,
+       "probe_lines": 1,
+       "requested": 96,
+       "round": 3
+      }
+     ],
+     "client": {
+      "audio_duration_ms": {
+       "mean": 3816.875,
+       "n": 288,
+       "p100": 3816.875,
+       "p50": 3816.875
+      },
+      "audio_ttfp_ms": {
+       "mean": 1152.2080149746519,
+       "n": 288,
+       "p100": 1579.6750209992751,
+       "p50": 1195.739741961006
+      },
+      "e2e_ms": {
+       "mean": 1500.704012847968,
+       "n": 288,
+       "p100": 1936.3158009946346,
+       "p50": 1557.778210437391
+      },
+      "output_tokens": {
+       "mean": 32.0,
+       "n": 288,
+       "p100": 32,
+       "p50": 32.0
+      },
+      "ttft_ms": {
+       "mean": 1027.7053772996524,
+       "n": 288,
+       "p100": 1424.3203529622406,
+       "p50": 1085.569229500834
+      }
+     },
+     "histogram_means": {
+      "audio_continuity_ok_rate": 1.0,
+      "audio_rtf": 0.39007131752259233,
+      "audio_ttfp_s": 1.1511969077918265,
+      "audio_underrun_s": 0.0,
+      "hop01_in_flight_ms": 0.0,
+      "hop01_rx_ms": 0.0,
+      "hop01_tx_ms": 0.3248598800888026,
+      "hop12_in_flight_ms": 0.0,
+      "hop12_rx_ms": 0.0,
+      "hop12_tx_ms": 0.30421236078836955,
+      "stage0_decode_s": 0.24269211972036311,
+      "stage0_prefill_s": 0.11018028892928741,
+      "stage0_queue_s": 0.8891306260598286,
+      "stage1_decode_s": 0.39064675351498107,
+      "stage1_prefill_s": 0.03555239037976005,
+      "stage1_queue_s": 1.0450364856996102,
+      "stage2_decode_s": 0.347404159697261,
+      "stage2_prefill_s": 0.007066039520092697,
+      "stage2_queue_s": 1.1325695409359469
+     },
+     "server": {
+      "after_thinker_s": {
+       "mean": 0.22562500000000002,
+       "n": 288,
+       "p100": 0.29000000000000004,
+       "p50": 0.22999999999999998
+      },
+      "stage0_s": {
+       "mean": 1.2630208333333333,
+       "n": 288,
+       "p100": 1.65,
+       "p50": 1.32
+      },
+      "stage1_s": {
+       "mean": 1.476076388888889,
+       "n": 288,
+       "p100": 1.9,
+       "p50": 1.54
+      },
+      "stage2_s": {
+       "mean": 1.4905714285714287,
+       "n": 280,
+       "p100": 1.9,
+       "p50": 1.55
+      },
+      "total_s": {
+       "mean": 1.4886458333333334,
+       "n": 288,
+       "p100": 1.9,
+       "p50": 1.55
+      },
+      "transfer_0->1_ms": {
+       "mean": 0.0,
+       "n": 288,
+       "p100": 0.0,
+       "p50": 0.0
+      },
+      "transfer_1->2_ms": {
+       "mean": 0.0,
+       "n": 280,
+       "p100": 0.0,
+       "p50": 0.0
+      }
+     }
+    },
+    "32": {
+     "checks": [
+      {
+       "audio_lines": 96,
+       "line_total_sum": 260.81,
+       "metric_count": 97.0,
+       "metric_sum": 260.8655364513397,
+       "probe_lines": 1,
+       "requested": 96,
+       "round": 1
+      },
+      {
+       "audio_lines": 96,
+       "line_total_sum": 262.59,
+       "metric_count": 97.0,
+       "metric_sum": 262.6130437850952,
+       "probe_lines": 1,
+       "requested": 96,
+       "round": 2
+      },
+      {
+       "audio_lines": 96,
+       "line_total_sum": 259.37,
+       "metric_count": 97.0,
+       "metric_sum": 259.3494086265564,
+       "probe_lines": 1,
+       "requested": 96,
+       "round": 3
+      }
+     ],
+     "client": {
+      "audio_duration_ms": {
+       "mean": 3816.875,
+       "n": 288,
+       "p100": 3816.875,
+       "p50": 3816.875
+      },
+      "audio_ttfp_ms": {
+       "mean": 2393.8955761138154,
+       "n": 288,
+       "p100": 3205.1846529357135,
+       "p50": 2747.711976466235
+      },
+      "e2e_ms": {
+       "mean": 2739.9548060829047,
+       "n": 288,
+       "p100": 3558.8930350495502,
+       "p50": 3118.3158065541647
+      },
+      "output_tokens": {
+       "mean": 32.0,
+       "n": 288,
+       "p100": 32,
+       "p50": 32.0
+      },
+      "ttft_ms": {
+       "mean": 2269.046704271912,
+       "n": 288,
+       "p100": 3075.21944004111,
+       "p50": 2637.214729504194
+      }
+     },
+     "histogram_means": {
+      "audio_continuity_ok_rate": 1.0,
+      "audio_rtf": 0.7124495826145044,
+      "audio_ttfp_s": 2.392417992154757,
+      "audio_underrun_s": 0.00023693756924735176,
+      "hop01_in_flight_ms": 0.0,
+      "hop01_rx_ms": 0.0,
+      "hop01_tx_ms": 0.35977640638722935,
+      "hop12_in_flight_ms": 0.0,
+      "hop12_rx_ms": 0.0,
+      "hop12_tx_ms": 0.3268391184166022,
+      "stage0_decode_s": 0.24459131105836557,
+      "stage0_prefill_s": 0.1106639557807703,
+      "stage0_queue_s": 2.105386806842775,
+      "stage1_decode_s": 0.3856375701660808,
+      "stage1_prefill_s": 0.03710935507398164,
+      "stage1_queue_s": 2.276411093106516,
+      "stage2_decode_s": 0.3448780458012253,
+      "stage2_prefill_s": 0.006384997122545933,
+      "stage2_queue_s": 2.366482932049015
+     },
+     "server": {
+      "after_thinker_s": {
+       "mean": 0.22041666666666662,
+       "n": 288,
+       "p100": 0.3200000000000003,
+       "p50": 0.21999999999999975
+      },
+      "stage0_s": {
+       "mean": 2.4974305555555554,
+       "n": 288,
+       "p100": 3.26,
+       "p50": 2.87
+      },
+      "stage1_s": {
+       "mean": 2.7060416666666667,
+       "n": 288,
+       "p100": 3.49,
+       "p50": 3.09
+      },
+      "stage2_s": {
+       "mean": 2.711135531135531,
+       "n": 273,
+       "p100": 3.5,
+       "p50": 3.1
+      },
+      "total_s": {
+       "mean": 2.7178472222222223,
+       "n": 288,
+       "p100": 3.5,
+       "p50": 3.11
+      },
+      "transfer_0->1_ms": {
+       "mean": 0.0,
+       "n": 288,
+       "p100": 0.0,
+       "p50": 0.0
+      },
+      "transfer_1->2_ms": {
+       "mean": 0.0,
+       "n": 273,
+       "p100": 0.0,
+       "p50": 0.0
+      }
+     }
+    }
+   },
+   "rounds_without_probe": 0
+  },
+  "4K-mooncake": {
+   "cells": {
+    "1": {
+     "checks": [
+      {
+       "audio_lines": 12,
+       "line_total_sum": 4.22,
+       "metric_count": 13.0,
+       "metric_sum": 4.2322752475738525,
+       "probe_lines": 1,
+       "requested": 12,
+       "round": 1
+      },
+      {
+       "audio_lines": 12,
+       "line_total_sum": 4.1899999999999995,
+       "metric_count": 13.0,
+       "metric_sum": 4.2049336433410645,
+       "probe_lines": 1,
+       "requested": 12,
+       "round": 2
+      },
+      {
+       "audio_lines": 12,
+       "line_total_sum": 4.21,
+       "metric_count": 13.0,
+       "metric_sum": 4.218813180923462,
+       "probe_lines": 1,
+       "requested": 12,
+       "round": 3
+      }
+     ],
+     "client": {
+      "audio_duration_ms": {
+       "mean": 3816.875,
+       "n": 36,
+       "p100": 3816.875,
+       "p50": 3816.875
+      },
+      "audio_ttfp_ms": {
+       "mean": 122.16083990642801,
+       "n": 36,
+       "p100": 127.5183530524373,
+       "p50": 123.82901145610958
+      },
+      "e2e_ms": {
+       "mean": 357.5527710038134,
+       "n": 36,
+       "p100": 363.2171569624916,
+       "p50": 358.98873349651694
+      },
+      "output_tokens": {
+       "mean": 32.0,
+       "n": 36,
+       "p100": 32,
+       "p50": 32.0
+      },
+      "ttft_ms": {
+       "mean": 56.218270442008766,
+       "n": 36,
+       "p100": 62.13946605566889,
+       "p50": 58.11019643442705
+      }
+     },
+     "histogram_means": {
+      "audio_continuity_ok_rate": 1.0,
+      "audio_rtf": 0.09180856713328006,
+      "audio_ttfp_s": 0.12150010135438707,
+      "audio_underrun_s": 0.0,
+      "hop01_in_flight_ms": 0.0,
+      "hop01_rx_ms": 0.0,
+      "hop01_tx_ms": 0.28935352909482187,
+      "hop12_in_flight_ms": 0.0,
+      "hop12_rx_ms": 0.0,
+      "hop12_tx_ms": 0.2646941154833055,
+      "stage0_decode_s": 0.12899890103831124,
+      "stage0_prefill_s": 0.0120025644890773,
+      "stage0_queue_s": 0.034324599507575236,
+      "stage1_decode_s": 0.25231451338105315,
+      "stage1_prefill_s": 0.023531422355315752,
+      "stage1_queue_s": 0.06759686226723716,
+      "stage2_decode_s": 0.23468969572180262,
+      "stage2_prefill_s": 0.00609800541618218,
+      "stage2_queue_s": 0.10904598264864439
+     },
+     "server": {
+      "after_thinker_s": {
+       "mean": 0.16194444444444442,
+       "n": 36,
+       "p100": 0.16999999999999998,
+       "p50": 0.15999999999999998
+      },
+      "stage0_s": {
+       "mean": 0.18777777777777777,
+       "n": 36,
+       "p100": 0.19,
+       "p50": 0.19
+      },
+      "stage1_s": {
+       "mean": 0.3452777777777778,
+       "n": 36,
+       "p100": 0.35,
+       "p50": 0.35
+      },
+      "stage2_s": {
+       "mean": 0.34942857142857137,
+       "n": 35,
+       "p100": 0.36,
+       "p50": 0.35
+      },
+      "total_s": {
+       "mean": 0.3497222222222222,
+       "n": 36,
+       "p100": 0.36,
+       "p50": 0.35
+      },
+      "transfer_0->1_ms": {
+       "mean": 0.0,
+       "n": 36,
+       "p100": 0.0,
+       "p50": 0.0
+      },
+      "transfer_1->2_ms": {
+       "mean": 0.0,
+       "n": 35,
+       "p100": 0.0,
+       "p50": 0.0
+      }
+     }
+    },
+    "16": {
+     "checks": [
+      {
+       "audio_lines": 96,
+       "line_total_sum": 193.06,
+       "metric_count": 97.0,
+       "metric_sum": 193.04024934768677,
+       "probe_lines": 1,
+       "requested": 96,
+       "round": 1
+      },
+      {
+       "audio_lines": 96,
+       "line_total_sum": 193.72,
+       "metric_count": 97.0,
+       "metric_sum": 193.7149646282196,
+       "probe_lines": 1,
+       "requested": 96,
+       "round": 2
+      },
+      {
+       "audio_lines": 96,
+       "line_total_sum": 193.58,
+       "metric_count": 97.0,
+       "metric_sum": 193.5797758102417,
+       "probe_lines": 1,
+       "requested": 96,
+       "round": 3
+      }
+     ],
+     "client": {
+      "audio_duration_ms": {
+       "mean": 3816.875,
+       "n": 288,
+       "p100": 3816.875,
+       "p50": 3816.875
+      },
+      "audio_ttfp_ms": {
+       "mean": 1746.2561371576157,
+       "n": 288,
+       "p100": 2263.5383090237156,
+       "p50": 1896.797503984999
+      },
+      "e2e_ms": {
+       "mean": 2026.4925595046307,
+       "n": 288,
+       "p100": 2540.0326490635052,
+       "p50": 2180.2414794801734
+      },
+      "output_tokens": {
+       "mean": 32.0,
+       "n": 288,
+       "p100": 32,
+       "p50": 32.0
+      },
+      "ttft_ms": {
+       "mean": 1663.390811639854,
+       "n": 288,
+       "p100": 2182.8500480623916,
+       "p50": 1820.2688795281574
+      }
+     },
+     "histogram_means": {
+      "audio_continuity_ok_rate": 1.0,
+      "audio_rtf": 0.527954818697022,
+      "audio_ttfp_s": 1.745324920448992,
+      "audio_underrun_s": 0.0,
+      "hop01_in_flight_ms": 0.0,
+      "hop01_rx_ms": 0.0,
+      "hop01_tx_ms": 0.31786012348473175,
+      "hop12_in_flight_ms": 0.0,
+      "hop12_rx_ms": 0.0,
+      "hop12_tx_ms": 0.2952101624234476,
+      "stage0_decode_s": 0.16934594222627694,
+      "stage0_prefill_s": 0.025880717438776877,
+      "stage0_queue_s": 1.6057532445213172,
+      "stage1_decode_s": 0.2994566524325314,
+      "stage1_prefill_s": 0.031009821336435078,
+      "stage1_queue_s": 1.6714210258069215,
+      "stage2_decode_s": 0.2792231172594863,
+      "stage2_prefill_s": 0.006197145577769131,
+      "stage2_queue_s": 1.7284753584653016
+     },
+     "server": {
+      "after_thinker_s": {
+       "mean": 0.1905555555555556,
+       "n": 288,
+       "p100": 0.2200000000000002,
+       "p50": 0.18999999999999995
+      },
+      "stage0_s": {
+       "mean": 1.8244791666666669,
+       "n": 288,
+       "p100": 2.32,
+       "p50": 1.98
+      },
+      "stage1_s": {
+       "mean": 2.0048263888888886,
+       "n": 288,
+       "p100": 2.49,
+       "p50": 2.16
+      },
+      "stage2_s": {
+       "mean": 2.0154444444444444,
+       "n": 270,
+       "p100": 2.51,
+       "p50": 2.17
+      },
+      "total_s": {
+       "mean": 2.0150347222222225,
+       "n": 288,
+       "p100": 2.51,
+       "p50": 2.17
+      },
+      "transfer_0->1_ms": {
+       "mean": 0.0,
+       "n": 288,
+       "p100": 0.0,
+       "p50": 0.0
+      },
+      "transfer_1->2_ms": {
+       "mean": 0.0,
+       "n": 270,
+       "p100": 0.0,
+       "p50": 0.0
+      }
+     }
+    },
+    "32": {
+     "checks": [
+      {
+       "audio_lines": 96,
+       "line_total_sum": 355.31,
+       "metric_count": 97.0,
+       "metric_sum": 355.3155553340912,
+       "probe_lines": 1,
+       "requested": 96,
+       "round": 1
+      },
+      {
+       "audio_lines": 96,
+       "line_total_sum": 355.1,
+       "metric_count": 97.0,
+       "metric_sum": 355.13987827301025,
+       "probe_lines": 1,
+       "requested": 96,
+       "round": 2
+      },
+      {
+       "audio_lines": 96,
+       "line_total_sum": 353.71000000000004,
+       "metric_count": 97.0,
+       "metric_sum": 353.72351336479187,
+       "probe_lines": 1,
+       "requested": 96,
+       "round": 3
+      }
+     ],
+     "client": {
+      "audio_duration_ms": {
+       "mean": 3816.875,
+       "n": 288,
+       "p100": 3816.875,
+       "p50": 3816.875
+      },
+      "audio_ttfp_ms": {
+       "mean": 3437.652188552521,
+       "n": 288,
+       "p100": 4483.679185970686,
+       "p50": 3926.4079814893194
+      },
+      "e2e_ms": {
+       "mean": 3717.8777924180195,
+       "n": 288,
+       "p100": 4764.091163990088,
+       "p50": 4209.99219402438
+      },
+      "output_tokens": {
+       "mean": 32.0,
+       "n": 288,
+       "p100": 32,
+       "p50": 32.0
+      },
+      "ttft_ms": {
+       "mean": 3354.3267106639782,
+       "n": 288,
+       "p100": 4401.8238770077005,
+       "p50": 3848.804505483713
+      }
+     },
+     "histogram_means": {
+      "audio_continuity_ok_rate": 1.0,
+      "audio_rtf": 0.9683722754027863,
+      "audio_ttfp_s": 3.435949538316992,
+      "audio_underrun_s": 0.0,
+      "hop01_in_flight_ms": 0.0,
+      "hop01_rx_ms": 0.0,
+      "hop01_tx_ms": 0.3582257025603515,
+      "hop12_in_flight_ms": 0.0,
+      "hop12_rx_ms": 0.0,
+      "hop12_tx_ms": 0.3135807548662544,
+      "stage0_decode_s": 0.16958394413173863,
+      "stage0_prefill_s": 0.027126153746197364,
+      "stage0_queue_s": 3.2684063588727517,
+      "stage1_decode_s": 0.2991043184649445,
+      "stage1_prefill_s": 0.031524058469787834,
+      "stage1_queue_s": 3.352675046876458,
+      "stage2_decode_s": 0.2792179127277955,
+      "stage2_prefill_s": 0.006143521538938835,
+      "stage2_queue_s": 3.4095206464650496
+     },
+     "server": {
+      "after_thinker_s": {
+       "mean": 0.18947916666666678,
+       "n": 288,
+       "p100": 0.22000000000000064,
+       "p50": 0.18999999999999995
+      },
+      "stage0_s": {
+       "mean": 3.5052777777777777,
+       "n": 288,
+       "p100": 4.51,
+       "p50": 4.01
+      },
+      "stage1_s": {
+       "mean": 3.685590277777778,
+       "n": 288,
+       "p100": 4.69,
+       "p50": 4.19
+      },
+      "stage2_s": {
+       "mean": 3.6656617647058827,
+       "n": 272,
+       "p100": 4.64,
+       "p50": 4.2
+      },
+      "total_s": {
+       "mean": 3.6947569444444444,
+       "n": 288,
+       "p100": 4.71,
+       "p50": 4.2
+      },
+      "transfer_0->1_ms": {
+       "mean": 0.0,
+       "n": 288,
+       "p100": 0.0,
+       "p50": 0.0
+      },
+      "transfer_1->2_ms": {
+       "mean": 0.0,
+       "n": 272,
+       "p100": 0.0,
+       "p50": 0.0
+      }
+     }
+    }
+   },
+   "rounds_without_probe": 0
+  },
+  "4K-off": {
+   "cells": {
+    "1": {
+     "checks": [
+      {
+       "audio_lines": 12,
+       "line_total_sum": 4.92,
+       "metric_count": 13.0,
+       "metric_sum": 4.890219449996948,
+       "probe_lines": 1,
+       "requested": 12,
+       "round": 1
+      },
+      {
+       "audio_lines": 12,
+       "line_total_sum": 4.93,
+       "metric_count": 13.0,
+       "metric_sum": 4.885537385940552,
+       "probe_lines": 1,
+       "requested": 12,
+       "round": 2
+      },
+      {
+       "audio_lines": 12,
+       "line_total_sum": 4.93,
+       "metric_count": 13.0,
+       "metric_sum": 4.885350227355957,
+       "probe_lines": 1,
+       "requested": 12,
+       "round": 3
+      }
+     ],
+     "client": {
+      "audio_duration_ms": {
+       "mean": 3816.875,
+       "n": 36,
+       "p100": 3816.875,
+       "p50": 3816.875
+      },
+      "audio_ttfp_ms": {
+       "mean": 176.10296758680812,
+       "n": 36,
+       "p100": 180.0596279790625,
+       "p50": 175.9809044888243
+      },
+      "e2e_ms": {
+       "mean": 413.20914272606996,
+       "n": 36,
+       "p100": 418.7560409773141,
+       "p50": 412.91798604652286
+      },
+      "output_tokens": {
+       "mean": 32.0,
+       "n": 36,
+       "p100": 32,
+       "p50": 32.0
+      },
+      "ttft_ms": {
+       "mean": 108.15629310349726,
+       "n": 36,
+       "p100": 108.80107991397381,
+       "p50": 108.22777100838721
+      }
+     },
+     "histogram_means": {
+      "audio_continuity_ok_rate": 1.0,
+      "audio_rtf": 0.10640767667857837,
+      "audio_ttfp_s": 0.17550061808692086,
+      "audio_underrun_s": 0.0,
+      "hop01_in_flight_ms": 0.0,
+      "hop01_rx_ms": 0.0,
+      "hop01_tx_ms": 0.31056747603644097,
+      "hop12_in_flight_ms": 0.0,
+      "hop12_rx_ms": 0.0,
+      "hop12_tx_ms": 0.28266743174754083,
+      "stage0_decode_s": 0.13140108421719512,
+      "stage0_prefill_s": 0.09506834507621346,
+      "stage0_queue_s": 3.1351753606055027e-05,
+      "stage1_decode_s": 0.25406167274923064,
+      "stage1_prefill_s": 0.02268892827689544,
+      "stage1_queue_s": 0.1225990245778424,
+      "stage2_decode_s": 0.23636081931504627,
+      "stage2_prefill_s": 0.006522591649425319,
+      "stage2_queue_s": 0.16262757731601596
+     },
+     "server": {
+      "after_thinker_s": {
+       "mean": 0.16444444444444442,
+       "n": 36,
+       "p100": 0.16999999999999998,
+       "p50": 0.15999999999999998
+      },
+      "stage0_s": {
+       "mean": 0.2452777777777778,
+       "n": 36,
+       "p100": 0.25,
+       "p50": 0.25
+      },
+      "stage1_s": {
+       "mean": 0.4002777777777778,
+       "n": 36,
+       "p100": 0.41,
+       "p50": 0.4
+      },
+      "stage2_s": {
+       "mean": 0.4097142857142857,
+       "n": 35,
+       "p100": 0.41,
+       "p50": 0.41
+      },
+      "total_s": {
+       "mean": 0.4097222222222222,
+       "n": 36,
+       "p100": 0.41,
+       "p50": 0.41
+      },
+      "transfer_0->1_ms": {
+       "mean": 0.0,
+       "n": 36,
+       "p100": 0.0,
+       "p50": 0.0
+      },
+      "transfer_1->2_ms": {
+       "mean": 0.0,
+       "n": 35,
+       "p100": 0.0,
+       "p50": 0.0
+      }
+     }
+    },
+    "16": {
+     "checks": [
+      {
+       "audio_lines": 96,
+       "line_total_sum": 226.37,
+       "metric_count": 97.0,
+       "metric_sum": 226.4027338027954,
+       "probe_lines": 1,
+       "requested": 96,
+       "round": 1
+      },
+      {
+       "audio_lines": 96,
+       "line_total_sum": 227.17000000000002,
+       "metric_count": 97.0,
+       "metric_sum": 227.1676800251007,
+       "probe_lines": 1,
+       "requested": 96,
+       "round": 2
+      },
+      {
+       "audio_lines": 96,
+       "line_total_sum": 227.16,
+       "metric_count": 97.0,
+       "metric_sum": 227.12027645111084,
+       "probe_lines": 1,
+       "requested": 96,
+       "round": 3
+      }
+     ],
+     "client": {
+      "audio_duration_ms": {
+       "mean": 3816.875,
+       "n": 288,
+       "p100": 3816.875,
+       "p50": 3816.875
+      },
+      "audio_ttfp_ms": {
+       "mean": 2012.3338381862495,
+       "n": 288,
+       "p100": 2672.6234449306503,
+       "p50": 2079.681019531563
+      },
+      "e2e_ms": {
+       "mean": 2373.7491749602164,
+       "n": 288,
+       "p100": 2982.372011989355,
+       "p50": 2489.1054025501944
+      },
+      "output_tokens": {
+       "mean": 32.0,
+       "n": 288,
+       "p100": 32,
+       "p50": 32.0
+      },
+      "ttft_ms": {
+       "mean": 1890.1114440591805,
+       "n": 288,
+       "p100": 2504.3589220149443,
+       "p50": 1965.5326655483805
+      }
+     },
+     "histogram_means": {
+      "audio_continuity_ok_rate": 1.0,
+      "audio_rtf": 0.6192650242195694,
+      "audio_ttfp_s": 2.011582794288794,
+      "audio_underrun_s": 0.004087397621737586,
+      "hop01_in_flight_ms": 0.0,
+      "hop01_rx_ms": 0.0,
+      "hop01_tx_ms": 0.31562278592092397,
+      "hop12_in_flight_ms": 0.0,
+      "hop12_rx_ms": 0.0,
+      "hop12_tx_ms": 0.2861697778118671,
+      "stage0_decode_s": 0.3042425493768951,
+      "stage0_prefill_s": 0.15901063408268956,
+      "stage0_queue_s": 1.6871586807781855,
+      "stage1_decode_s": 0.42690873520728523,
+      "stage1_prefill_s": 0.02372283895116804,
+      "stage1_queue_s": 1.8986138309685177,
+      "stage2_decode_s": 0.3605910693618676,
+      "stage2_prefill_s": 0.0067761555797510985,
+      "stage2_queue_s": 1.9948974511903037
+     },
+     "server": {
+      "after_thinker_s": {
+       "mean": 0.17423611111111112,
+       "n": 288,
+       "p100": 0.23000000000000043,
+       "p50": 0.16000000000000014
+      },
+      "stage0_s": {
+       "mean": 2.189201388888889,
+       "n": 288,
+       "p100": 2.8,
+       "p50": 2.27
+      },
+      "stage1_s": {
+       "mean": 2.353229166666667,
+       "n": 288,
+       "p100": 2.94,
+       "p50": 2.47
+      },
+      "stage2_s": {
+       "mean": 2.3548106060606058,
+       "n": 264,
+       "p100": 2.95,
+       "p50": 2.48
+      },
+      "total_s": {
+       "mean": 2.3634375,
+       "n": 288,
+       "p100": 2.95,
+       "p50": 2.48
+      },
+      "transfer_0->1_ms": {
+       "mean": 0.0,
+       "n": 288,
+       "p100": 0.0,
+       "p50": 0.0
+      },
+      "transfer_1->2_ms": {
+       "mean": 0.0,
+       "n": 264,
+       "p100": 0.0,
+       "p50": 0.0
+      }
+     }
+    },
+    "32": {
+     "checks": [
+      {
+       "audio_lines": 96,
+       "line_total_sum": 415.77,
+       "metric_count": 97.0,
+       "metric_sum": 415.73813581466675,
+       "probe_lines": 1,
+       "requested": 96,
+       "round": 1
+      },
+      {
+       "audio_lines": 96,
+       "line_total_sum": 415.02,
+       "metric_count": 97.0,
+       "metric_sum": 414.98425340652466,
+       "probe_lines": 1,
+       "requested": 96,
+       "round": 2
+      },
+      {
+       "audio_lines": 96,
+       "line_total_sum": 415.38,
+       "metric_count": 97.0,
+       "metric_sum": 415.36079239845276,
+       "probe_lines": 1,
+       "requested": 96,
+       "round": 3
+      }
+     ],
+     "client": {
+      "audio_duration_ms": {
+       "mean": 3816.875,
+       "n": 288,
+       "p100": 3816.875,
+       "p50": 3816.875
+      },
+      "audio_ttfp_ms": {
+       "mean": 3985.728958025397,
+       "n": 288,
+       "p100": 5081.930360989645,
+       "p50": 4481.679896998685
+      },
+      "e2e_ms": {
+       "mean": 4347.389321087879,
+       "n": 288,
+       "p100": 5422.513428027742,
+       "p50": 4933.21393802762
+      },
+      "output_tokens": {
+       "mean": 32.0,
+       "n": 288,
+       "p100": 32,
+       "p50": 32.0
+      },
+      "ttft_ms": {
+       "mean": 3863.0123420431723,
+       "n": 288,
+       "p100": 4960.930772009306,
+       "p50": 4400.362779968418
+      }
+     },
+     "histogram_means": {
+      "audio_continuity_ok_rate": 1.0,
+      "audio_rtf": 1.1339249460234848,
+      "audio_ttfp_s": 3.9841757681634693,
+      "audio_underrun_s": 0.004584958983792199,
+      "hop01_in_flight_ms": 0.0,
+      "hop01_rx_ms": 0.0,
+      "hop01_tx_ms": 0.39266083816376823,
+      "hop12_in_flight_ms": 0.0,
+      "hop12_rx_ms": 0.0,
+      "hop12_tx_ms": 0.3345806443475239,
+      "stage0_decode_s": 0.3048560046358834,
+      "stage0_prefill_s": 0.15975038907002606,
+      "stage0_queue_s": 3.630566230518231,
+      "stage1_decode_s": 0.4272873750859516,
+      "stage1_prefill_s": 0.0237809613018827,
+      "stage1_queue_s": 3.8634635195323628,
+      "stage2_decode_s": 0.3607512016561587,
+      "stage2_prefill_s": 0.0064861655292689745,
+      "stage2_queue_s": 3.9592928465661115
+     },
+     "server": {
+      "after_thinker_s": {
+       "mean": 0.17357638888888888,
+       "n": 288,
+       "p100": 0.23000000000000043,
+       "p50": 0.16000000000000014
+      },
+      "stage0_s": {
+       "mean": 4.153298611111111,
+       "n": 288,
+       "p100": 5.2,
+       "p50": 4.71
+      },
+      "stage1_s": {
+       "mean": 4.3175,
+       "n": 288,
+       "p100": 5.35,
+       "p50": 4.91
+      },
+      "stage2_s": {
+       "mean": 4.309810606060606,
+       "n": 264,
+       "p100": 5.37,
+       "p50": 4.92
+      },
+      "total_s": {
+       "mean": 4.326875,
+       "n": 288,
+       "p100": 5.37,
+       "p50": 4.92
+      },
+      "transfer_0->1_ms": {
+       "mean": 0.0,
+       "n": 288,
+       "p100": 0.0,
+       "p50": 0.0
+      },
+      "transfer_1->2_ms": {
+       "mean": 0.0,
+       "n": 264,
+       "p100": 0.0,
+       "p50": 0.0
+      }
+     }
+    }
+   },
+   "rounds_without_probe": 0
+  },
+  "4K-two_level": {
+   "cells": {
+    "1": {
+     "checks": [
+      {
+       "audio_lines": 12,
+       "line_total_sum": 4.03,
+       "metric_count": 13.0,
+       "metric_sum": 4.043298959732056,
+       "probe_lines": 1,
+       "requested": 12,
+       "round": 1
+      },
+      {
+       "audio_lines": 12,
+       "line_total_sum": 4.06,
+       "metric_count": 13.0,
+       "metric_sum": 4.074746370315552,
+       "probe_lines": 1,
+       "requested": 12,
+       "round": 2
+      },
+      {
+       "audio_lines": 12,
+       "line_total_sum": 4.04,
+       "metric_count": 13.0,
+       "metric_sum": 4.048015117645264,
+       "probe_lines": 1,
+       "requested": 12,
+       "round": 3
+      }
+     ],
+     "client": {
+      "audio_duration_ms": {
+       "mean": 3816.875,
+       "n": 36,
+       "p100": 3816.875,
+       "p50": 3816.875
+      },
+      "audio_ttfp_ms": {
+       "mean": 108.41404077816858,
+       "n": 36,
+       "p100": 136.85949193313718,
+       "p50": 105.96252052346244
+      },
+      "e2e_ms": {
+       "mean": 344.06271628944927,
+       "n": 36,
+       "p100": 371.8624310567975,
+       "p50": 341.2988630589098
+      },
+      "output_tokens": {
+       "mean": 32.0,
+       "n": 36,
+       "p100": 32,
+       "p50": 32.0
+      },
+      "ttft_ms": {
+       "mean": 40.06467215044217,
+       "n": 36,
+       "p100": 65.57638698723167,
+       "p50": 37.09969902411103
+      }
+     },
+     "histogram_means": {
+      "audio_continuity_ok_rate": 1.0,
+      "audio_rtf": 0.08824078714268958,
+      "audio_ttfp_s": 0.10774712430106269,
+      "audio_underrun_s": 0.0,
+      "hop01_in_flight_ms": 0.0,
+      "hop01_rx_ms": 0.0,
+      "hop01_tx_ms": 0.33244877704419196,
+      "hop12_in_flight_ms": 0.0,
+      "hop12_rx_ms": 0.0,
+      "hop12_tx_ms": 0.26307700641660225,
+      "stage0_decode_s": 0.1298222704880083,
+      "stage0_prefill_s": 0.01109182100611715,
+      "stage0_queue_s": 0.020458069862797856,
+      "stage1_decode_s": 0.2561912382500143,
+      "stage1_prefill_s": 0.023382419933720183,
+      "stage1_queue_s": 0.05043959925791973,
+      "stage2_decode_s": 0.2349330726978628,
+      "stage2_prefill_s": 0.006399340099758572,
+      "stage2_queue_s": 0.09489640033441699
+     },
+     "server": {
+      "after_thinker_s": {
+       "mean": 0.16249999999999998,
+       "n": 36,
+       "p100": 0.17,
+       "p50": 0.16
+      },
+      "stage0_s": {
+       "mean": 0.1736111111111111,
+       "n": 36,
+       "p100": 0.2,
+       "p50": 0.16999999999999998
+      },
+      "stage1_s": {
+       "mean": 0.33111111111111113,
+       "n": 36,
+       "p100": 0.36,
+       "p50": 0.325
+      },
+      "stage2_s": {
+       "mean": 0.33514285714285713,
+       "n": 35,
+       "p100": 0.36,
+       "p50": 0.32
+      },
+      "total_s": {
+       "mean": 0.3361111111111111,
+       "n": 36,
+       "p100": 0.36,
+       "p50": 0.33499999999999996
+      },
+      "transfer_0->1_ms": {
+       "mean": 0.0,
+       "n": 36,
+       "p100": 0.0,
+       "p50": 0.0
+      },
+      "transfer_1->2_ms": {
+       "mean": 0.0,
+       "n": 35,
+       "p100": 0.0,
+       "p50": 0.0
+      }
+     }
+    },
+    "16": {
+     "checks": [
+      {
+       "audio_lines": 96,
+       "line_total_sum": 119.0,
+       "metric_count": 97.0,
+       "metric_sum": 118.97657132148743,
+       "probe_lines": 1,
+       "requested": 96,
+       "round": 1
+      },
+      {
+       "audio_lines": 96,
+       "line_total_sum": 142.29,
+       "metric_count": 97.0,
+       "metric_sum": 142.30127811431885,
+       "probe_lines": 1,
+       "requested": 96,
+       "round": 2
+      },
+      {
+       "audio_lines": 96,
+       "line_total_sum": 128.38,
+       "metric_count": 97.0,
+       "metric_sum": 128.3990113735199,
+       "probe_lines": 1,
+       "requested": 96,
+       "round": 3
+      }
+     ],
+     "client": {
+      "audio_duration_ms": {
+       "mean": 3816.875,
+       "n": 288,
+       "p100": 3816.875,
+       "p50": 3816.875
+      },
+      "audio_ttfp_ms": {
+       "mean": 1050.1017868838162,
+       "n": 288,
+       "p100": 2104.0287509094924,
+       "p50": 1094.0448114997707
+      },
+      "e2e_ms": {
+       "mean": 1366.5296491453773,
+       "n": 288,
+       "p100": 2435.820312006399,
+       "p50": 1408.656068437267
+      },
+      "output_tokens": {
+       "mean": 32.0,
+       "n": 288,
+       "p100": 32,
+       "p50": 32.0
+      },
+      "ttft_ms": {
+       "mean": 912.2412031319982,
+       "n": 288,
+       "p100": 2017.2982339281589,
+       "p50": 970.9929414675571
+      }
+     },
+     "histogram_means": {
+      "audio_continuity_ok_rate": 1.0,
+      "audio_rtf": 0.3544326733163834,
+      "audio_ttfp_s": 1.0487148331271277,
+      "audio_underrun_s": 0.0,
+      "hop01_in_flight_ms": 0.0,
+      "hop01_rx_ms": 0.0,
+      "hop01_tx_ms": 0.3236811668709076,
+      "hop12_in_flight_ms": 0.0,
+      "hop12_rx_ms": 0.0,
+      "hop12_tx_ms": 0.3033822249562945,
+      "stage0_decode_s": 0.18633796368314343,
+      "stage0_prefill_s": 0.05004917626642011,
+      "stage0_queue_s": 0.8321138236882114,
+      "stage1_decode_s": 0.33682739319556276,
+      "stage1_prefill_s": 0.05349997249464246,
+      "stage1_queue_s": 0.9406859580137987,
+      "stage2_decode_s": 0.31483238494992194,
+      "stage2_prefill_s": 0.007568552322886212,
+      "stage2_queue_s": 1.0278635317760443
+     },
+     "server": {
+      "after_thinker_s": {
+       "mean": 0.26458333333333334,
+       "n": 288,
+       "p100": 0.42000000000000015,
+       "p50": 0.24
+      },
+      "stage0_s": {
+       "mean": 1.0883333333333334,
+       "n": 288,
+       "p100": 2.17,
+       "p50": 1.16
+      },
+      "stage1_s": {
+       "mean": 1.3360069444444445,
+       "n": 288,
+       "p100": 2.42,
+       "p50": 1.38
+      },
+      "stage2_s": {
+       "mean": 1.343731884057971,
+       "n": 276,
+       "p100": 2.43,
+       "p50": 1.3849999999999998
+      },
+      "total_s": {
+       "mean": 1.3529166666666665,
+       "n": 288,
+       "p100": 2.43,
+       "p50": 1.395
+      },
+      "transfer_0->1_ms": {
+       "mean": 0.0,
+       "n": 288,
+       "p100": 0.0,
+       "p50": 0.0
+      },
+      "transfer_1->2_ms": {
+       "mean": 0.0,
+       "n": 276,
+       "p100": 0.0,
+       "p50": 0.0
+      }
+     }
+    },
+    "32": {
+     "checks": [
+      {
+       "audio_lines": 96,
+       "line_total_sum": 200.61,
+       "metric_count": 97.0,
+       "metric_sum": 200.65141701698303,
+       "probe_lines": 1,
+       "requested": 96,
+       "round": 1
+      },
+      {
+       "audio_lines": 96,
+       "line_total_sum": 218.27,
+       "metric_count": 97.0,
+       "metric_sum": 218.28794264793396,
+       "probe_lines": 1,
+       "requested": 96,
+       "round": 2
+      },
+      {
+       "audio_lines": 96,
+       "line_total_sum": 188.09,
+       "metric_count": 97.0,
+       "metric_sum": 188.12804412841797,
+       "probe_lines": 1,
+       "requested": 96,
+       "round": 3
+      }
+     ],
+     "client": {
+      "audio_duration_ms": {
+       "mean": 3816.875,
+       "n": 288,
+       "p100": 3816.875,
+       "p50": 3816.875
+      },
+      "audio_ttfp_ms": {
+       "mean": 1784.0603331314924,
+       "n": 288,
+       "p100": 3680.6343169882894,
+       "p50": 1930.8733064681292
+      },
+      "e2e_ms": {
+       "mean": 2136.5585067421002,
+       "n": 288,
+       "p100": 3993.6551899882033,
+       "p50": 2267.6544414716773
+      },
+      "output_tokens": {
+       "mean": 32.0,
+       "n": 288,
+       "p100": 32,
+       "p50": 32.0
+      },
+      "ttft_ms": {
+       "mean": 1586.0558515289288,
+       "n": 288,
+       "p100": 3499.748551985249,
+       "p50": 1698.827609012369
+      }
+     },
+     "histogram_means": {
+      "audio_continuity_ok_rate": 0.9895833333333334,
+      "audio_rtf": 0.5524648822432457,
+      "audio_ttfp_s": 1.7814627182152536,
+      "audio_underrun_s": 0.003150963948832618,
+      "hop01_in_flight_ms": 0.0,
+      "hop01_rx_ms": 0.0,
+      "hop01_tx_ms": 0.3651661269638377,
+      "hop12_in_flight_ms": 0.0,
+      "hop12_rx_ms": 0.0,
+      "hop12_tx_ms": 0.3441758845939249,
+      "stage0_decode_s": 0.21765629705473705,
+      "stage0_prefill_s": 0.05525658090472465,
+      "stage0_queue_s": 1.4783530266874685,
+      "stage1_decode_s": 0.37850195188608876,
+      "stage1_prefill_s": 0.06928924510066281,
+      "stage1_queue_s": 1.6324064909693132,
+      "stage2_decode_s": 0.34985925129310796,
+      "stage2_prefill_s": 0.007956171428102406,
+      "stage2_queue_s": 1.7478136895911627
+     },
+     "server": {
+      "after_thinker_s": {
+       "mean": 0.32708333333333334,
+       "n": 288,
+       "p100": 0.6299999999999999,
+       "p50": 0.28000000000000014
+      },
+      "stage0_s": {
+       "mean": 1.7803472222222223,
+       "n": 288,
+       "p100": 3.7,
+       "p50": 1.89
+      },
+      "stage1_s": {
+       "mean": 2.0867708333333335,
+       "n": 288,
+       "p100": 3.97,
+       "p50": 2.22
+      },
+      "stage2_s": {
+       "mean": 2.104805653710247,
+       "n": 283,
+       "p100": 3.99,
+       "p50": 2.25
+      },
+      "total_s": {
+       "mean": 2.1074305555555557,
+       "n": 288,
+       "p100": 3.99,
+       "p50": 2.25
+      },
+      "transfer_0->1_ms": {
+       "mean": 0.0,
+       "n": 288,
+       "p100": 0.0,
+       "p50": 0.0
+      },
+      "transfer_1->2_ms": {
+       "mean": 0.0,
+       "n": 283,
+       "p100": 0.0,
+       "p50": 0.0
+      }
+     }
+    }
+   },
+   "rounds_without_probe": 0
+  },
+  "8K-local": {
+   "cells": {
+    "1": {
+     "checks": [
+      {
+       "audio_lines": 12,
+       "line_total_sum": 5.43,
+       "metric_count": 13.0,
+       "metric_sum": 5.452149868011475,
+       "probe_lines": 1,
+       "requested": 12,
+       "round": 1
+      },
+      {
+       "audio_lines": 12,
+       "line_total_sum": 5.41,
+       "metric_count": 13.0,
+       "metric_sum": 5.448697805404663,
+       "probe_lines": 1,
+       "requested": 12,
+       "round": 2
+      },
+      {
+       "audio_lines": 12,
+       "line_total_sum": 5.44,
+       "metric_count": 13.0,
+       "metric_sum": 5.456005096435547,
+       "probe_lines": 1,
+       "requested": 12,
+       "round": 3
+      }
+     ],
+     "client": {
+      "audio_duration_ms": {
+       "mean": 3816.875,
+       "n": 36,
+       "p100": 3816.875,
+       "p50": 3816.875
+      },
+      "audio_ttfp_ms": {
+       "mean": 227.16489425834476,
+       "n": 36,
+       "p100": 330.4912729654461,
+       "p50": 227.4325470207259
+      },
+      "e2e_ms": {
+       "mean": 463.72909175827067,
+       "n": 36,
+       "p100": 565.6469200039282,
+       "p50": 465.0476719834842
+      },
+      "output_tokens": {
+       "mean": 32.0,
+       "n": 36,
+       "p100": 32,
+       "p50": 32.0
+      },
+      "ttft_ms": {
+       "mean": 125.02022105683055,
+       "n": 36,
+       "p100": 225.15321301762015,
+       "p50": 124.81661554193124
+      }
+     },
+     "histogram_means": {
+      "audio_continuity_ok_rate": 1.0,
+      "audio_rtf": 0.11874934806215363,
+      "audio_ttfp_s": 0.22648943795098198,
+      "audio_underrun_s": 0.0,
+      "hop01_in_flight_ms": 0.0,
+      "hop01_rx_ms": 0.0,
+      "hop01_tx_ms": 0.48039930859684116,
+      "hop12_in_flight_ms": 0.0,
+      "hop12_rx_ms": 0.0,
+      "hop12_tx_ms": 0.4724765668571409,
+      "stage0_decode_s": 0.13734909741040796,
+      "stage0_prefill_s": 0.10697733111775075,
+      "stage0_queue_s": 3.056117715552831e-05,
+      "stage1_decode_s": 0.25428362511835684,
+      "stage1_prefill_s": 0.037192632428034104,
+      "stage1_queue_s": 0.1552773671767985,
+      "stage2_decode_s": 0.235839998663222,
+      "stage2_prefill_s": 0.0063403032674816335,
+      "stage2_queue_s": 0.21048227322494817
+     },
+     "server": {
+      "after_thinker_s": {
+       "mean": 0.1863888888888889,
+       "n": 36,
+       "p100": 0.19999999999999998,
+       "p50": 0.18999999999999997
+      },
+      "stage0_s": {
+       "mean": 0.26499999999999996,
+       "n": 36,
+       "p100": 0.37,
+       "p50": 0.265
+      },
+      "stage1_s": {
+       "mean": 0.44972222222222225,
+       "n": 36,
+       "p100": 0.55,
+       "p50": 0.45
+      },
+      "stage2_s": {
+       "mean": 0.4513888888888889,
+       "n": 36,
+       "p100": 0.56,
+       "p50": 0.455
+      },
+      "total_s": {
+       "mean": 0.4513888888888889,
+       "n": 36,
+       "p100": 0.56,
+       "p50": 0.455
+      },
+      "transfer_0->1_ms": {
+       "mean": 0.0,
+       "n": 36,
+       "p100": 0.0,
+       "p50": 0.0
+      },
+      "transfer_1->2_ms": {
+       "mean": 0.0,
+       "n": 36,
+       "p100": 0.0,
+       "p50": 0.0
+      }
+     }
+    },
+    "16": {
+     "checks": [
+      {
+       "audio_lines": 96,
+       "line_total_sum": 233.78,
+       "metric_count": 97.0,
+       "metric_sum": 233.84368062019348,
+       "probe_lines": 1,
+       "requested": 96,
+       "round": 1
+      },
+      {
+       "audio_lines": 96,
+       "line_total_sum": 233.45,
+       "metric_count": 97.0,
+       "metric_sum": 233.42189288139343,
+       "probe_lines": 1,
+       "requested": 96,
+       "round": 2
+      },
+      {
+       "audio_lines": 96,
+       "line_total_sum": 234.31,
+       "metric_count": 97.0,
+       "metric_sum": 234.31570768356323,
+       "probe_lines": 1,
+       "requested": 96,
+       "round": 3
+      }
+     ],
+     "client": {
+      "audio_duration_ms": {
+       "mean": 3816.875,
+       "n": 288,
+       "p100": 3816.875,
+       "p50": 3816.875
+      },
+      "audio_ttfp_ms": {
+       "mean": 2041.4809575550962,
+       "n": 288,
+       "p100": 2754.8102100845426,
+       "p50": 2140.4758745920844
+      },
+      "e2e_ms": {
+       "mean": 2452.9463804121606,
+       "n": 288,
+       "p100": 3117.5232039531693,
+       "p50": 2578.878827567678
+      },
+      "output_tokens": {
+       "mean": 32.0,
+       "n": 288,
+       "p100": 32,
+       "p50": 32.0
+      },
+      "ttft_ms": {
+       "mean": 1839.2934035756398,
+       "n": 288,
+       "p100": 2453.014889964834,
+       "p50": 1958.533545024693
+      }
+     },
+     "histogram_means": {
+      "audio_continuity_ok_rate": 0.9930555555555556,
+      "audio_rtf": 0.6382640847929054,
+      "audio_ttfp_s": 2.0404144856664868,
+      "audio_underrun_s": 0.0051109691460927325,
+      "hop01_in_flight_ms": 0.0,
+      "hop01_rx_ms": 0.0,
+      "hop01_tx_ms": 0.5110718019649438,
+      "hop12_in_flight_ms": 0.0,
+      "hop12_rx_ms": 0.0,
+      "hop12_tx_ms": 0.5147448706945094,
+      "stage0_decode_s": 0.36739766514416833,
+      "stage0_prefill_s": 0.1803935356270138,
+      "stage0_queue_s": 1.609895161962732,
+      "stage1_decode_s": 0.4724365792955925,
+      "stage1_prefill_s": 0.05384001054254542,
+      "stage1_queue_s": 1.896048707579919,
+      "stage2_decode_s": 0.40994918976947603,
+      "stage2_prefill_s": 0.005519948344752063,
+      "stage2_queue_s": 2.0191718737749196
+     },
+     "server": {
+      "after_thinker_s": {
+       "mean": 0.23958333333333334,
+       "n": 288,
+       "p100": 0.33000000000000007,
+       "p50": 0.25
+      },
+      "stage0_s": {
+       "mean": 2.1962152777777777,
+       "n": 288,
+       "p100": 2.8,
+       "p50": 2.31
+      },
+      "stage1_s": {
+       "mean": 2.4249305555555556,
+       "n": 288,
+       "p100": 3.06,
+       "p50": 2.56
+      },
+      "stage2_s": {
+       "mean": 2.4382656826568265,
+       "n": 271,
+       "p100": 3.07,
+       "p50": 2.57
+      },
+      "total_s": {
+       "mean": 2.435798611111111,
+       "n": 288,
+       "p100": 3.07,
+       "p50": 2.57
+      },
+      "transfer_0->1_ms": {
+       "mean": 0.0,
+       "n": 288,
+       "p100": 0.0,
+       "p50": 0.0
+      },
+      "transfer_1->2_ms": {
+       "mean": 0.0,
+       "n": 271,
+       "p100": 0.0,
+       "p50": 0.0
+      }
+     }
+    },
+    "32": {
+     "checks": [
+      {
+       "audio_lines": 96,
+       "line_total_sum": 425.57,
+       "metric_count": 97.0,
+       "metric_sum": 425.57539439201355,
+       "probe_lines": 1,
+       "requested": 96,
+       "round": 1
+      },
+      {
+       "audio_lines": 96,
+       "line_total_sum": 424.45,
+       "metric_count": 97.0,
+       "metric_sum": 424.48602175712585,
+       "probe_lines": 1,
+       "requested": 96,
+       "round": 2
+      },
+      {
+       "audio_lines": 96,
+       "line_total_sum": 426.72,
+       "metric_count": 97.0,
+       "metric_sum": 426.70060086250305,
+       "probe_lines": 1,
+       "requested": 96,
+       "round": 3
+      }
+     ],
+     "client": {
+      "audio_duration_ms": {
+       "mean": 3816.875,
+       "n": 288,
+       "p100": 3816.875,
+       "p50": 3816.875
+      },
+      "audio_ttfp_ms": {
+       "mean": 4036.1621611518785,
+       "n": 288,
+       "p100": 5339.406945044175,
+       "p50": 4667.398383957334
+      },
+      "e2e_ms": {
+       "mean": 4462.878877386376,
+       "n": 288,
+       "p100": 5823.046884033829,
+       "p50": 5121.199244982563
+      },
+      "output_tokens": {
+       "mean": 32.0,
+       "n": 288,
+       "p100": 32,
+       "p50": 32.0
+      },
+      "ttft_ms": {
+       "mean": 3840.267584129227,
+       "n": 288,
+       "p100": 5013.525393093005,
+       "p50": 4497.37354752142
+      }
+     },
+     "histogram_means": {
+      "audio_continuity_ok_rate": 0.9548611111111112,
+      "audio_rtf": 1.1618127607842301,
+      "audio_ttfp_s": 4.034429310096635,
+      "audio_underrun_s": 0.013220480746693082,
+      "hop01_in_flight_ms": 0.0,
+      "hop01_rx_ms": 0.0,
+      "hop01_tx_ms": 0.554913780231598,
+      "hop12_in_flight_ms": 0.0,
+      "hop12_rx_ms": 0.0,
+      "hop12_tx_ms": 0.5554351486757191,
+      "stage0_decode_s": 0.375716695516399,
+      "stage0_prefill_s": 0.1797376166812314,
+      "stage0_queue_s": 3.5780930383082103,
+      "stage1_decode_s": 0.48589522937092827,
+      "stage1_prefill_s": 0.052829405270232305,
+      "stage1_queue_s": 3.8814202206497916,
+      "stage2_decode_s": 0.4252935344969349,
+      "stage2_prefill_s": 0.005624480789669583,
+      "stage2_queue_s": 4.002187004951541
+     },
+     "server": {
+      "after_thinker_s": {
+       "mean": 0.23875000000000002,
+       "n": 288,
+       "p100": 0.41999999999999993,
+       "p50": 0.2400000000000002
+      },
+      "stage0_s": {
+       "mean": 4.194270833333333,
+       "n": 288,
+       "p100": 5.57,
+       "p50": 4.855
+      },
+      "stage1_s": {
+       "mean": 4.422986111111111,
+       "n": 288,
+       "p100": 5.79,
+       "p50": 5.1
+      },
+      "stage2_s": {
+       "mean": 4.426049822064057,
+       "n": 281,
+       "p100": 5.81,
+       "p50": 5.11
+      },
+      "total_s": {
+       "mean": 4.433020833333334,
+       "n": 288,
+       "p100": 5.81,
+       "p50": 5.11
+      },
+      "transfer_0->1_ms": {
+       "mean": 0.0,
+       "n": 288,
+       "p100": 0.0,
+       "p50": 0.0
+      },
+      "transfer_1->2_ms": {
+       "mean": 0.0,
+       "n": 281,
+       "p100": 0.0,
+       "p50": 0.0
+      }
+     }
+    }
+   },
+   "rounds_without_probe": 0
+  },
+  "8K-mooncake": {
+   "cells": {
+    "1": {
+     "checks": [
+      {
+       "audio_lines": 12,
+       "line_total_sum": 4.86,
+       "metric_count": 13.0,
+       "metric_sum": 4.864331007003784,
+       "probe_lines": 1,
+       "requested": 12,
+       "round": 1
+      },
+      {
+       "audio_lines": 12,
+       "line_total_sum": 4.9399999999999995,
+       "metric_count": 13.0,
+       "metric_sum": 4.94417142868042,
+       "probe_lines": 1,
+       "requested": 12,
+       "round": 2
+      },
+      {
+       "audio_lines": 12,
+       "line_total_sum": 4.97,
+       "metric_count": 13.0,
+       "metric_sum": 4.955636501312256,
+       "probe_lines": 1,
+       "requested": 12,
+       "round": 3
+      }
+     ],
+     "client": {
+      "audio_duration_ms": {
+       "mean": 3816.875,
+       "n": 36,
+       "p100": 3816.875,
+       "p50": 3816.875
+      },
+      "audio_ttfp_ms": {
+       "mean": 183.24197175227002,
+       "n": 36,
+       "p100": 197.9113199049607,
+       "p50": 181.7341360147111
+      },
+      "e2e_ms": {
+       "mean": 419.46925296280017,
+       "n": 36,
+       "p100": 432.99345998093486,
+       "p50": 418.45201002433896
+      },
+      "output_tokens": {
+       "mean": 32.0,
+       "n": 36,
+       "p100": 32,
+       "p50": 32.0
+      },
+      "ttft_ms": {
+       "mean": 82.54319391562603,
+       "n": 36,
+       "p100": 95.6468660151586,
+       "p50": 81.33854297921062
+      }
+     },
+     "histogram_means": {
+      "audio_continuity_ok_rate": 1.0,
+      "audio_rtf": 0.10715447615203721,
+      "audio_ttfp_s": 0.1825832592116462,
+      "audio_underrun_s": 0.0,
+      "hop01_in_flight_ms": 0.0,
+      "hop01_rx_ms": 0.0,
+      "hop01_tx_ms": 0.5240608847493099,
+      "hop12_in_flight_ms": 0.0,
+      "hop12_rx_ms": 0.0,
+      "hop12_tx_ms": 0.4714356327895075,
+      "stage0_decode_s": 0.1343627187411468,
+      "stage0_prefill_s": 0.01501268659455654,
+      "stage0_queue_s": 0.052655912625292935,
+      "stage1_decode_s": 0.2543085761685183,
+      "stage1_prefill_s": 0.03715301591243284,
+      "stage1_queue_s": 0.11088129368080343,
+      "stage2_decode_s": 0.23554184149381602,
+      "stage2_prefill_s": 0.006744240636989061,
+      "stage2_queue_s": 0.16608253168912293
+     },
+     "server": {
+      "after_thinker_s": {
+       "mean": 0.19027777777777777,
+       "n": 36,
+       "p100": 0.19999999999999998,
+       "p50": 0.18999999999999997
+      },
+      "stage0_s": {
+       "mean": 0.21916666666666665,
+       "n": 36,
+       "p100": 0.23,
+       "p50": 0.22
+      },
+      "stage1_s": {
+       "mean": 0.40194444444444444,
+       "n": 36,
+       "p100": 0.42,
+       "p50": 0.4
+      },
+      "stage2_s": {
+       "mean": 0.40944444444444444,
+       "n": 36,
+       "p100": 0.42,
+       "p50": 0.41
+      },
+      "total_s": {
+       "mean": 0.40944444444444444,
+       "n": 36,
+       "p100": 0.42,
+       "p50": 0.41
+      },
+      "transfer_0->1_ms": {
+       "mean": 0.0,
+       "n": 36,
+       "p100": 0.0,
+       "p50": 0.0
+      },
+      "transfer_1->2_ms": {
+       "mean": 0.0,
+       "n": 36,
+       "p100": 0.0,
+       "p50": 0.0
+      }
+     }
+    },
+    "16": {
+     "checks": [
+      {
+       "audio_lines": 96,
+       "line_total_sum": 239.55,
+       "metric_count": 97.0,
+       "metric_sum": 239.5422215461731,
+       "probe_lines": 1,
+       "requested": 96,
+       "round": 1
+      },
+      {
+       "audio_lines": 96,
+       "line_total_sum": 238.22,
+       "metric_count": 97.0,
+       "metric_sum": 238.21322560310364,
+       "probe_lines": 1,
+       "requested": 96,
+       "round": 2
+      },
+      {
+       "audio_lines": 96,
+       "line_total_sum": 240.47,
+       "metric_count": 97.0,
+       "metric_sum": 240.44518971443176,
+       "probe_lines": 1,
+       "requested": 96,
+       "round": 3
+      }
+     ],
+     "client": {
+      "audio_duration_ms": {
+       "mean": 3816.875,
+       "n": 288,
+       "p100": 3816.875,
+       "p50": 3816.875
+      },
+      "audio_ttfp_ms": {
+       "mean": 2199.542855706467,
+       "n": 288,
+       "p100": 2957.8980250516906,
+       "p50": 2348.989581980277
+      },
+      "e2e_ms": {
+       "mean": 2510.014096864729,
+       "n": 288,
+       "p100": 3258.0901100300252,
+       "p50": 2677.1551520214416
+      },
+      "output_tokens": {
+       "mean": 32.0,
+       "n": 288,
+       "p100": 32,
+       "p50": 32.0
+      },
+      "ttft_ms": {
+       "mean": 2059.3322014291416,
+       "n": 288,
+       "p100": 2813.298446009867,
+       "p50": 2229.208205535542
+      }
+     },
+     "histogram_means": {
+      "audio_continuity_ok_rate": 1.0,
+      "audio_rtf": 0.6534808088872973,
+      "audio_ttfp_s": 2.1986233443021774,
+      "audio_underrun_s": 0.0,
+      "hop01_in_flight_ms": 0.0,
+      "hop01_rx_ms": 0.0,
+      "hop01_tx_ms": 0.5359469258918479,
+      "hop12_in_flight_ms": 0.0,
+      "hop12_rx_ms": 0.0,
+      "hop12_tx_ms": 0.5236783116641972,
+      "stage0_decode_s": 0.20739710108373838,
+      "stage0_prefill_s": 0.03307489445072973,
+      "stage0_queue_s": 1.9845275536681208,
+      "stage1_decode_s": 0.3361187376475654,
+      "stage1_prefill_s": 0.04575470346470764,
+      "stage1_queue_s": 2.0987679917278808,
+      "stage2_decode_s": 0.3095188544268442,
+      "stage2_prefill_s": 0.006475978568535841,
+      "stage2_queue_s": 2.176967794558651
+     },
+     "server": {
+      "after_thinker_s": {
+       "mean": 0.23923611111111112,
+       "n": 288,
+       "p100": 0.26000000000000023,
+       "p50": 0.2400000000000002
+      },
+      "stage0_s": {
+       "mean": 2.2545486111111113,
+       "n": 288,
+       "p100": 2.96,
+       "p50": 2.43
+      },
+      "stage1_s": {
+       "mean": 2.4841319444444445,
+       "n": 288,
+       "p100": 3.2,
+       "p50": 2.66
+      },
+      "stage2_s": {
+       "mean": 2.4916117216117217,
+       "n": 273,
+       "p100": 3.21,
+       "p50": 2.67
+      },
+      "total_s": {
+       "mean": 2.4937847222222222,
+       "n": 288,
+       "p100": 3.21,
+       "p50": 2.67
+      },
+      "transfer_0->1_ms": {
+       "mean": 0.0,
+       "n": 288,
+       "p100": 0.0,
+       "p50": 0.0
+      },
+      "transfer_1->2_ms": {
+       "mean": 0.0,
+       "n": 273,
+       "p100": 0.0,
+       "p50": 0.0
+      }
+     }
+    },
+    "32": {
+     "checks": [
+      {
+       "audio_lines": 96,
+       "line_total_sum": 439.06,
+       "metric_count": 97.0,
+       "metric_sum": 439.06482577323914,
+       "probe_lines": 1,
+       "requested": 96,
+       "round": 1
+      },
+      {
+       "audio_lines": 96,
+       "line_total_sum": 438.44,
+       "metric_count": 97.0,
+       "metric_sum": 438.4593598842621,
+       "probe_lines": 1,
+       "requested": 96,
+       "round": 2
+      },
+      {
+       "audio_lines": 96,
+       "line_total_sum": 440.93,
+       "metric_count": 97.0,
+       "metric_sum": 440.97303795814514,
+       "probe_lines": 1,
+       "requested": 96,
+       "round": 3
+      }
+     ],
+     "client": {
+      "audio_duration_ms": {
+       "mean": 3816.875,
+       "n": 288,
+       "p100": 3816.875,
+       "p50": 3816.875
+      },
+      "audio_ttfp_ms": {
+       "mean": 4297.668890711874,
+       "n": 288,
+       "p100": 5645.494597963989,
+       "p50": 4860.42196751805
+      },
+      "e2e_ms": {
+       "mean": 4608.245722143086,
+       "n": 288,
+       "p100": 5944.634302984923,
+       "p50": 5179.041705559939
+      },
+      "output_tokens": {
+       "mean": 32.0,
+       "n": 288,
+       "p100": 32,
+       "p50": 32.0
+      },
+      "ttft_ms": {
+       "mean": 4157.109021100445,
+       "n": 288,
+       "p100": 5495.50434097182,
+       "p50": 4727.349388995208
+      }
+     },
+     "histogram_means": {
+      "audio_continuity_ok_rate": 1.0,
+      "audio_rtf": 1.199980448898025,
+      "audio_ttfp_s": 4.296012519134416,
+      "audio_underrun_s": 0.0,
+      "hop01_in_flight_ms": 0.0,
+      "hop01_rx_ms": 0.0,
+      "hop01_tx_ms": 0.5712083527921803,
+      "hop12_in_flight_ms": 0.0,
+      "hop12_rx_ms": 0.0,
+      "hop12_tx_ms": 0.576761491781023,
+      "stage0_decode_s": 0.2075312769978989,
+      "stage0_prefill_s": 0.032166862592286724,
+      "stage0_queue_s": 4.050747702792335,
+      "stage1_decode_s": 0.33576854308557813,
+      "stage1_prefill_s": 0.04604679645773205,
+      "stage1_queue_s": 4.185258263164643,
+      "stage2_decode_s": 0.30962085515986676,
+      "stage2_prefill_s": 0.006486353194809958,
+      "stage2_queue_s": 4.2627660740480575
+     },
+     "server": {
+      "after_thinker_s": {
+       "mean": 0.23729166666666668,
+       "n": 288,
+       "p100": 0.28,
+       "p50": 0.24
+      },
+      "stage0_s": {
+       "mean": 4.340486111111111,
+       "n": 288,
+       "p100": 5.62,
+       "p50": 4.93
+      },
+      "stage1_s": {
+       "mean": 4.5696875,
+       "n": 288,
+       "p100": 5.85,
+       "p50": 5.16
+      },
+      "stage2_s": {
+       "mean": 4.56982206405694,
+       "n": 281,
+       "p100": 5.86,
+       "p50": 5.17
+      },
+      "total_s": {
+       "mean": 4.577777777777778,
+       "n": 288,
+       "p100": 5.86,
+       "p50": 5.17
+      },
+      "transfer_0->1_ms": {
+       "mean": 0.0,
+       "n": 288,
+       "p100": 0.0,
+       "p50": 0.0
+      },
+      "transfer_1->2_ms": {
+       "mean": 0.0,
+       "n": 281,
+       "p100": 0.0,
+       "p50": 0.0
+      }
+     }
+    }
+   },
+   "rounds_without_probe": 0
+  },
+  "8K-off": {
+   "cells": {
+    "1": {
+     "checks": [
+      {
+       "audio_lines": 12,
+       "line_total_sum": 6.62,
+       "metric_count": 13.0,
+       "metric_sum": 6.653916120529175,
+       "probe_lines": 1,
+       "requested": 12,
+       "round": 1
+      },
+      {
+       "audio_lines": 12,
+       "line_total_sum": 6.630000000000001,
+       "metric_count": 13.0,
+       "metric_sum": 6.654450416564941,
+       "probe_lines": 1,
+       "requested": 12,
+       "round": 2
+      },
+      {
+       "audio_lines": 12,
+       "line_total_sum": 6.61,
+       "metric_count": 13.0,
+       "metric_sum": 6.658216953277588,
+       "probe_lines": 1,
+       "requested": 12,
+       "round": 3
+      }
+     ],
+     "client": {
+      "audio_duration_ms": {
+       "mean": 3816.875,
+       "n": 36,
+       "p100": 3816.875,
+       "p50": 3816.875
+      },
+      "audio_ttfp_ms": {
+       "mean": 326.59625008818693,
+       "n": 36,
+       "p100": 329.2903290130198,
+       "p50": 326.35905052302405
+      },
+      "e2e_ms": {
+       "mean": 562.7557389929684,
+       "n": 36,
+       "p100": 564.4609929295257,
+       "p50": 562.6899279886857
+      },
+      "output_tokens": {
+       "mean": 32.0,
+       "n": 36,
+       "p100": 32,
+       "p50": 32.0
+      },
+      "ttft_ms": {
+       "mean": 222.32546132161386,
+       "n": 36,
+       "p100": 224.23755191266537,
+       "p50": 222.31310099596158
+      }
+     },
+     "histogram_means": {
+      "audio_continuity_ok_rate": 1.0,
+      "audio_rtf": 0.14503070622507164,
+      "audio_ttfp_s": 0.3261931935946147,
+      "audio_underrun_s": 0.0,
+      "hop01_in_flight_ms": 0.0,
+      "hop01_rx_ms": 0.0,
+      "hop01_tx_ms": 0.45750573756069773,
+      "hop12_in_flight_ms": 0.0,
+      "hop12_rx_ms": 0.0,
+      "hop12_tx_ms": 0.4655447329342779,
+      "stage0_decode_s": 0.13998670959606385,
+      "stage0_prefill_s": 0.19863388294843623,
+      "stage0_queue_s": 2.89951821263784e-05,
+      "stage1_decode_s": 0.2535924102153836,
+      "stage1_prefill_s": 0.03678827239006447,
+      "stage1_queue_s": 0.25659468480605735,
+      "stage2_decode_s": 0.23536016976383203,
+      "stage2_prefill_s": 0.006442635194010411,
+      "stage2_queue_s": 0.31123129298147334
+     },
+     "server": {
+      "after_thinker_s": {
+       "mean": 0.18111111111111114,
+       "n": 36,
+       "p100": 0.19000000000000006,
+       "p50": 0.18000000000000005
+      },
+      "stage0_s": {
+       "mean": 0.36972222222222223,
+       "n": 36,
+       "p100": 0.37,
+       "p50": 0.37
+      },
+      "stage1_s": {
+       "mean": 0.55,
+       "n": 36,
+       "p100": 0.55,
+       "p50": 0.55
+      },
+      "stage2_s": {
+       "mean": 0.5508571428571429,
+       "n": 35,
+       "p100": 0.56,
+       "p50": 0.55
+      },
+      "total_s": {
+       "mean": 0.5508333333333334,
+       "n": 36,
+       "p100": 0.56,
+       "p50": 0.55
+      },
+      "transfer_0->1_ms": {
+       "mean": 0.0,
+       "n": 36,
+       "p100": 0.0,
+       "p50": 0.0
+      },
+      "transfer_1->2_ms": {
+       "mean": 0.0,
+       "n": 35,
+       "p100": 0.0,
+       "p50": 0.0
+      }
+     }
+    },
+    "16": {
+     "checks": [
+      {
+       "audio_lines": 96,
+       "line_total_sum": 390.65,
+       "metric_count": 97.0,
+       "metric_sum": 390.61994671821594,
+       "probe_lines": 1,
+       "requested": 96,
+       "round": 1
+      },
+      {
+       "audio_lines": 96,
+       "line_total_sum": 391.53,
+       "metric_count": 97.0,
+       "metric_sum": 391.5891649723053,
+       "probe_lines": 1,
+       "requested": 96,
+       "round": 2
+      },
+      {
+       "audio_lines": 96,
+       "line_total_sum": 391.4,
+       "metric_count": 97.0,
+       "metric_sum": 391.3889639377594,
+       "probe_lines": 1,
+       "requested": 96,
+       "round": 3
+      }
+     ],
+     "client": {
+      "audio_duration_ms": {
+       "mean": 3816.875,
+       "n": 288,
+       "p100": 3816.875,
+       "p50": 3816.875
+      },
+      "audio_ttfp_ms": {
+       "mean": 3561.474673898273,
+       "n": 288,
+       "p100": 4525.263564893976,
+       "p50": 3745.943851012271
+      },
+      "e2e_ms": {
+       "mean": 4090.3385414450086,
+       "n": 288,
+       "p100": 5035.94042302575,
+       "p50": 4285.285443475004
+      },
+      "output_tokens": {
+       "mean": 32.0,
+       "n": 288,
+       "p100": 32,
+       "p50": 32.0
+      },
+      "ttft_ms": {
+       "mean": 3401.4694559086315,
+       "n": 288,
+       "p100": 4329.958391957916,
+       "p50": 3574.343454965856
+      }
+     },
+     "histogram_means": {
+      "audio_continuity_ok_rate": 0.34375,
+      "audio_rtf": 1.0677165604258372,
+      "audio_ttfp_s": 3.5605182788438268,
+      "audio_underrun_s": 0.11783487846453984,
+      "hop01_in_flight_ms": 0.0,
+      "hop01_rx_ms": 0.0,
+      "hop01_tx_ms": 0.5203740769906694,
+      "hop12_in_flight_ms": 0.0,
+      "hop12_rx_ms": 0.0,
+      "hop12_tx_ms": 0.5211362808444796,
+      "stage0_decode_s": 0.5112862418880975,
+      "stage0_prefill_s": 0.2877330247087154,
+      "stage0_queue_s": 3.0374415656215676,
+      "stage1_decode_s": 0.6005939503965136,
+      "stage1_prefill_s": 0.038075801383254455,
+      "stage1_queue_s": 3.4261758868908347,
+      "stage2_decode_s": 0.5278618537009202,
+      "stage2_prefill_s": 0.005306255477383577,
+      "stage2_queue_s": 3.5409541257694297
+     },
+     "server": {
+      "after_thinker_s": {
+       "mean": 0.16934027777777783,
+       "n": 288,
+       "p100": 0.20999999999999996,
+       "p50": 0.16000000000000014
+      },
+      "stage0_s": {
+       "mean": 3.905486111111111,
+       "n": 288,
+       "p100": 4.84,
+       "p50": 4.08
+      },
+      "stage1_s": {
+       "mean": 4.067534722222223,
+       "n": 288,
+       "p100": 4.98,
+       "p50": 4.27
+      },
+      "stage2_s": {
+       "mean": 4.073381818181819,
+       "n": 275,
+       "p100": 4.99,
+       "p50": 4.27
+      },
+      "total_s": {
+       "mean": 4.074826388888889,
+       "n": 288,
+       "p100": 4.99,
+       "p50": 4.27
+      },
+      "transfer_0->1_ms": {
+       "mean": 0.0,
+       "n": 288,
+       "p100": 0.0,
+       "p50": 0.0
+      },
+      "transfer_1->2_ms": {
+       "mean": 0.0,
+       "n": 275,
+       "p100": 0.0,
+       "p50": 0.0
+      }
+     }
+    },
+    "32": {
+     "checks": [
+      {
+       "audio_lines": 96,
+       "line_total_sum": 709.8,
+       "metric_count": 97.0,
+       "metric_sum": 709.813793182373,
+       "probe_lines": 1,
+       "requested": 96,
+       "round": 1
+      },
+      {
+       "audio_lines": 96,
+       "line_total_sum": 712.98,
+       "metric_count": 97.0,
+       "metric_sum": 712.9218201637268,
+       "probe_lines": 1,
+       "requested": 96,
+       "round": 2
+      },
+      {
+       "audio_lines": 96,
+       "line_total_sum": 714.79,
+       "metric_count": 97.0,
+       "metric_sum": 714.7657971382141,
+       "probe_lines": 1,
+       "requested": 96,
+       "round": 3
+      }
+     ],
+     "client": {
+      "audio_duration_ms": {
+       "mean": 3816.875,
+       "n": 288,
+       "p100": 3816.875,
+       "p50": 3816.875
+      },
+      "audio_ttfp_ms": {
+       "mean": 6917.655285224302,
+       "n": 288,
+       "p100": 8788.267799071036,
+       "p50": 7924.907369946595
+      },
+      "e2e_ms": {
+       "mean": 7448.788630797127,
+       "n": 288,
+       "p100": 9255.116255022585,
+       "p50": 8532.462861970998
+      },
+      "output_tokens": {
+       "mean": 32.0,
+       "n": 288,
+       "p100": 32,
+       "p50": 32.0
+      },
+      "ttft_ms": {
+       "mean": 6757.364361197284,
+       "n": 288,
+       "p100": 8604.076346033253,
+       "p50": 7820.878874452319
+      }
+     },
+     "histogram_means": {
+      "audio_continuity_ok_rate": 0.34375,
+      "audio_rtf": 1.9448756499386013,
+      "audio_ttfp_s": 6.915786319308811,
+      "audio_underrun_s": 0.11787981208827761,
+      "hop01_in_flight_ms": 0.0,
+      "hop01_rx_ms": 0.0,
+      "hop01_tx_ms": 0.5709741085916499,
+      "hop12_in_flight_ms": 0.0,
+      "hop12_rx_ms": 0.0,
+      "hop12_tx_ms": 0.5427573713758547,
+      "stage0_decode_s": 0.5103736615666153,
+      "stage0_prefill_s": 0.28695730068376835,
+      "stage0_queue_s": 6.351117692436924,
+      "stage1_decode_s": 0.6030901654133535,
+      "stage1_prefill_s": 0.03816213252422232,
+      "stage1_queue_s": 6.772208335480375,
+      "stage2_decode_s": 0.5301037115354524,
+      "stage2_prefill_s": 0.005547850630035909,
+      "stage2_queue_s": 6.886503811738091
+     },
+     "server": {
+      "after_thinker_s": {
+       "mean": 0.1715625,
+       "n": 288,
+       "p100": 0.20999999999999996,
+       "p50": 0.16999999999999993
+      },
+      "stage0_s": {
+       "mean": 7.250451388888889,
+       "n": 288,
+       "p100": 9.02,
+       "p50": 8.33
+      },
+      "stage1_s": {
+       "mean": 7.415486111111111,
+       "n": 288,
+       "p100": 9.17,
+       "p50": 8.51
+      },
+      "stage2_s": {
+       "mean": 7.387132616487454,
+       "n": 279,
+       "p100": 9.18,
+       "p50": 8.52
+      },
+      "total_s": {
+       "mean": 7.4220138888888885,
+       "n": 288,
+       "p100": 9.18,
+       "p50": 8.52
+      },
+      "transfer_0->1_ms": {
+       "mean": 0.0,
+       "n": 288,
+       "p100": 0.0,
+       "p50": 0.0
+      },
+      "transfer_1->2_ms": {
+       "mean": 0.0,
+       "n": 279,
+       "p100": 0.0,
+       "p50": 0.0
+      }
+     }
+    }
+   },
+   "rounds_without_probe": 0
+  },
+  "8K-two_level": {
+   "cells": {
+    "1": {
+     "checks": [
+      {
+       "audio_lines": 12,
+       "line_total_sum": 4.609999999999999,
+       "metric_count": 13.0,
+       "metric_sum": 4.61239218711853,
+       "probe_lines": 1,
+       "requested": 12,
+       "round": 1
+      },
+      {
+       "audio_lines": 12,
+       "line_total_sum": 4.59,
+       "metric_count": 13.0,
+       "metric_sum": 4.5737597942352295,
+       "probe_lines": 1,
+       "requested": 12,
+       "round": 2
+      },
+      {
+       "audio_lines": 12,
+       "line_total_sum": 4.58,
+       "metric_count": 13.0,
+       "metric_sum": 4.5726158618927,
+       "probe_lines": 1,
+       "requested": 12,
+       "round": 3
+      }
+     ],
+     "client": {
+      "audio_duration_ms": {
+       "mean": 3816.875,
+       "n": 36,
+       "p100": 3816.875,
+       "p50": 3816.875
+      },
+      "audio_ttfp_ms": {
+       "mean": 153.98240562515437,
+       "n": 36,
+       "p100": 203.93672806676477,
+       "p50": 153.09975697891787
+      },
+      "e2e_ms": {
+       "mean": 391.4308537399241,
+       "n": 36,
+       "p100": 440.29573595616966,
+       "p50": 390.0094174896367
+      },
+      "output_tokens": {
+       "mean": 32.0,
+       "n": 36,
+       "p100": 32,
+       "p50": 32.0
+      },
+      "ttft_ms": {
+       "mean": 55.691042294104896,
+       "n": 36,
+       "p100": 103.60980906989425,
+       "p50": 54.037073568906635
+      }
+     },
+     "histogram_means": {
+      "audio_continuity_ok_rate": 1.0,
+      "audio_rtf": 0.09983397702032143,
+      "audio_ttfp_s": 0.15332137213812935,
+      "audio_underrun_s": 0.0,
+      "hop01_in_flight_ms": 0.0,
+      "hop01_rx_ms": 0.0,
+      "hop01_tx_ms": 0.4662194211656849,
+      "hop12_in_flight_ms": 0.0,
+      "hop12_rx_ms": 0.0,
+      "hop12_tx_ms": 0.44784620210217935,
+      "stage0_decode_s": 0.13799901162453282,
+      "stage0_prefill_s": 0.01168021535835205,
+      "stage0_queue_s": 0.03116165748080955,
+      "stage1_decode_s": 0.255021362187108,
+      "stage1_prefill_s": 0.03706596503616311,
+      "stage1_queue_s": 0.08230411954638031,
+      "stage2_decode_s": 0.23682870397978048,
+      "stage2_prefill_s": 0.0064370877225883305,
+      "stage2_queue_s": 0.1371952954408092
+     },
+     "server": {
+      "after_thinker_s": {
+       "mean": 0.18638888888888885,
+       "n": 36,
+       "p100": 0.19,
+       "p50": 0.18999999999999997
+      },
+      "stage0_s": {
+       "mean": 0.19555555555555557,
+       "n": 36,
+       "p100": 0.24,
+       "p50": 0.195
+      },
+      "stage1_s": {
+       "mean": 0.37472222222222223,
+       "n": 36,
+       "p100": 0.42,
+       "p50": 0.37
+      },
+      "stage2_s": {
+       "mean": 0.3819444444444444,
+       "n": 36,
+       "p100": 0.43,
+       "p50": 0.38
+      },
+      "total_s": {
+       "mean": 0.3819444444444444,
+       "n": 36,
+       "p100": 0.43,
+       "p50": 0.38
+      },
+      "transfer_0->1_ms": {
+       "mean": 0.0,
+       "n": 36,
+       "p100": 0.0,
+       "p50": 0.0
+      },
+      "transfer_1->2_ms": {
+       "mean": 0.0,
+       "n": 36,
+       "p100": 0.0,
+       "p50": 0.0
+      }
+     }
+    },
+    "16": {
+     "checks": [
+      {
+       "audio_lines": 96,
+       "line_total_sum": 159.95,
+       "metric_count": 97.0,
+       "metric_sum": 159.9735050201416,
+       "probe_lines": 1,
+       "requested": 96,
+       "round": 1
+      },
+      {
+       "audio_lines": 96,
+       "line_total_sum": 161.24,
+       "metric_count": 97.0,
+       "metric_sum": 161.26215648651123,
+       "probe_lines": 1,
+       "requested": 96,
+       "round": 2
+      },
+      {
+       "audio_lines": 96,
+       "line_total_sum": 158.15,
+       "metric_count": 97.0,
+       "metric_sum": 158.18272638320923,
+       "probe_lines": 1,
+       "requested": 96,
+       "round": 3
+      }
+     ],
+     "client": {
+      "audio_duration_ms": {
+       "mean": 3816.875,
+       "n": 288,
+       "p100": 3816.875,
+       "p50": 3816.875
+      },
+      "audio_ttfp_ms": {
+       "mean": 1298.3568799637496,
+       "n": 288,
+       "p100": 2442.353336024098,
+       "p50": 1339.6268090000376
+      },
+      "e2e_ms": {
+       "mean": 1683.0941024426365,
+       "n": 288,
+       "p100": 2886.4744709571823,
+       "p50": 1709.2789679882117
+      },
+      "output_tokens": {
+       "mean": 32.0,
+       "n": 288,
+       "p100": 32,
+       "p50": 32.0
+      },
+      "ttft_ms": {
+       "mean": 1036.8875924771903,
+       "n": 288,
+       "p100": 2142.138193012215,
+       "p50": 1129.6847359626554
+      }
+     },
+     "histogram_means": {
+      "audio_continuity_ok_rate": 0.9930555555555556,
+      "audio_rtf": 0.4361218560698858,
+      "audio_ttfp_s": 1.2970983626113997,
+      "audio_underrun_s": 0.002841956913471222,
+      "hop01_in_flight_ms": 0.0,
+      "hop01_rx_ms": 0.0,
+      "hop01_tx_ms": 0.5457100390534227,
+      "hop12_in_flight_ms": 0.0,
+      "hop12_rx_ms": 0.0,
+      "hop12_tx_ms": 0.5086729037834125,
+      "stage0_decode_s": 0.23994744435405596,
+      "stage0_prefill_s": 0.07216999455014263,
+      "stage0_queue_s": 0.9222386165784473,
+      "stage1_decode_s": 0.4260348223461834,
+      "stage1_prefill_s": 0.08706943529493098,
+      "stage1_queue_s": 1.130122661559047,
+      "stage2_decode_s": 0.3824814920303147,
+      "stage2_prefill_s": 0.0072598425306043485,
+      "stage2_queue_s": 1.2718699228122812
+     },
+     "server": {
+      "after_thinker_s": {
+       "mean": 0.40100694444444446,
+       "n": 288,
+       "p100": 0.67,
+       "p50": 0.3500000000000001
+      },
+      "stage0_s": {
+       "mean": 1.263263888888889,
+       "n": 288,
+       "p100": 2.36,
+       "p50": 1.355
+      },
+      "stage1_s": {
+       "mean": 1.648125,
+       "n": 288,
+       "p100": 2.86,
+       "p50": 1.67
+      },
+      "stage2_s": {
+       "mean": 1.6574021352313169,
+       "n": 281,
+       "p100": 2.87,
+       "p50": 1.68
+      },
+      "total_s": {
+       "mean": 1.6642708333333334,
+       "n": 288,
+       "p100": 2.87,
+       "p50": 1.6949999999999998
+      },
+      "transfer_0->1_ms": {
+       "mean": 0.0,
+       "n": 288,
+       "p100": 0.0,
+       "p50": 0.0
+      },
+      "transfer_1->2_ms": {
+       "mean": 0.0,
+       "n": 281,
+       "p100": 0.0,
+       "p50": 0.0
+      }
+     }
+    },
+    "32": {
+     "checks": [
+      {
+       "audio_lines": 96,
+       "line_total_sum": 282.71999999999997,
+       "metric_count": 97.0,
+       "metric_sum": 282.6414704322815,
+       "probe_lines": 1,
+       "requested": 96,
+       "round": 1
+      },
+      {
+       "audio_lines": 96,
+       "line_total_sum": 307.46999999999997,
+       "metric_count": 97.0,
+       "metric_sum": 307.43233942985535,
+       "probe_lines": 1,
+       "requested": 96,
+       "round": 2
+      },
+      {
+       "audio_lines": 96,
+       "line_total_sum": 310.28,
+       "metric_count": 97.0,
+       "metric_sum": 310.2352993488312,
+       "probe_lines": 1,
+       "requested": 96,
+       "round": 3
+      }
+     ],
+     "client": {
+      "audio_duration_ms": {
+       "mean": 3816.875,
+       "n": 288,
+       "p100": 3816.875,
+       "p50": 3816.875
+      },
+      "audio_ttfp_ms": {
+       "mean": 2763.9125301336917,
+       "n": 288,
+       "p100": 4750.341210048646,
+       "p50": 2931.2103304546326
+      },
+      "e2e_ms": {
+       "mean": 3157.904026270343,
+       "n": 288,
+       "p100": 5216.821084031835,
+       "p50": 3307.9518009908497
+      },
+      "output_tokens": {
+       "mean": 32.0,
+       "n": 288,
+       "p100": 32,
+       "p50": 32.0
+      },
+      "ttft_ms": {
+       "mean": 2457.6676863050834,
+       "n": 288,
+       "p100": 4505.613818066195,
+       "p50": 2628.9490499766544
+      }
+     },
+     "histogram_means": {
+      "audio_continuity_ok_rate": 1.0,
+      "audio_rtf": 0.8193829690625248,
+      "audio_ttfp_s": 2.761980334917704,
+      "audio_underrun_s": 0.001366935670375824,
+      "hop01_in_flight_ms": 0.0,
+      "hop01_rx_ms": 0.0,
+      "hop01_tx_ms": 0.5470010211057443,
+      "hop12_in_flight_ms": 0.0,
+      "hop12_rx_ms": 0.0,
+      "hop12_tx_ms": 0.5965418454757633,
+      "stage0_decode_s": 0.26572071333916675,
+      "stage0_prefill_s": 0.08339685885894954,
+      "stage0_queue_s": 2.3038957984309927,
+      "stage1_decode_s": 0.4491934737541467,
+      "stage1_prefill_s": 0.09424668034019608,
+      "stage1_queue_s": 2.561680690763347,
+      "stage2_decode_s": 0.3919112991437335,
+      "stage2_prefill_s": 0.007233540664148879,
+      "stage2_queue_s": 2.7257168631824444
+     },
+     "server": {
+      "after_thinker_s": {
+       "mean": 0.4286111111111111,
+       "n": 288,
+       "p100": 0.9200000000000002,
+       "p50": 0.33999999999999986
+      },
+      "stage0_s": {
+       "mean": 2.6979166666666665,
+       "n": 288,
+       "p100": 4.7,
+       "p50": 2.87
+      },
+      "stage1_s": {
+       "mean": 3.1103125,
+       "n": 288,
+       "p100": 5.18,
+       "p50": 3.28
+      },
+      "stage2_s": {
+       "mean": 3.1198571428571427,
+       "n": 280,
+       "p100": 5.21,
+       "p50": 3.29
+      },
+      "total_s": {
+       "mean": 3.1265277777777776,
+       "n": 288,
+       "p100": 5.21,
+       "p50": 3.3
+      },
+      "transfer_0->1_ms": {
+       "mean": 0.0,
+       "n": 288,
+       "p100": 0.0,
+       "p50": 0.0
+      },
+      "transfer_1->2_ms": {
+       "mean": 0.0,
+       "n": 280,
+       "p100": 0.0,
+       "p50": 0.0
+      }
+     }
+    }
+   },
+   "rounds_without_probe": 0
+  }
+ }
+}
