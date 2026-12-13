@@ -1,0 +1,217 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-9.1.0, pluggy-1.7.0 -- /tmp/pr10491-acc035-37396383.4U9LEP/venv/bin/python
+rootdir: /tmp/pr10491-acc035-37396383.4U9LEP/head
+configfile: pyproject.toml
+plugins: platformdirs-4.14.10, asyncio-1.4.0, shard-0.1.2, mock-3.14.0, anyio-4.16.0, xdist-3.8.0
+asyncio: mode=Mode.AUTO, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loop_scope=function
+collecting ... collected 8 items
+Running 8 items in this shard: tests/distributed/test_mooncake_hs_store.py::test_native_hs_save_read_is_exact, tests/distributed/test_mooncake_hs_store.py::test_native_missing_and_evicted_hs_fail_before_assembly, tests/distributed/test_mooncake_hs_store.py::test_native_short_object_rejected_even_with_matching_digest, tests/distributed/test_mooncake_hs_store.py::test_native_hs_without_completion_is_not_readable, tests/distributed/test_mooncake_hs_store.py::test_native_refill_replaces_stale_completion_after_eviction, tests/distributed/test_mooncake_hs_store.py::test_native_concurrent_duplicate_writes_publish_one_complete_winner, tests/distributed/test_mooncake_hs_store.py::test_native_batched_read_spans_batches_and_rejects_a_gap, tests/distributed/test_mooncake_hs_store.py::test_native_mixed_read_skips_locally_resident_prefix
+
+tests/distributed/test_mooncake_hs_store.py::test_native_hs_save_read_is_exact PASSED [ 12%]
+tests/distributed/test_mooncake_hs_store.py::test_native_missing_and_evicted_hs_fail_before_assembly PASSED [ 25%]
+tests/distributed/test_mooncake_hs_store.py::test_native_short_object_rejected_even_with_matching_digest PASSED [ 37%]
+tests/distributed/test_mooncake_hs_store.py::test_native_hs_without_completion_is_not_readable PASSED [ 50%]
+tests/distributed/test_mooncake_hs_store.py::test_native_refill_replaces_stale_completion_after_eviction PASSED [ 62%]
+tests/distributed/test_mooncake_hs_store.py::test_native_concurrent_duplicate_writes_publish_one_complete_winner PASSED [ 75%]
+tests/distributed/test_mooncake_hs_store.py::test_native_batched_read_spans_batches_and_rejects_a_gap PASSED [ 87%]
+tests/distributed/test_mooncake_hs_store.py::test_native_mixed_read_skips_locally_resident_prefix PASSED [100%]
+
+==================================== PASSES ====================================
+______________________ test_native_hs_save_read_is_exact _______________________
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_native_hs_save_read_is_exact
+---------------------------- Captured stderr setup -----------------------------
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I1209 21:44:39.205374 3304625 client_metric.cpp:83] Client metrics enabled (default enabled)
+I1209 21:44:39.205453 3304625 client_metric.cpp:84] Client bandwidth summary enabled via MC_STORE_CLIENT_METRIC_BANDWIDTH
+I1209 21:44:39.206516 3304625 client_service.cpp:471] client_id=8669233118217095171-14768994962066615940
+I1209 21:44:39.206525 3304625 client_service.cpp:485] Client metrics enabled but reporting disabled (interval=0)
+I1209 21:44:39.208734 3304625 client_service.cpp:1254] Storage root directory is not set. persisting data is disabled.
+I1209 21:44:39.208841 3304625 transfer_engine_impl.cpp:1184] Metrics reporting is disabled (set MC_TE_METRIC=1 to enable)
+I1209 21:44:39.208923 3304625 transfer_engine_impl.cpp:147] Transfer Engine parseHostNameWithPort. server_name: 127.0.0.1 port: 13385
+I1209 21:44:39.209249 3304625 transfer_metadata_plugin.cpp:1504] Found active interface eno33np0 with IP 10.0.0.5
+I1209 21:44:39.209477 3304625 transfer_engine_impl.cpp:214] Transfer Engine RPC using new RPC mapping, listening on 10.0.0.5:16137
+E1209 21:44:39.210906 3304625 transfer_metadata_plugin.cpp:379] GET http://127.0.0.1:40029/metadata?key=mooncake%2Frpc_meta%2F127.0.0.1%3A13385 http=404 body: metadata not found
+I1209 21:44:39.211050 3304625 client_service.cpp:1023] Transfer engine auto discovery is disabled for protocol: tcp
+W1209 21:44:39.211165 3304625 transfer_metadata.cpp:1389] Failed to retrieve segment descriptor, name 127.0.0.1:13385
+E1209 21:44:39.211385 3304625 transfer_metadata_plugin.cpp:379] GET http://127.0.0.1:40029/metadata?key=mooncake%2Fram%2F127.0.0.1%3A13385 http=404 body: metadata not found
+I1209 21:44:39.211556 3304625 tcp_transport.cpp:432] TcpTransport: listen on port 15835
+I1209 21:44:39.224510 3304625 tcp_transport.cpp:448] TcpTransport: I/O pool started with 1 thread(s)
+I1209 21:44:39.224890 3304625 transfer_task.cpp:1096] MC_STORE_MEMCPY not set, auto-detected: TCP-only environment, memcpy enabled
+I1209 21:44:39.224900 3304625 real_client.cpp:1179] Successfully created client on port 13385 after 1 attempt(s)
+I1209 21:44:39.225715 3304625 real_client.cpp:1234] Registering local memory: 1073741824 bytes
+I1209 21:44:39.226050 3304625 real_client.cpp:1472] Mounting segment: 4294967296 bytes, 4294967296 of 4294967296
+I1209 21:44:39.226061 3304625 registered_pinned_memory.cpp:79] Store segment pinned memory is disabled, max_bytes=0
+___________ test_native_missing_and_evicted_hs_fail_before_assembly ____________
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_native_missing_and_evicted_hs_fail_before_assembly
+---------------------------- Captured stderr setup -----------------------------
+I1209 21:44:41.297019 3304625 client_metric.cpp:83] Client metrics enabled (default enabled)
+I1209 21:44:41.297216 3304625 client_metric.cpp:84] Client bandwidth summary enabled via MC_STORE_CLIENT_METRIC_BANDWIDTH
+I1209 21:44:41.299046 3304625 client_service.cpp:471] client_id=1316028277557853313-1114019231372374157
+I1209 21:44:41.299068 3304625 client_service.cpp:485] Client metrics enabled but reporting disabled (interval=0)
+I1209 21:44:41.299674 3304625 client_service.cpp:1254] Storage root directory is not set. persisting data is disabled.
+I1209 21:44:41.299698 3304625 transfer_engine_impl.cpp:1184] Metrics reporting is disabled (set MC_TE_METRIC=1 to enable)
+I1209 21:44:41.299712 3304625 transfer_engine_impl.cpp:147] Transfer Engine parseHostNameWithPort. server_name: 127.0.0.1 port: 13741
+I1209 21:44:41.299968 3304625 transfer_metadata_plugin.cpp:1504] Found active interface eno33np0 with IP 10.0.0.5
+I1209 21:44:41.299989 3304625 transfer_engine_impl.cpp:214] Transfer Engine RPC using new RPC mapping, listening on 10.0.0.5:15283
+E1209 21:44:41.300211 3304625 transfer_metadata_plugin.cpp:379] GET http://127.0.0.1:40029/metadata?key=mooncake%2Frpc_meta%2F127.0.0.1%3A13741 http=404 body: metadata not found
+I1209 21:44:41.300365 3304625 client_service.cpp:1023] Transfer engine auto discovery is disabled for protocol: tcp
+W1209 21:44:41.300487 3304625 transfer_metadata.cpp:1389] Failed to retrieve segment descriptor, name 127.0.0.1:13741
+E1209 21:44:41.300613 3304625 transfer_metadata_plugin.cpp:379] GET http://127.0.0.1:40029/metadata?key=mooncake%2Fram%2F127.0.0.1%3A13741 http=404 body: metadata not found
+I1209 21:44:41.300760 3304625 tcp_transport.cpp:432] TcpTransport: listen on port 15287
+I1209 21:44:41.300836 3304625 tcp_transport.cpp:448] TcpTransport: I/O pool started with 1 thread(s)
+I1209 21:44:41.301105 3304625 transfer_task.cpp:1096] MC_STORE_MEMCPY not set, auto-detected: TCP-only environment, memcpy enabled
+I1209 21:44:41.301113 3304625 real_client.cpp:1179] Successfully created client on port 13741 after 1 attempt(s)
+I1209 21:44:41.302361 3304625 real_client.cpp:1234] Registering local memory: 1073741824 bytes
+I1209 21:44:41.302592 3304625 real_client.cpp:1472] Mounting segment: 4294967296 bytes, 4294967296 of 4294967296
+_________ test_native_short_object_rejected_even_with_matching_digest __________
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_native_short_object_rejected_even_with_matching_digest
+---------------------------- Captured stderr setup -----------------------------
+I1209 21:44:43.345948 3304625 client_metric.cpp:83] Client metrics enabled (default enabled)
+I1209 21:44:43.346099 3304625 client_metric.cpp:84] Client bandwidth summary enabled via MC_STORE_CLIENT_METRIC_BANDWIDTH
+I1209 21:44:43.348007 3304625 client_service.cpp:471] client_id=3191561245467799293-12435817731704207516
+I1209 21:44:43.348028 3304625 client_service.cpp:485] Client metrics enabled but reporting disabled (interval=0)
+I1209 21:44:43.348582 3304625 client_service.cpp:1254] Storage root directory is not set. persisting data is disabled.
+I1209 21:44:43.348606 3304625 transfer_engine_impl.cpp:1184] Metrics reporting is disabled (set MC_TE_METRIC=1 to enable)
+I1209 21:44:43.348623 3304625 transfer_engine_impl.cpp:147] Transfer Engine parseHostNameWithPort. server_name: 127.0.0.1 port: 14128
+I1209 21:44:43.348901 3304625 transfer_metadata_plugin.cpp:1504] Found active interface eno33np0 with IP 10.0.0.5
+I1209 21:44:43.348922 3304625 transfer_engine_impl.cpp:214] Transfer Engine RPC using new RPC mapping, listening on 10.0.0.5:16627
+E1209 21:44:43.349189 3304625 transfer_metadata_plugin.cpp:379] GET http://127.0.0.1:40029/metadata?key=mooncake%2Frpc_meta%2F127.0.0.1%3A14128 http=404 body: metadata not found
+I1209 21:44:43.349291 3304625 client_service.cpp:1023] Transfer engine auto discovery is disabled for protocol: tcp
+W1209 21:44:43.349416 3304625 transfer_metadata.cpp:1389] Failed to retrieve segment descriptor, name 127.0.0.1:14128
+E1209 21:44:43.349567 3304625 transfer_metadata_plugin.cpp:379] GET http://127.0.0.1:40029/metadata?key=mooncake%2Fram%2F127.0.0.1%3A14128 http=404 body: metadata not found
+I1209 21:44:43.349735 3304625 tcp_transport.cpp:432] TcpTransport: listen on port 16308
+I1209 21:44:43.349818 3304625 tcp_transport.cpp:448] TcpTransport: I/O pool started with 1 thread(s)
+I1209 21:44:43.350098 3304625 transfer_task.cpp:1096] MC_STORE_MEMCPY not set, auto-detected: TCP-only environment, memcpy enabled
+I1209 21:44:43.350107 3304625 real_client.cpp:1179] Successfully created client on port 14128 after 1 attempt(s)
+I1209 21:44:43.350764 3304625 real_client.cpp:1234] Registering local memory: 1073741824 bytes
+I1209 21:44:43.351004 3304625 real_client.cpp:1472] Mounting segment: 4294967296 bytes, 4294967296 of 4294967296
+______________ test_native_hs_without_completion_is_not_readable _______________
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_native_hs_without_completion_is_not_readable
+---------------------------- Captured stderr setup -----------------------------
+I1209 21:44:45.393047 3304625 client_metric.cpp:83] Client metrics enabled (default enabled)
+I1209 21:44:45.393198 3304625 client_metric.cpp:84] Client bandwidth summary enabled via MC_STORE_CLIENT_METRIC_BANDWIDTH
+I1209 21:44:45.395176 3304625 client_service.cpp:471] client_id=883223818269250666-15809345590690091667
+I1209 21:44:45.395196 3304625 client_service.cpp:485] Client metrics enabled but reporting disabled (interval=0)
+I1209 21:44:45.395663 3304625 client_service.cpp:1254] Storage root directory is not set. persisting data is disabled.
+I1209 21:44:45.395685 3304625 transfer_engine_impl.cpp:1184] Metrics reporting is disabled (set MC_TE_METRIC=1 to enable)
+I1209 21:44:45.395701 3304625 transfer_engine_impl.cpp:147] Transfer Engine parseHostNameWithPort. server_name: 127.0.0.1 port: 12697
+I1209 21:44:45.395955 3304625 transfer_metadata_plugin.cpp:1504] Found active interface eno33np0 with IP 10.0.0.5
+I1209 21:44:45.395975 3304625 transfer_engine_impl.cpp:214] Transfer Engine RPC using new RPC mapping, listening on 10.0.0.5:15912
+E1209 21:44:45.396217 3304625 transfer_metadata_plugin.cpp:379] GET http://127.0.0.1:40029/metadata?key=mooncake%2Frpc_meta%2F127.0.0.1%3A12697 http=404 body: metadata not found
+I1209 21:44:45.396332 3304625 client_service.cpp:1023] Transfer engine auto discovery is disabled for protocol: tcp
+W1209 21:44:45.396435 3304625 transfer_metadata.cpp:1389] Failed to retrieve segment descriptor, name 127.0.0.1:12697
+E1209 21:44:45.396561 3304625 transfer_metadata_plugin.cpp:379] GET http://127.0.0.1:40029/metadata?key=mooncake%2Fram%2F127.0.0.1%3A12697 http=404 body: metadata not found
+I1209 21:44:45.396703 3304625 tcp_transport.cpp:432] TcpTransport: listen on port 15180
+I1209 21:44:45.396790 3304625 tcp_transport.cpp:448] TcpTransport: I/O pool started with 1 thread(s)
+I1209 21:44:45.397073 3304625 transfer_task.cpp:1096] MC_STORE_MEMCPY not set, auto-detected: TCP-only environment, memcpy enabled
+I1209 21:44:45.397083 3304625 real_client.cpp:1179] Successfully created client on port 12697 after 1 attempt(s)
+I1209 21:44:45.397541 3304625 real_client.cpp:1234] Registering local memory: 1073741824 bytes
+I1209 21:44:45.397775 3304625 real_client.cpp:1472] Mounting segment: 4294967296 bytes, 4294967296 of 4294967296
+_________ test_native_refill_replaces_stale_completion_after_eviction __________
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_native_refill_replaces_stale_completion_after_eviction
+---------------------------- Captured stderr setup -----------------------------
+I1209 21:44:47.439953 3304625 client_metric.cpp:83] Client metrics enabled (default enabled)
+I1209 21:44:47.440165 3304625 client_metric.cpp:84] Client bandwidth summary enabled via MC_STORE_CLIENT_METRIC_BANDWIDTH
+I1209 21:44:47.442121 3304625 client_service.cpp:471] client_id=17676280583500682432-2661406360463377581
+I1209 21:44:47.442144 3304625 client_service.cpp:485] Client metrics enabled but reporting disabled (interval=0)
+I1209 21:44:47.442673 3304625 client_service.cpp:1254] Storage root directory is not set. persisting data is disabled.
+I1209 21:44:47.442698 3304625 transfer_engine_impl.cpp:1184] Metrics reporting is disabled (set MC_TE_METRIC=1 to enable)
+I1209 21:44:47.442713 3304625 transfer_engine_impl.cpp:147] Transfer Engine parseHostNameWithPort. server_name: 127.0.0.1 port: 12604
+I1209 21:44:47.443007 3304625 transfer_metadata_plugin.cpp:1504] Found active interface eno33np0 with IP 10.0.0.5
+I1209 21:44:47.443030 3304625 transfer_engine_impl.cpp:214] Transfer Engine RPC using new RPC mapping, listening on 10.0.0.5:16454
+E1209 21:44:47.443281 3304625 transfer_metadata_plugin.cpp:379] GET http://127.0.0.1:40029/metadata?key=mooncake%2Frpc_meta%2F127.0.0.1%3A12604 http=404 body: metadata not found
+I1209 21:44:47.443401 3304625 client_service.cpp:1023] Transfer engine auto discovery is disabled for protocol: tcp
+W1209 21:44:47.443496 3304625 transfer_metadata.cpp:1389] Failed to retrieve segment descriptor, name 127.0.0.1:12604
+E1209 21:44:47.443637 3304625 transfer_metadata_plugin.cpp:379] GET http://127.0.0.1:40029/metadata?key=mooncake%2Fram%2F127.0.0.1%3A12604 http=404 body: metadata not found
+I1209 21:44:47.443776 3304625 tcp_transport.cpp:432] TcpTransport: listen on port 15038
+I1209 21:44:47.443858 3304625 tcp_transport.cpp:448] TcpTransport: I/O pool started with 1 thread(s)
+I1209 21:44:47.444133 3304625 transfer_task.cpp:1096] MC_STORE_MEMCPY not set, auto-detected: TCP-only environment, memcpy enabled
+I1209 21:44:47.444144 3304625 real_client.cpp:1179] Successfully created client on port 12604 after 1 attempt(s)
+I1209 21:44:47.444661 3304625 real_client.cpp:1234] Registering local memory: 1073741824 bytes
+I1209 21:44:47.444900 3304625 real_client.cpp:1472] Mounting segment: 4294967296 bytes, 4294967296 of 4294967296
+_____ test_native_concurrent_duplicate_writes_publish_one_complete_winner ______
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_native_concurrent_duplicate_writes_publish_one_complete_winner
+---------------------------- Captured stderr setup -----------------------------
+I1209 21:44:49.488451 3304625 client_metric.cpp:83] Client metrics enabled (default enabled)
+I1209 21:44:49.488619 3304625 client_metric.cpp:84] Client bandwidth summary enabled via MC_STORE_CLIENT_METRIC_BANDWIDTH
+I1209 21:44:49.490752 3304625 client_service.cpp:471] client_id=9529773359635860568-13281467257881830558
+I1209 21:44:49.490772 3304625 client_service.cpp:485] Client metrics enabled but reporting disabled (interval=0)
+I1209 21:44:49.491307 3304625 client_service.cpp:1254] Storage root directory is not set. persisting data is disabled.
+I1209 21:44:49.491328 3304625 transfer_engine_impl.cpp:1184] Metrics reporting is disabled (set MC_TE_METRIC=1 to enable)
+I1209 21:44:49.491343 3304625 transfer_engine_impl.cpp:147] Transfer Engine parseHostNameWithPort. server_name: 127.0.0.1 port: 13455
+I1209 21:44:49.491608 3304625 transfer_metadata_plugin.cpp:1504] Found active interface eno33np0 with IP 10.0.0.5
+I1209 21:44:49.491631 3304625 transfer_engine_impl.cpp:214] Transfer Engine RPC using new RPC mapping, listening on 10.0.0.5:16919
+E1209 21:44:49.491896 3304625 transfer_metadata_plugin.cpp:379] GET http://127.0.0.1:40029/metadata?key=mooncake%2Frpc_meta%2F127.0.0.1%3A13455 http=404 body: metadata not found
+I1209 21:44:49.492041 3304625 client_service.cpp:1023] Transfer engine auto discovery is disabled for protocol: tcp
+W1209 21:44:49.492157 3304625 transfer_metadata.cpp:1389] Failed to retrieve segment descriptor, name 127.0.0.1:13455
+E1209 21:44:49.492304 3304625 transfer_metadata_plugin.cpp:379] GET http://127.0.0.1:40029/metadata?key=mooncake%2Fram%2F127.0.0.1%3A13455 http=404 body: metadata not found
+I1209 21:44:49.492482 3304625 tcp_transport.cpp:432] TcpTransport: listen on port 16530
+I1209 21:44:49.492576 3304625 tcp_transport.cpp:448] TcpTransport: I/O pool started with 1 thread(s)
+I1209 21:44:49.492851 3304625 transfer_task.cpp:1096] MC_STORE_MEMCPY not set, auto-detected: TCP-only environment, memcpy enabled
+I1209 21:44:49.492861 3304625 real_client.cpp:1179] Successfully created client on port 13455 after 1 attempt(s)
+I1209 21:44:49.493405 3304625 real_client.cpp:1234] Registering local memory: 1073741824 bytes
+I1209 21:44:49.493659 3304625 real_client.cpp:1472] Mounting segment: 4294967296 bytes, 4294967296 of 4294967296
+___________ test_native_batched_read_spans_batches_and_rejects_a_gap ___________
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_native_batched_read_spans_batches_and_rejects_a_gap
+---------------------------- Captured stderr setup -----------------------------
+I1209 21:44:51.536300 3304625 client_metric.cpp:83] Client metrics enabled (default enabled)
+I1209 21:44:51.536476 3304625 client_metric.cpp:84] Client bandwidth summary enabled via MC_STORE_CLIENT_METRIC_BANDWIDTH
+I1209 21:44:51.538595 3304625 client_service.cpp:471] client_id=18105369200421707303-545779454822299530
+I1209 21:44:51.538612 3304625 client_service.cpp:485] Client metrics enabled but reporting disabled (interval=0)
+I1209 21:44:51.539075 3304625 client_service.cpp:1254] Storage root directory is not set. persisting data is disabled.
+I1209 21:44:51.539101 3304625 transfer_engine_impl.cpp:1184] Metrics reporting is disabled (set MC_TE_METRIC=1 to enable)
+I1209 21:44:51.539117 3304625 transfer_engine_impl.cpp:147] Transfer Engine parseHostNameWithPort. server_name: 127.0.0.1 port: 13907
+I1209 21:44:51.539376 3304625 transfer_metadata_plugin.cpp:1504] Found active interface eno33np0 with IP 10.0.0.5
+I1209 21:44:51.539398 3304625 transfer_engine_impl.cpp:214] Transfer Engine RPC using new RPC mapping, listening on 10.0.0.5:15938
+E1209 21:44:51.539669 3304625 transfer_metadata_plugin.cpp:379] GET http://127.0.0.1:40029/metadata?key=mooncake%2Frpc_meta%2F127.0.0.1%3A13907 http=404 body: metadata not found
+I1209 21:44:51.539803 3304625 client_service.cpp:1023] Transfer engine auto discovery is disabled for protocol: tcp
+W1209 21:44:51.539892 3304625 transfer_metadata.cpp:1389] Failed to retrieve segment descriptor, name 127.0.0.1:13907
+E1209 21:44:51.540023 3304625 transfer_metadata_plugin.cpp:379] GET http://127.0.0.1:40029/metadata?key=mooncake%2Fram%2F127.0.0.1%3A13907 http=404 body: metadata not found
+I1209 21:44:51.540163 3304625 tcp_transport.cpp:432] TcpTransport: listen on port 15043
+I1209 21:44:51.540246 3304625 tcp_transport.cpp:448] TcpTransport: I/O pool started with 1 thread(s)
+I1209 21:44:51.540544 3304625 transfer_task.cpp:1096] MC_STORE_MEMCPY not set, auto-detected: TCP-only environment, memcpy enabled
+I1209 21:44:51.540555 3304625 real_client.cpp:1179] Successfully created client on port 13907 after 1 attempt(s)
+I1209 21:44:51.541019 3304625 real_client.cpp:1234] Registering local memory: 1073741824 bytes
+I1209 21:44:51.541257 3304625 real_client.cpp:1472] Mounting segment: 4294967296 bytes, 4294967296 of 4294967296
+_____________ test_native_mixed_read_skips_locally_resident_prefix _____________
+---------------------------- Captured stdout setup -----------------------------
+--- Running test: test_native_mixed_read_skips_locally_resident_prefix
+---------------------------- Captured stderr setup -----------------------------
+I1209 21:44:53.584455 3304625 client_metric.cpp:83] Client metrics enabled (default enabled)
+I1209 21:44:53.584704 3304625 client_metric.cpp:84] Client bandwidth summary enabled via MC_STORE_CLIENT_METRIC_BANDWIDTH
+I1209 21:44:53.586764 3304625 client_service.cpp:471] client_id=10827617468420282590-13072570139234875280
+I1209 21:44:53.586783 3304625 client_service.cpp:485] Client metrics enabled but reporting disabled (interval=0)
+I1209 21:44:53.587299 3304625 client_service.cpp:1254] Storage root directory is not set. persisting data is disabled.
+I1209 21:44:53.587325 3304625 transfer_engine_impl.cpp:1184] Metrics reporting is disabled (set MC_TE_METRIC=1 to enable)
+I1209 21:44:53.587342 3304625 transfer_engine_impl.cpp:147] Transfer Engine parseHostNameWithPort. server_name: 127.0.0.1 port: 12517
+I1209 21:44:53.587607 3304625 transfer_metadata_plugin.cpp:1504] Found active interface eno33np0 with IP 10.0.0.5
+I1209 21:44:53.587630 3304625 transfer_engine_impl.cpp:214] Transfer Engine RPC using new RPC mapping, listening on 10.0.0.5:15441
+E1209 21:44:53.587893 3304625 transfer_metadata_plugin.cpp:379] GET http://127.0.0.1:40029/metadata?key=mooncake%2Frpc_meta%2F127.0.0.1%3A12517 http=404 body: metadata not found
+I1209 21:44:53.588039 3304625 client_service.cpp:1023] Transfer engine auto discovery is disabled for protocol: tcp
+W1209 21:44:53.588158 3304625 transfer_metadata.cpp:1389] Failed to retrieve segment descriptor, name 127.0.0.1:12517
+E1209 21:44:53.588310 3304625 transfer_metadata_plugin.cpp:379] GET http://127.0.0.1:40029/metadata?key=mooncake%2Fram%2F127.0.0.1%3A12517 http=404 body: metadata not found
+I1209 21:44:53.588482 3304625 tcp_transport.cpp:432] TcpTransport: listen on port 15966
+I1209 21:44:53.588564 3304625 tcp_transport.cpp:448] TcpTransport: I/O pool started with 1 thread(s)
+I1209 21:44:53.588840 3304625 transfer_task.cpp:1096] MC_STORE_MEMCPY not set, auto-detected: TCP-only environment, memcpy enabled
+I1209 21:44:53.588848 3304625 real_client.cpp:1179] Successfully created client on port 12517 after 1 attempt(s)
+I1209 21:44:53.589300 3304625 real_client.cpp:1234] Registering local memory: 1073741824 bytes
+I1209 21:44:53.589962 3304625 real_client.cpp:1472] Mounting segment: 4294967296 bytes, 4294967296 of 4294967296
+- generated xml file: /scratch/user/pr10491-retest-20261203/v035-20261209/jobs/37396383/hs-store/junit.xml -
+--- Running Summary
+=========================== short test summary info ============================
+PASSED tests/distributed/test_mooncake_hs_store.py::test_native_hs_save_read_is_exact
+PASSED tests/distributed/test_mooncake_hs_store.py::test_native_missing_and_evicted_hs_fail_before_assembly
+PASSED tests/distributed/test_mooncake_hs_store.py::test_native_short_object_rejected_even_with_matching_digest
+PASSED tests/distributed/test_mooncake_hs_store.py::test_native_hs_without_completion_is_not_readable
+PASSED tests/distributed/test_mooncake_hs_store.py::test_native_refill_replaces_stale_completion_after_eviction
+PASSED tests/distributed/test_mooncake_hs_store.py::test_native_concurrent_duplicate_writes_publish_one_complete_winner
+PASSED tests/distributed/test_mooncake_hs_store.py::test_native_batched_read_spans_batches_and_rejects_a_gap
+PASSED tests/distributed/test_mooncake_hs_store.py::test_native_mixed_read_skips_locally_resident_prefix
+============================== 8 passed in 17.04s ==============================

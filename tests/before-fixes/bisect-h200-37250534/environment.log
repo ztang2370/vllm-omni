@@ -1,0 +1,18 @@
+2026-12-09T02:19:57-07:00
+gpu-node-2
+job=37250534 account=account gpu=0,1
+head=2b24e7c2545f663d7b07b80b10b4ff4d30443ba6 merge=1f04af85115e9a9ebecb8021ebc353c739e95699 main=01f5a2e29a4b5ee3717a152122e33ae645950a97 pushed=ef6ecf28ee2cfd0a9c22376fc02fa1c82c2bb1d9
+CUDA_MPS_PIPE_DIRECTORY=/tmp/pr10491-acc-37250534.QcN4od/unreachable-operator-mps (unreachable on purpose)
+name, uuid, memory.total [MiB], driver_version, pci.bus_id
+NVIDIA H200 NVL, GPU-00000000-0000-0000-0000-000000000010, 143771 MiB, 620.70.06, 00000000:42:00.0
+NVIDIA H200 NVL, GPU-00000000-0000-0000-0000-000000000011, 143771 MiB, 620.70.06, 00000000:8C:00.0
+driver library: ['/usr/lib64/libcuda.so.620.70.06']
+CUDA driver device count: 2
+cuda:0 context, allocation, memset and readback passed
+cuda:1 context, allocation, memset and readback passed
+2.14.0+cu130 0.34.0 0.3.14
+staged 2b24e7c2545f663d7b07b80b10b4ff4d30443ba6 at /tmp/pr10491-acc-37250534.QcN4od/head/vllm_omni version=0.34.0rc2.dev0+g2b24e7c25
+staged 1f04af85115e9a9ebecb8021ebc353c739e95699 at /tmp/pr10491-acc-37250534.QcN4od/merge/vllm_omni version=0.34.0rc2.dev0+g1f04af851
+staged 01f5a2e29a4b5ee3717a152122e33ae645950a97 at /tmp/pr10491-acc-37250534.QcN4od/main/vllm_omni version=0.34.0rc2.dev0+g01f5a2e29
+staged ef6ecf28ee2cfd0a9c22376fc02fa1c82c2bb1d9 at /tmp/pr10491-acc-37250534.QcN4od/pushed/vllm_omni version=0.34.0rc2.dev0+gef6ecf28e
+staged 2b24e7c2545f663d7b07b80b10b4ff4d30443ba6 at /tmp/pr10491-acc-37250534.QcN4od/head-cudnn-off/vllm_omni version=0.34.0rc2.dev0+g2b24e7c25

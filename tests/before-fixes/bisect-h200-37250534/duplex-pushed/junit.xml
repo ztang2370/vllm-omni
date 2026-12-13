@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="1" time="90.478" timestamp="2026-12-09T02:31:15.852142-07:00" hostname="gpu-node-2"><testcase classname="tests.engine.test_mooncake_duplex_consistency_qwen3" name="test_mooncake_duplex_session_turns_and_failures" time="87.614"><failure message="AssertionError: {'type': 'error', 'event_id': 'event_a509fe52f4764bf09b470b7d82773578', 'error': {'type': 'invalid_request_error', 'code': 'playback_item_not_found', 'message': 'No assistant response item is registered for resp-duplex-310b47b6d46c4b1cb17a92c48caef3f2-1-7714b46c.'}, 'server_event_seq': 245}&#10;assert 'error' != 'error'&#10; +  where 'error' = &lt;built-in method get of dict object at 0x15485a50a240&gt;('type')&#10; +    where &lt;built-in method get of dict object at 0x15485a50a240&gt; = {'type': 'error', 'event_id': 'event_a509fe52f4764bf09b470b7d82773578', 'error': {'type': 'invalid_request_error', 'code': 'playback_item_not_found', 'message': 'No assistant response item is registered for resp-duplex-310b47b6d46c4b1cb17a92c48caef3f2-1-7714b46c.'}, 'server_event_seq': 245}.get">server = &lt;tests.helpers.runtime.OmniServer object at 0x154860769670&gt;
+directory = PosixPath('/scratch/user/pr10491-retest-20261203/concurrency-20261209/jobs/37250534/duplex-pushed/pytest/test_mooncake_duplex_session_t0/baseline')
+cases = ('cold', 'history-hit', 'cancelled', 'hs-read-failure', 'window-shift')
+pcm = b'\xde\xff\xf5\xff\xfd\xff\xf7\xff\xec\xff\xec\xff\xf9\xff\xf5\xff\xf1\xff\xec\xff\xf1\xff\xf8\xff\x01\x00\xf9\xff\xff...00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00'
+
+    async def _run_session(server: OmniServer, directory: Path, cases: tuple[str, ...], pcm: bytes) -&gt; dict:
+        import websockets
+    
+        results = {}
+        events: list[dict] = []
+        url = f"ws://{server.host}:{server.port}/v1/realtime?duplex=1"
+        async with websockets.connect(url, max_size=64 * 1024 * 1024) as ws:
+            session = Session(ws, events)
+            audio_format = {"type": "audio/pcm", "rate": SAMPLE_RATE}
+            await session.send(
+                {
+                    "type": "session.update",
+                    "session": {
+                        "type": "realtime",
+                        "model": server.model,
+                        "instructions": INSTRUCTIONS,
+                        "temperature": 0,
+                        "max_output_tokens": 64,
+                        "audio": {
+                            "input": {"format": audio_format, "turn_detection": None},
+                            "output": {"format": audio_format},
+                        },
+                    },
+                }
+            )
+            await session.until(lambda: any(e["type"] == "session.updated" for e in events))
+            try:
+                for case in cases:
+                    (directory / "case.txt").write_text(case)
+                    failure = directory / FAIL_HS_READ
+                    if case == "hs-read-failure":
+                        failure.touch()
+                    try:
+&gt;                       results[case] = await session.turn(pcm, cancel=case == "cancelled")
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/engine/test_mooncake_duplex_consistency_qwen3.py:180: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/engine/test_mooncake_duplex_consistency_qwen3.py:143: in turn
+    await self.until(lambda: any(e["type"] == "playback.acknowledged" for e in self.events[ack_start:]))
+tests/engine/test_mooncake_duplex_consistency_qwen3.py:103: in until
+    await asyncio.wait_for(receive(), timeout=timeout_s)
+/scratch/user/mooncake-m2/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/asyncio/tasks.py:520: in wait_for
+    return await fut
+           ^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+    async def receive() -&gt; None:
+        while not predicate():
+            event = json.loads(await self.ws.recv())
+            self.events.append(event)
+&gt;           assert event.get("type") != "error", event
+E           AssertionError: {'type': 'error', 'event_id': 'event_427709161596459395f21f10fbe83489', 'error': {'type': 'invalid_request_error', 'code': 'input_capacity_exceeded', 'message': 'Original history has 5 audio inputs and 0 images; request limits are 4 audio inputs and 8 images. Delete source items or select an explicit history policy.', 'retryable': True}, 'server_event_seq': 244}
+E           assert 'error' != 'error'
+E            +  where 'error' = &lt;built-in method get of dict object at 0x15485a500f00&gt;('type')
+E            +    where &lt;built-in method get of dict object at 0x15485a500f00&gt; = {'type': 'error', 'event_id': 'event_427709161596459395f21f10fbe83489', 'error': {'type': 'invalid_request_error', 'code': 'input_capacity_exceeded', 'message': 'Original history has 5 audio inputs and 0 images; request limits are 4 audio inputs and 8 images. Delete source items or select an explicit history policy.', 'retryable': True}, 'server_event_seq': 244}.get
+
+tests/engine/test_mooncake_duplex_consistency_qwen3.py:101: AssertionError
+
+During handling of the above exception, another exception occurred:
+
+tmp_path = PosixPath('/scratch/user/pr10491-retest-20261203/concurrency-20261209/jobs/37250534/duplex-pushed/pytest/test_mooncake_duplex_session_t0')
+
+    def test_mooncake_duplex_session_turns_and_failures(tmp_path):
+        config_path = os.environ.get("MOONCAKE_CONFIG_PATH")
+        if not config_path:
+            pytest.skip("set MOONCAKE_CONFIG_PATH to run native Mooncake duplex acceptance")
+        assert config_path is not None
+        assert Path(config_path).is_file(), "MOONCAKE_CONFIG_PATH must name a Store JSON configuration"
+        pytest.importorskip("mooncake", reason="Mooncake is required for native acceptance")
+        from transformers import AutoTokenizer
+    
+        model = os.environ.get("MOONCAKE_TEST_MODEL", MODEL)
+        audio_pad = AutoTokenizer.from_pretrained(model, revision=REVISION).convert_tokens_to_ids("&lt;|audio_pad|&gt;")
+        mooncake = {
+            "config_file": str(Path(config_path).resolve()),
+            "namespace": f"m2-duplex-acceptance-{uuid4().hex}",
+            "model_revision": REVISION,
+        }
+&gt;       baseline = _run_arm(model, tmp_path / "baseline", None)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/engine/test_mooncake_duplex_consistency_qwen3.py:250: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/engine/test_mooncake_duplex_consistency_qwen3.py:201: in _run_arm
+    results = asyncio.run(_run_session(server, directory, SESSION_1, _clip()))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/scratch/user/mooncake-m2/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/asyncio/runners.py:195: in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+/scratch/user/mooncake-m2/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/asyncio/runners.py:118: in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/scratch/user/mooncake-m2/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/asyncio/base_events.py:691: in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+tests/engine/test_mooncake_duplex_consistency_qwen3.py:186: in _run_session
+    await session.until(lambda: any(e["type"] == "session.closed" for e in events), timeout_s=30)
+tests/engine/test_mooncake_duplex_consistency_qwen3.py:103: in until
+    await asyncio.wait_for(receive(), timeout=timeout_s)
+/scratch/user/mooncake-m2/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/asyncio/tasks.py:520: in wait_for
+    return await fut
+           ^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+    async def receive() -&gt; None:
+        while not predicate():
+            event = json.loads(await self.ws.recv())
+            self.events.append(event)
+&gt;           assert event.get("type") != "error", event
+E           AssertionError: {'type': 'error', 'event_id': 'event_a509fe52f4764bf09b470b7d82773578', 'error': {'type': 'invalid_request_error', 'code': 'playback_item_not_found', 'message': 'No assistant response item is registered for resp-duplex-310b47b6d46c4b1cb17a92c48caef3f2-1-7714b46c.'}, 'server_event_seq': 245}
+E           assert 'error' != 'error'
+E            +  where 'error' = &lt;built-in method get of dict object at 0x15485a50a240&gt;('type')
+E            +    where &lt;built-in method get of dict object at 0x15485a50a240&gt; = {'type': 'error', 'event_id': 'event_a509fe52f4764bf09b470b7d82773578', 'error': {'type': 'invalid_request_error', 'code': 'playback_item_not_found', 'message': 'No assistant response item is registered for resp-duplex-310b47b6d46c4b1cb17a92c48caef3f2-1-7714b46c.'}, 'server_event_seq': 245}.get
+
+tests/engine/test_mooncake_duplex_consistency_qwen3.py:101: AssertionError</failure></testcase></testsuite></testsuites>

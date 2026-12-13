@@ -1,0 +1,15 @@
+2026-12-09T02:48:09-07:00
+gpu-node-2
+job=37252817 account=account gpu=0,1 head=2b24e7c2545f663d7b07b80b10b4ff4d30443ba6
+name, uuid, memory.total [MiB], driver_version, pci.bus_id
+NVIDIA H200 NVL, GPU-00000000-0000-0000-0000-000000000012, 143771 MiB, 620.70.06, 00000000:03:00.0
+NVIDIA H200 NVL, GPU-00000000-0000-0000-0000-000000000010, 143771 MiB, 620.70.06, 00000000:42:00.0
+driver library: ['/usr/lib64/libcuda.so.620.70.06']
+CUDA driver device count: 2
+cuda:0 context, allocation, memset and readback passed
+cuda:1 context, allocation, memset and readback passed
+2.14.0+cu130 0.34.0 0.3.14
+20c20
+<         block_size: null
+---
+>         block_size: 16

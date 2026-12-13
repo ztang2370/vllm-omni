@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="1" time="267.543" timestamp="2026-12-09T22:05:49.863417-07:00" hostname="gpu-node-3"><testcase classname="tests.engine.test_mooncake_duplex_consistency_qwen3" name="test_mooncake_duplex_session_turns_and_failures" time="263.350"><failure message="RuntimeError: Server processes exited with code 1 before becoming ready.&#10;=== OmniServer stderr ===&#10;    self._initialize_stages(stage_init_timeout)&#10;  File &quot;/tmp/pr10491-acc035-37396383.4U9LEP/head/vllm_omni/engine/duplex_omni_engine.py&quot;, line 116, in _initialize_stages&#10;    super()._initialize_stages(stage_init_timeout)&#10;  File &quot;/tmp/pr10491-acc035-37396383.4U9LEP/head/vllm_omni/engine/omni_engine_base.py&quot;, line 482, in _initialize_stages&#10;    self._runtime.initialize()&#10;  File &quot;/tmp/pr10491-acc035-37396383.4U9LEP/head/vllm_omni/engine/stage_runtime.py&quot;, line 364, in initialize&#10;    raise exc&#10;  File &quot;/tmp/pr10491-acc035-37396383.4U9LEP/head/vllm_omni/engine/stage_runtime.py&quot;, line 345, in initialize&#10;    initialized_clients = self._initialize_stage_replicas(stage_plans, self._stage_init_timeout)&#10;                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^&#10;  File &quot;/tmp/pr10491-acc035-37396383.4U9LEP/head/vllm_omni/engine/stage_runtime.py&quot;, line 1185, in _initialize_stage_replicas&#10;    raise primary_exc&#10;  File &quot;/tmp/pr10491-acc035-37396383.4U9LEP/head/vllm_omni/engine/stage_runtime.py&quot;, line 1139, in _init_group&#10;    client = self._initialize_replica(&#10;             ^^^^^^^^^^^^^^^^^^^^^^^^^&#10;  File &quot;/tmp/pr10491-acc035-37396383.4U9LEP/head/vllm_omni/engine/stage_runtime.py&quot;, line 1376, in _initialize_replica&#10;    return self._initialize_local_llm_replica(plan, stage_init_timeout)&#10;           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^&#10;  File &quot;/tmp/pr10491-acc035-37396383.4U9LEP/head/vllm_omni/engine/stage_runtime.py&quot;, line 1419, in _initialize_local_llm_replica&#10;    with self.launch_stage_engines(&#10;         ^^^^^^^^^^^^^^^^^^^^^^^^^^&#10;  File &quot;/scratch/user/mooncake-m2/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/contextlib.py&quot;, line 137, in __enter__&#10;    return next(self.gen)&#10;           ^^^^^^^^^^^^^^&#10;  File &quot;/tmp/pr10491-acc035-37396383.4U9LEP/head/vllm_omni/engine/stage_runtime.py&quot;, line 525, in launch_stage_engines&#10;    launch_context.__exit__(None, None, None)&#10;  File &quot;/scratch/user/mooncake-m2/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/contextlib.py&quot;, line 144, in __exit__&#10;    next(self.gen)&#10;  File &quot;/tmp/pr10491-acc035-37396383.4U9LEP/head/vllm_omni/engine/stage_engine_startup.py&quot;, line 1331, in launch_stage_replica&#10;    raise LocalReplicaStartupError(f&quot;{stage_label} exited before READY&quot;) from exc&#10;vllm_omni.engine.stage_engine_startup.LocalReplicaStartupError: LLM stage-0 replica-0 exited before READY&#10;&#10;The above exception was the direct cause of the following exception:&#10;&#10;Traceback (most recent call last):&#10;  File &quot;&lt;frozen runpy&gt;&quot;, line 198, in _run_module_as_main&#10;  File &quot;&lt;frozen runpy&gt;&quot;, line 88, in _run_code&#10;  File &quot;/tmp/pr10491-acc035-37396383.4U9LEP/head/vllm_omni/entrypoints/cli/main.py&quot;, line 83, in &lt;module&gt;&#10;    main()&#10;  File &quot;/tmp/pr10491-acc035-37396383.4U9LEP/head/vllm_omni/entrypoints/cli/main.py&quot;, line 77, in main&#10;    args.dispatch_function(args)&#10;  File &quot;/tmp/pr10491-acc035-37396383.4U9LEP/head/vllm_omni/entrypoints/cli/serve.py&quot;, line 204, in cmd&#10;    uvloop.run(omni_run_server(args))&#10;  File &quot;/tmp/pr10491-acc035-37396383.4U9LEP/venv/lib/python3.12/site-packages/uvloop/__init__.py&quot;, line 93, in run&#10;    return __asyncio.run(&#10;           ^^^^^^^^^^^^^^&#10;  File &quot;/scratch/user/mooncake-m2/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/asyncio/runners.py&quot;, line 195, in run&#10;    return runner.run(main)&#10;           ^^^^^^^^^^^^^^^^&#10;  File &quot;/scratch/user/mooncake-m2/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/asyncio/runners.py&quot;, line 118, in run&#10;    return self._loop.run_until_complete(task)&#10;           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^&#10;  File &quot;uvloop/loop.pyx&quot;, line 1514, in uvloop.loop.Loop.run_until_complete&#10;  File &quot;/tmp/pr10491-acc035-37396383.4U9LEP/venv/lib/python3.12/site-packages/uvloop/__init__.py&quot;, line 48, in wrapper&#10;    return await main&#10;           ^^^^^^^^^^&#10;  File &quot;/tmp/pr10491-acc035-37396383.4U9LEP/head/vllm_omni/entrypoints/openai/api_server.py&quot;, line 303, in omni_run_server&#10;    await omni_run_server_worker(listen_address, sock, args, **uvicorn_kwargs)&#10;  File &quot;/tmp/pr10491-acc035-37396383.4U9LEP/head/vllm_omni/entrypoints/openai/api_server.py&quot;, line 435, in omni_run_server_worker&#10;    build_async_omni(&#10;  File &quot;/scratch/user/mooncake-m2/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/contextlib.py&quot;, line 210, in __aenter__&#10;    return await anext(self.gen)&#10;           ^^^^^^^^^^^^^^^^^^^^^&#10;  File &quot;/tmp/pr10491-acc035-37396383.4U9LEP/head/vllm_omni/entrypoints/openai/api_server.py&quot;, line 738, in build_async_omni&#10;    async_omni = await stack.enter_async_context(&#10;                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^&#10;  File &quot;/scratch/user/mooncake-m2/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/contextlib.py&quot;, line 659, in enter_async_context&#10;    result = await _enter(cm)&#10;             ^^^^^^^^^^^^^^^^&#10;  File &quot;/scratch/user/mooncake-m2/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/contextlib.py&quot;, line 210, in __aenter__&#10;    return await anext(self.gen)&#10;           ^^^^^^^^^^^^^^^^^^^^^&#10;  File &quot;/tmp/pr10491-acc035-37396383.4U9LEP/head/vllm_omni/entrypoints/openai/api_server.py&quot;, line 853, in build_async_omni_from_stage_config&#10;    async_omni = DuplexOmni(model=model, **kwargs)&#10;                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^&#10;  File &quot;/tmp/pr10491-acc035-37396383.4U9LEP/head/vllm_omni/entrypoints/duplex_omni.py&quot;, line 380, in __init__&#10;    super().__init__(model, *args, **kwargs)&#10;  File &quot;/tmp/pr10491-acc035-37396383.4U9LEP/head/vllm_omni/entrypoints/async_omni.py&quot;, line 142, in __init__&#10;    AsyncOmniBase.__init__(self, *args, model=model, **kwargs)&#10;  File &quot;/tmp/pr10491-acc035-37396383.4U9LEP/head/vllm_omni/entrypoints/async_omni_base.py&quot;, line 121, in __init__&#10;    OmniBase.__init__(self, model=model, **kwargs)&#10;  File &quot;/tmp/pr10491-acc035-37396383.4U9LEP/head/vllm_omni/entrypoints/omni_base.py&quot;, line 228, in __init__&#10;    self.engine = self._create_engine(&#10;                  ^^^^^^^^^^^^^^^^^^^^&#10;  File &quot;/tmp/pr10491-acc035-37396383.4U9LEP/head/vllm_omni/entrypoints/duplex_omni.py&quot;, line 356, in _create_engine&#10;    return DuplexOmniEngine(duplex_audio_encoder=encode_audio, **engine_kwargs)&#10;           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^&#10;  File &quot;/tmp/pr10491-acc035-37396383.4U9LEP/head/vllm_omni/engine/duplex_omni_engine.py&quot;, line 82, in __init__&#10;    super().__init__(model, **kwargs)&#10;  File &quot;/tmp/pr10491-acc035-37396383.4U9LEP/head/vllm_omni/engine/omni_engine_base.py&quot;, line 404, in __init__&#10;    self._wait_for_orchestrator_init(startup_future, startup_timeout)&#10;  File &quot;/tmp/pr10491-acc035-37396383.4U9LEP/head/vllm_omni/engine/omni_engine_base.py&quot;, line 636, in _wait_for_orchestrator_init&#10;    self.orchestrator_loop = startup_future.result(timeout=min(remaining, _STARTUP_POLL_INTERVAL_S))&#10;                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^&#10;  File &quot;/scratch/user/mooncake-m2/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/concurrent/futures/_base.py&quot;, line 456, in result&#10;    return self.__get_result()&#10;           ^^^^^^^^^^^^^^^^^^^&#10;  File &quot;/scratch/user/mooncake-m2/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/concurrent/futures/_base.py&quot;, line 401, in __get_result&#10;    raise self._exception&#10;RuntimeError: Orchestrator initialization failed: LLM stage-0 replica-0 exited before READY">tmp_path = PosixPath('/scratch/user/pr10491-retest-20261203/v035-20261209/jobs/37396383/duplex/pytest/test_mooncake_duplex_session_t0')
+
+    def test_mooncake_duplex_session_turns_and_failures(tmp_path):
+        config_path = os.environ.get("MOONCAKE_CONFIG_PATH")
+        if not config_path:
+            pytest.skip("set MOONCAKE_CONFIG_PATH to run native Mooncake duplex acceptance")
+        assert config_path is not None
+        assert Path(config_path).is_file(), "MOONCAKE_CONFIG_PATH must name a Store JSON configuration"
+        pytest.importorskip("mooncake", reason="Mooncake is required for native acceptance")
+        from transformers import AutoTokenizer
+    
+        model = os.environ.get("MOONCAKE_TEST_MODEL", MODEL)
+        audio_pad = AutoTokenizer.from_pretrained(model, revision=REVISION).convert_tokens_to_ids("&lt;|audio_pad|&gt;")
+        mooncake = {
+            "config_file": str(Path(config_path).resolve()),
+            "namespace": f"m2-duplex-acceptance-{uuid4().hex}",
+            "model_revision": REVISION,
+        }
+        baseline = _run_arm(model, tmp_path / "baseline", None)
+&gt;       cached = _run_arm(model, tmp_path / "cached", mooncake)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/engine/test_mooncake_duplex_consistency_qwen3.py:257: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/engine/test_mooncake_duplex_consistency_qwen3.py:206: in _run_arm
+    with OmniServer(model, args, env_dict=env) as server:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/helpers/runtime.py:666: in __enter__
+    self._start_server()
+tests/helpers/runtime.py:372: in _start_server
+    self._start_server_once()
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = &lt;tests.helpers.runtime.OmniServer object at 0x14dfcfe110d0&gt;
+
+    def _start_server_once(self) -&gt; None:
+        self._reserve_port()
+        env = os.environ.copy()
+        if self.env_dict is not None:
+            env.update(self.env_dict)
+    
+        cmd = [
+            sys.executable,
+            "-m",
+            "vllm_omni.entrypoints.cli.main",
+            "serve",
+            self.model,
+            "--host",
+            self.host,
+            "--port",
+            str(self.port),
+        ]
+        if self.use_omni:
+            cmd.append("--omni")
+        cmd += self.serve_args
+    
+        print(f"Launching OmniServer with: {' '.join(cmd)}")
+        startup_t0 = time.perf_counter()
+        # Inherit stdout and retain a bounded stderr diagnostic tail. Reliability
+        # tests can capture durable marker evidence before later tracebacks
+        # displace it. Functional tests also tee each line immediately, while
+        # performance tests can opt into one teardown replay to avoid synchronous
+        # writes during measurement.
+        # errors=replace keeps the reader alive on undecodable bytes so a full
+        # pipe cannot hang serve.
+        self._server_error_lines = deque(maxlen=SERVER_STDERR_DIAGNOSTIC_TAIL_LINES)
+        self._server_log_thread = None
+        self._server_ready = False
+        self.proc = subprocess.Popen(
+            cmd,
+            env=env,
+            cwd=_omni_subprocess_cwd(),
+            stderr=subprocess.PIPE,
+            encoding="utf-8",
+            errors="replace",
+            bufsize=1,
+        )
+        stderr = getattr(self.proc, "stderr", None)
+        # Test doubles may omit a pipe; skip capture rather than asserting.
+        if stderr is not None:
+    
+            def _drain_stderr() -&gt; None:
+                try:
+                    for line in stderr:
+                        self._record_server_stderr_line(line)
+                        if not self.defer_stderr:
+                            try:
+                                sys.stderr.write(line)
+                                sys.stderr.flush()
+                            except (OSError, ValueError):
+                                # A closed capture must not stop draining the pipe.
+                                pass
+                except Exception:
+                    pass
+    
+            self._server_log_thread = threading.Thread(target=_drain_stderr, name="omni-server-stderr", daemon=True)
+            self._server_log_thread.start()
+    
+        max_wait = self.startup_timeout
+        # System clock corrections must not shorten or extend startup waits.
+        start_time = time.monotonic()
+        while time.monotonic() - start_time &lt; max_wait:
+            ret = self.proc.poll()
+            if ret is not None:
+&gt;               raise RuntimeError(
+                    f"Server processes exited with code {ret} before becoming ready.{self._server_error_tail()}"
+                )
+E               RuntimeError: Server processes exited with code 1 before becoming ready.
+E               === OmniServer stderr ===
+E                   self._initialize_stages(stage_init_timeout)
+E                 File "/tmp/pr10491-acc035-37396383.4U9LEP/head/vllm_omni/engine/duplex_omni_engine.py", line 116, in _initialize_stages
+E                   super()._initialize_stages(stage_init_timeout)
+E                 File "/tmp/pr10491-acc035-37396383.4U9LEP/head/vllm_omni/engine/omni_engine_base.py", line 482, in _initialize_stages
+E                   self._runtime.initialize()
+E                 File "/tmp/pr10491-acc035-37396383.4U9LEP/head/vllm_omni/engine/stage_runtime.py", line 364, in initialize
+E                   raise exc
+E                 File "/tmp/pr10491-acc035-37396383.4U9LEP/head/vllm_omni/engine/stage_runtime.py", line 345, in initialize
+E                   initialized_clients = self._initialize_stage_replicas(stage_plans, self._stage_init_timeout)
+E                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E                 File "/tmp/pr10491-acc035-37396383.4U9LEP/head/vllm_omni/engine/stage_runtime.py", line 1185, in _initialize_stage_replicas
+E                   raise primary_exc
+E                 File "/tmp/pr10491-acc035-37396383.4U9LEP/head/vllm_omni/engine/stage_runtime.py", line 1139, in _init_group
+E                   client = self._initialize_replica(
+E                            ^^^^^^^^^^^^^^^^^^^^^^^^^
+E                 File "/tmp/pr10491-acc035-37396383.4U9LEP/head/vllm_omni/engine/stage_runtime.py", line 1376, in _initialize_replica
+E                   return self._initialize_local_llm_replica(plan, stage_init_timeout)
+E                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E                 File "/tmp/pr10491-acc035-37396383.4U9LEP/head/vllm_omni/engine/stage_runtime.py", line 1419, in _initialize_local_llm_replica
+E                   with self.launch_stage_engines(
+E                        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+E                 File "/scratch/user/mooncake-m2/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/contextlib.py", line 137, in __enter__
+E                   return next(self.gen)
+E                          ^^^^^^^^^^^^^^
+E                 File "/tmp/pr10491-acc035-37396383.4U9LEP/head/vllm_omni/engine/stage_runtime.py", line 525, in launch_stage_engines
+E                   launch_context.__exit__(None, None, None)
+E                 File "/scratch/user/mooncake-m2/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/contextlib.py", line 144, in __exit__
+E                   next(self.gen)
+E                 File "/tmp/pr10491-acc035-37396383.4U9LEP/head/vllm_omni/engine/stage_engine_startup.py", line 1331, in launch_stage_replica
+E                   raise LocalReplicaStartupError(f"{stage_label} exited before READY") from exc
+E               vllm_omni.engine.stage_engine_startup.LocalReplicaStartupError: LLM stage-0 replica-0 exited before READY
+E               
+E               The above exception was the direct cause of the following exception:
+E               
+E               Traceback (most recent call last):
+E                 File "&lt;frozen runpy&gt;", line 198, in _run_module_as_main
+E                 File "&lt;frozen runpy&gt;", line 88, in _run_code
+E                 File "/tmp/pr10491-acc035-37396383.4U9LEP/head/vllm_omni/entrypoints/cli/main.py", line 83, in &lt;module&gt;
+E                   main()
+E                 File "/tmp/pr10491-acc035-37396383.4U9LEP/head/vllm_omni/entrypoints/cli/main.py", line 77, in main
+E                   args.dispatch_function(args)
+E                 File "/tmp/pr10491-acc035-37396383.4U9LEP/head/vllm_omni/entrypoints/cli/serve.py", line 204, in cmd
+E                   uvloop.run(omni_run_server(args))
+E                 File "/tmp/pr10491-acc035-37396383.4U9LEP/venv/lib/python3.12/site-packages/uvloop/__init__.py", line 93, in run
+E                   return __asyncio.run(
+E                          ^^^^^^^^^^^^^^
+E                 File "/scratch/user/mooncake-m2/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/asyncio/runners.py", line 195, in run
+E                   return runner.run(main)
+E                          ^^^^^^^^^^^^^^^^
+E                 File "/scratch/user/mooncake-m2/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/asyncio/runners.py", line 118, in run
+E                   return self._loop.run_until_complete(task)
+E                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E                 File "uvloop/loop.pyx", line 1514, in uvloop.loop.Loop.run_until_complete
+E                 File "/tmp/pr10491-acc035-37396383.4U9LEP/venv/lib/python3.12/site-packages/uvloop/__init__.py", line 48, in wrapper
+E                   return await main
+E                          ^^^^^^^^^^
+E                 File "/tmp/pr10491-acc035-37396383.4U9LEP/head/vllm_omni/entrypoints/openai/api_server.py", line 303, in omni_run_server
+E                   await omni_run_server_worker(listen_address, sock, args, **uvicorn_kwargs)
+E                 File "/tmp/pr10491-acc035-37396383.4U9LEP/head/vllm_omni/entrypoints/openai/api_server.py", line 435, in omni_run_server_worker
+E                   build_async_omni(
+E                 File "/scratch/user/mooncake-m2/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/contextlib.py", line 210, in __aenter__
+E                   return await anext(self.gen)
+E                          ^^^^^^^^^^^^^^^^^^^^^
+E                 File "/tmp/pr10491-acc035-37396383.4U9LEP/head/vllm_omni/entrypoints/openai/api_server.py", line 738, in build_async_omni
+E                   async_omni = await stack.enter_async_context(
+E                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E                 File "/scratch/user/mooncake-m2/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/contextlib.py", line 659, in enter_async_context
+E                   result = await _enter(cm)
+E                            ^^^^^^^^^^^^^^^^
+E                 File "/scratch/user/mooncake-m2/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/contextlib.py", line 210, in __aenter__
+E                   return await anext(self.gen)
+E                          ^^^^^^^^^^^^^^^^^^^^^
+E                 File "/tmp/pr10491-acc035-37396383.4U9LEP/head/vllm_omni/entrypoints/openai/api_server.py", line 853, in build_async_omni_from_stage_config
+E                   async_omni = DuplexOmni(model=model, **kwargs)
+E                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E                 File "/tmp/pr10491-acc035-37396383.4U9LEP/head/vllm_omni/entrypoints/duplex_omni.py", line 380, in __init__
+E                   super().__init__(model, *args, **kwargs)
+E                 File "/tmp/pr10491-acc035-37396383.4U9LEP/head/vllm_omni/entrypoints/async_omni.py", line 142, in __init__
+E                   AsyncOmniBase.__init__(self, *args, model=model, **kwargs)
+E                 File "/tmp/pr10491-acc035-37396383.4U9LEP/head/vllm_omni/entrypoints/async_omni_base.py", line 121, in __init__
+E                   OmniBase.__init__(self, model=model, **kwargs)
+E                 File "/tmp/pr10491-acc035-37396383.4U9LEP/head/vllm_omni/entrypoints/omni_base.py", line 228, in __init__
+E                   self.engine = self._create_engine(
+E                                 ^^^^^^^^^^^^^^^^^^^^
+E                 File "/tmp/pr10491-acc035-37396383.4U9LEP/head/vllm_omni/entrypoints/duplex_omni.py", line 356, in _create_engine
+E                   return DuplexOmniEngine(duplex_audio_encoder=encode_audio, **engine_kwargs)
+E                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E                 File "/tmp/pr10491-acc035-37396383.4U9LEP/head/vllm_omni/engine/duplex_omni_engine.py", line 82, in __init__
+E                   super().__init__(model, **kwargs)
+E                 File "/tmp/pr10491-acc035-37396383.4U9LEP/head/vllm_omni/engine/omni_engine_base.py", line 404, in __init__
+E                   self._wait_for_orchestrator_init(startup_future, startup_timeout)
+E                 File "/tmp/pr10491-acc035-37396383.4U9LEP/head/vllm_omni/engine/omni_engine_base.py", line 636, in _wait_for_orchestrator_init
+E                   self.orchestrator_loop = startup_future.result(timeout=min(remaining, _STARTUP_POLL_INTERVAL_S))
+E                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E                 File "/scratch/user/mooncake-m2/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/concurrent/futures/_base.py", line 456, in result
+E                   return self.__get_result()
+E                          ^^^^^^^^^^^^^^^^^^^
+E                 File "/scratch/user/mooncake-m2/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+E                   raise self._exception
+E               RuntimeError: Orchestrator initialization failed: LLM stage-0 replica-0 exited before READY
+
+tests/helpers/runtime.py:467: RuntimeError</failure></testcase></testsuite></testsuites>

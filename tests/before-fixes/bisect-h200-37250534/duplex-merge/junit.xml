@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="1" time="192.233" timestamp="2026-12-09T02:24:50.730616-07:00" hostname="gpu-node-2"><testcase classname="tests.engine.test_mooncake_duplex_consistency_qwen3" name="test_mooncake_duplex_session_turns_and_failures" time="189.341"><failure message="AssertionError: history-hit: restored [64], expected 80&#10;assert 64 == 80&#10; +  where 64 = sum([64])">tmp_path = PosixPath('/scratch/user/pr10491-retest-20261203/concurrency-20261209/jobs/37250534/duplex-merge/pytest/test_mooncake_duplex_session_t0')
+
+    def test_mooncake_duplex_session_turns_and_failures(tmp_path):
+        config_path = os.environ.get("MOONCAKE_CONFIG_PATH")
+        if not config_path:
+            pytest.skip("set MOONCAKE_CONFIG_PATH to run native Mooncake duplex acceptance")
+        assert config_path is not None
+        assert Path(config_path).is_file(), "MOONCAKE_CONFIG_PATH must name a Store JSON configuration"
+        pytest.importorskip("mooncake", reason="Mooncake is required for native acceptance")
+        from transformers import AutoTokenizer
+    
+        model = os.environ.get("MOONCAKE_TEST_MODEL", MODEL)
+        audio_pad = AutoTokenizer.from_pretrained(model, revision=REVISION).convert_tokens_to_ids("&lt;|audio_pad|&gt;")
+        mooncake = {
+            "config_file": str(Path(config_path).resolve()),
+            "namespace": f"m2-duplex-acceptance-{uuid4().hex}",
+            "model_revision": REVISION,
+        }
+        baseline = _run_arm(model, tmp_path / "baseline", None)
+        cached = _run_arm(model, tmp_path / "cached", mooncake)
+    
+        saved: list[list[int]] = []
+        summary = {}
+        for case in SESSION_1 + SESSION_2:
+            expected, actual = baseline[case], cached[case]
+            status = "cancelled" if case == "cancelled" else "completed"
+            assert expected["status"] == actual["status"] == status, case
+            if status == "completed":
+                assert actual["audio"], f"{case}: no output audio"
+                assert actual["text"] == expected["text"], f"{case}: reply text differs"
+                assert actual["audio"] == expected["audio"], f"{case}: reply audio differs"
+    
+            # The prompt the session built, and the Thinker rows handed to Talker.
+            reference, before = _handoff(tmp_path / "baseline", case)
+            observed, after = _handoff(tmp_path / "cached", case)
+            prompt = observed["prompt_token_ids"]
+            assert prompt == reference["prompt_token_ids"], f"{case}: sessions built different prompts"
+            for key in ("embedding", "hidden", "talker"):
+                torch.testing.assert_close(after[key], before[key], rtol=0, atol=0, msg=f"{case}: {key} rows differ")
+    
+            captures = _observations(tmp_path / "cached", case, "capture")
+            assert captures, f"{case}: production capture integration was not exercised"
+            restored = [entry["inserted_rows"] for entry in captures if entry["inserted_rows"] &gt; 0]
+            injected = _observations(tmp_path / "cached", case, "injected_failure")
+            if case == "hs-read-failure":
+                # The prefix was found and its load started, but the failed read
+                # made the request compute its whole prompt instead.
+                assert injected and not restored, f"{case}: the failed load was not recomputed"
+                want = 0
+            elif case == "changed-media":
+                first_audio = prompt.index(audio_pad)
+                # Token IDs repeat session 1, but the audio does not: reuse ends
+                # at the last whole block before the first audio token.
+                want = first_audio - first_audio % BLOCK_SIZE
+                assert _expected_restore(prompt, saved) &gt; want, "the negative case must share token IDs past the audio"
+            else:
+                assert not injected
+                want = _expected_restore(prompt, saved)
+&gt;           assert sum(restored) == want, f"{case}: restored {restored}, expected {want}"
+E           AssertionError: history-hit: restored [64], expected 80
+E           assert 64 == 80
+E            +  where 64 = sum([64])
+
+tests/engine/test_mooncake_duplex_consistency_qwen3.py:290: AssertionError</failure></testcase></testsuite></testsuites>
