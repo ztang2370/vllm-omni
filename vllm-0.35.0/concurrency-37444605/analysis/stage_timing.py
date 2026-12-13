@@ -14,7 +14,12 @@ contributes three sources:
   round-N-after.txt.gz snapshot, contains its completion second;
 - server, per round: deltas of the per-stage Prometheus histograms between those
   two snapshots: WAITING, PREFILL and DECODE time per stage, inter-stage
-  transfer times, first audio, audio underrun and continuity.
+  transfer times, first audio, audio underrun and continuity. WAITING ends
+  when vLLM schedules the request, which for an asynchronous KV load is after
+  the load, so the Thinker's WAITING includes any restore wait. The underrun
+  is vLLM-Omni's per-request worst deficit of a player that plays the stream
+  in real time from its first audio chunk; a request is continuous when that
+  stays within 100 ms.
 
 Each round's assigned lines are checked against its snapshot deltas: the count
 and sum of vllm_omni:e2e_request_latency_s must match. The deltas include the
@@ -315,8 +320,8 @@ def main():
             fmt(c["histogram_means"]["hop01_%s_ms" % k], 1, 2) for k in ("tx", "in_flight", "rx"))),
         ("Talker to Code2Wav: send / in flight / receive, mean (ms)", lambda c: " / ".join(
             fmt(c["histogram_means"]["hop12_%s_ms" % k], 1, 2) for k in ("tx", "in_flight", "rx"))),
-        ("Audio underrun, mean (ms)", lambda c: fmt(c["histogram_means"]["audio_underrun_s"], 1000)),
-        ("Audio continuity OK (underrun < 100 ms)", lambda c: fmt(c["histogram_means"]["audio_continuity_ok_rate"], 100, 1) + "%"),
+        ("Worst audio underrun per request, mean (ms)", lambda c: fmt(c["histogram_means"]["audio_underrun_s"], 1000)),
+        ("Audio continuity OK (worst underrun <= 100 ms)", lambda c: fmt(c["histogram_means"]["audio_continuity_ok_rate"], 100, 1) + "%"),
         ("Audio real-time factor, mean", lambda c: fmt(c["histogram_means"]["audio_rtf"], 1, 2)),
         ("Output tokens / audio duration (ms), mean", lambda c: "%s / %s" % (
             fmt(c["client"]["output_tokens"]["mean"], 1, 1), fmt(c["client"]["audio_duration_ms"]["mean"]))),
